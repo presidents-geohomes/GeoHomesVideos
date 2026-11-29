@@ -1,0 +1,13 @@
+{
+  "titulo": "Slow Sunday?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Taking it *slow this Sunday?*", "dur": 2.8},
+    {"type": "text", "kicker": "Sunday Scene", "text": "One tap and *your home slows down too.*", "dur": 2.8},
+    {"type": "list", "title": "*With one tap:*", "items": ["Shades open a bit later", "Coffee maker on a plug", "Soft living room lights", "AC just how you like"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "You relax, *your home handles it.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Slow Sunday? ☕ One tap opens the shades, starts the coffee and sets the living room just right. We install it anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336 #NaplesFL #SmartHome #GeoHomes #SundayVibes #SmartLiving",
+  "tiktok_title": "Slow Sunday? One tap and your home slows down too ☕"
+}

@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Domingo sin prisa?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Hoy es *domingo sin prisa?*", "dur": 2.8},
+    {"type": "text", "kicker": "Escena Domingo", "text": "Un toque y *la casa va a tu ritmo.*", "dur": 2.8},
+    {"type": "list", "title": "*Con un toque:*", "items": ["Persianas abren más tarde", "La cafetera se prende", "Luz suave en la sala", "Aire a tu gusto"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Tú descansas, *la casa se encarga.*", "sub": "Suroeste de Florida", "button": "Envíanos un texto", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "¿Domingo sin prisa? ☕ Un toque abre las persianas, prende la cafetera y deja la sala a tu gusto. Lo instalamos en el suroeste de Florida.\n📲 Envíanos un texto al (239) 204-6336 #NaplesFL #SmartHome #CasaInteligente #GeoHomes #DomingoEnCasa",
+  "tiktok_title": "¿Domingo sin prisa? Tu casa va a tu ritmo con un toque ☕"
+}
