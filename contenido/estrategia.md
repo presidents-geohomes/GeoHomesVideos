@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
+El próximo video de texto toca el pilar 1 (Molestia diaria).
 
 ## Banco de temas
 
@@ -217,6 +217,7 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 - ¿Tu cámara te avisa por cada hoja? Avisos solo de lo importante (usado: 054)
 - ¿Vienen los nietos estas fiestas? Casa lista para la familia (usado: 055)
 - ¿Hay que estar pegado a la app? Se configura una vez y funciona sola (usado: 056)
+- ¿Domingo sin prisa? Escena "Domingo" con un toque (usado: 057)
 
 ## Registro de videos
 
@@ -307,7 +308,9 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 | 056 | ¿Hay que estar pegado a la app? (mito: se configura una vez y funciona sola: horarios que se repiten, escenas con un toque, sensores que actúan solos, avisos solo si importa) | Texto ES/EN | Mito o pregunta frecuente | No | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-11-28 (EN 12:00, ES 18:00) | Sí (contenido/guiones/056_pegado_app.json y _en) |
 
-Siguiente número: 057.
+| 057 | ¿Domingo sin prisa? (escena "Domingo": persianas abren más tarde, la cafetera se prende, luz suave en la sala, aire a tu gusto) | Texto ES/EN | Escenas y estilo de vida | Sí | es_bachata_moderna / en_acoustic_warm | Hecho y programado 2026-11-29 (EN 12:00, ES 18:00) | Sí (contenido/guiones/057_domingo_calma.json y _en) |
+
+Siguiente número: 058.
 
 ## Series de familias (episodios con historia)
 
