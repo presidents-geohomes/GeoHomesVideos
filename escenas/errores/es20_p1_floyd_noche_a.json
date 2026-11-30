@@ -1,0 +1,14 @@
+{
+  "tipo": "imagen",
+  "carpeta": "planos/ES20",
+  "archivo": "p1_floyd_noche_a.png",
+  "formato": "9:16",
+  "referencias": [
+    "planos/ES20/ref_floyd_puerta.jpg",
+    "familias/familia_1/personajes/floyd_cuerpo.png"
+  ],
+  "prompt": "Edit this photo. Keep the exact same living room, camera angle, framing, gray sofa, TV, arch, terracotta floor, sliding glass doors and the dog Floyd (tan red-nose pit bull with white chest) sitting in front of the sliding door looking out, exactly as they are. Only change the time of day to night around 7 PM: dark night sky and dark lanai outside the glass with the pool softly lit blue, no sunlight and no sunbeams on the floor, warm recessed ceiling lights and a table lamp on inside. Realistic photo, vertical. No people, no text, no brand names, no logos.",
+  "estado": "error",
+  "error": "Higgsfield: la generación falló (no se cobra). Detalle: {\"status\": \"failed\", \"error\": \"Your credit balance is too low to complete this request. Please top up your balance and try again.\", \"request_id\": \"01a22cc3-db4e-7d64-9988-3d9b8c5edca0\", \"status_url\": \"https://api.higgsfield.ai/requests/01a22cc3-db4e-7d64-9988-3d9b8c5edca0/status\", \"cancel_url\": \"https://api.higgsfield.ai/requests/01a22cc3-db4e-7d64-9988-3d9b8c5edca0/cancel\", \"expires_at\": \"2026-12-07T14:02:43.854704+00:00\"}",
+  "fecha_error": "2026-11-30T14:02:45Z"
+}
