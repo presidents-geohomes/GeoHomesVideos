@@ -1,0 +1,13 @@
+{
+  "titulo": "Kids lost the house key again?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Kids lost *the house key again?*", "dur": 2.8},
+    {"type": "text", "kicker": "Everyday Fix", "text": "Let them in *without a key.*", "dur": 2.8},
+    {"type": "list", "title": "*Smart lock:*", "items": ["Their own door code", "Alert when they're home", "See the door live", "Locks behind them"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "They get home, *you know.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Kids lost the house key again? 🔑 Each one gets their own code, and you get an alert when they're home. We install it anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336 #NaplesFL #SmartHome #GeoHomes #SmartLock #ParentLife",
+  "tiktok_title": "Kids lost the house key again? Give them their own code 🔑"
+}
