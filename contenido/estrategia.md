@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 1 (Molestia diaria).
+El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 
 ## Banco de temas
 
@@ -218,6 +218,7 @@ El próximo video de texto toca el pilar 1 (Molestia diaria).
 - ¿Vienen los nietos estas fiestas? Casa lista para la familia (usado: 055)
 - ¿Hay que estar pegado a la app? Se configura una vez y funciona sola (usado: 056)
 - ¿Domingo sin prisa? Escena "Domingo" con un toque (usado: 057)
+- ¿Tus hijos pierden la llave otra vez? Un código para cada uno (usado: 058)
 
 ## Registro de videos
 
@@ -310,7 +311,9 @@ El próximo video de texto toca el pilar 1 (Molestia diaria).
 
 | 057 | ¿Domingo sin prisa? (escena "Domingo": persianas abren más tarde, la cafetera se prende, luz suave en la sala, aire a tu gusto) | Texto ES/EN | Escenas y estilo de vida | Sí | es_bachata_moderna / en_acoustic_warm | Hecho y programado 2026-11-29 (EN 12:00, ES 18:00) | Sí (contenido/guiones/057_domingo_calma.json y _en) |
 
-Siguiente número: 058.
+| 058 | ¿Tus hijos pierden la llave otra vez? (cerradura inteligente para los hijos: un código para cada uno, aviso cuando llegan, ver la entrada en vivo, se cierra sola) | Texto ES/EN | Molestia diaria | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-11-30 (EN 12:00, ES 18:00) | Sí (contenido/guiones/058_llave_hijos.json y _en) |
+
+Siguiente número: 059.
 
 ## Series de familias (episodios con historia)
 
