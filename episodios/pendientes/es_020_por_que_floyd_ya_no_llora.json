@@ -1,0 +1,61 @@
+{
+ "id": "es_020_por_que_floyd_ya_no_llora",
+ "familia": "familia_1",
+ "serie": "Casa que te entiende",
+ "carpeta": "series/espanol/ES20_por-que-floyd-ya-no-llora",
+ "archivo": "ES20.mp4",
+ "idioma": "es",
+ "musica": {
+  "prompt": "Soft, slightly wistful and curious opening for the first nine seconds (quiet felt piano, a few lonely plucked notes), then a gentle, soothing lullaby-like melody blooms as if a speaker starts playing calm music for a dog: warm fingerpicked acoustic guitar and light piano around 80 BPM, cozy sunny afternoon at home, calm and reassuring, clean mix, instrumental, no vocals, gentle fading ending."
+ },
+ "escenas": [
+  {"clip": "banco/tomas/f1/f1-ext-dia.mp4", "duracion": 4.5, "musica": "baja",
+   "texto": "2:00 p. m. · Nadie en casa", "estilo_texto": "aviso", "posicion_texto": "arriba", "texto_desde": 0.3,
+   "prompt": "Sunny afternoon, the house from the street, nobody home."},
+  {"clip": "banco/tomas/f1/f1-ent-floyd-puerta.mp4", "duracion": 4, "musica": "baja",
+   "texto": "Floyd espera en la puerta", "estilo_texto": "aviso", "posicion_texto": "arriba", "texto_desde": 0.3,
+   "prompt": "Floyd sits alone facing the front door, waiting."},
+  {"clip": "banco/insertos/f1/f1-ins-cam-mascotas.mp4", "duracion": 3, "musica": "baja",
+   "texto": "Cámara de la sala · Floyd inquieto", "estilo_texto": "aviso", "posicion_texto": "arriba", "texto_desde": 0.2,
+   "prompt": "The pet camera in the living room pans and its light turns on."},
+  {"clip": "banco/insertos/f1/f1-ins-altavoz.mp4", "duracion": 3, "musica": "alta", "musica_desde": 0.2,
+   "texto": "Altavoz · Música tranquila para Floyd", "estilo_texto": "aviso", "posicion_texto": "arriba", "texto_desde": 0.2,
+   "prompt": "The smart speaker on the kitchen island lights up and starts playing calm music."},
+  {"clip": "banco/tomas/f1/f1-floyd-duerme.mp4", "duracion": 4.5, "musica": "media",
+   "texto": "2:10 p. m. · Floyd, dormido", "estilo_texto": "aviso", "posicion_texto": "arriba", "texto_desde": 0.3,
+   "prompt": "Floyd sleeps calmly in his bed by the entrance."},
+  {"clip": "banco/tomas/f1/f1-ext-dia.mp4", "clip_desde": 0.0, "duracion": 4, "musica": "media",
+   "texto": "Aviso a Mariana · Floyd tranquilo", "estilo_texto": "aviso", "posicion_texto": "arriba", "texto_desde": 0.3,
+   "prompt": "The quiet house on a sunny afternoon."}
+ ],
+ "narracion": {
+  "voice_id": "dlGxemPxFMTY7iXagmOj",
+  "partes": [
+   {"escena": 1, "texto": "¿Por qué Floyd ya no llora cuando está solo?", "desde": 0.2},
+   {"escena": 2, "texto": "Antes extrañaba a todos.", "desde": 0.4},
+   {"escena": 3, "texto": "Ahora la cámara lo nota inquieto,", "desde": 0.1},
+   {"escena": 4, "texto": "y la casa le pone su música.", "desde": 0.1},
+   {"escena": 5, "texto": "En minutos, se queda dormido.", "desde": 0.6},
+   {"escena": 6, "texto": "Y Mariana lo sabe desde el trabajo.", "desde": 0.2},
+   {"escena": "cierre", "texto": "Geo Homes. Tu casa, a tu ritmo.", "desde": 0.4}
+  ]
+ },
+ "cierre": {
+  "frase": "Tu casa, a tu ritmo.",
+  "lugar": "Geo Homes · Naples, FL",
+  "oferta": [
+   "Visita y estimado sin costo · Convertimos tu casa en inteligente",
+   "Estimado gratis · Tu casa actual, ahora inteligente",
+   "Cotiza sin compromiso · Hacemos tu casa inteligente"
+  ],
+  "segundos": 3.5,
+  "musica": "baja"
+ },
+ "subtitulos": true,
+ "portada": {
+  "imagen": "planos/ES20/portada_base.jpg",
+  "titulo": "¿Por qué Floyd ya no llora solo?",
+  "etiqueta": "Casa que te entiende · Ep. 20"
+ },
+ "notas": "Altavoz con música para Floyd (aparato protagonista nuevo en la serie) + cámara de mascotas. Solo tomas del banco: Higgsfield sigue sin créditos (prueba es20_p1_floyd_noche_a falló 2026-11-30). Producido sin supervisión 2026-11-30. Temas propuestos: 1) ¿Por qué Floyd ya no puede salir de noche? (la puerta para mascotas se cierra sola al anochecer por los sapos bufo) — el más fuerte, pero necesita tomas nuevas de noche y no hay créditos; 2) ¿Por qué Floyd ya no llora cuando está solo? (cámara + altavoz con música) [elegido]; 3) ¿Por qué la cocina se puso azul? (tira LED como temporizador) — demasiado cerca de EN14 (casa naranja)."
+}
