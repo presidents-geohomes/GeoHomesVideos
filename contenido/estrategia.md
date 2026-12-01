@@ -219,6 +219,7 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 - ¿Hay que estar pegado a la app? Se configura una vez y funciona sola (usado: 056)
 - ¿Domingo sin prisa? Escena "Domingo" con un toque (usado: 057)
 - ¿Tus hijos pierden la llave otra vez? Un código para cada uno (usado: 058)
+- ¿Tus regalos se quedan en la puerta? Que los dejen en el garaje (usado: 059)
 
 ## Registro de videos
 
@@ -313,7 +314,9 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 
 | 058 | ¿Tus hijos pierden la llave otra vez? (cerradura inteligente para los hijos: un código para cada uno, aviso cuando llegan, ver la entrada en vivo, se cierra sola) | Texto ES/EN | Molestia diaria | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-11-30 (EN 12:00, ES 18:00) | Sí (contenido/guiones/058_llave_hijos.json y _en) |
 
-Siguiente número: 059.
+| 059 | ¿Tus regalos se quedan en la puerta? (paquetes de las fiestas: aviso cuando llega, ver al repartidor en vivo, abrir el garaje desde lejos, cerrarlo con un toque) | Texto ES/EN | Seguridad y tranquilidad | No | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-01 (EN 12:00, ES 18:00) | Sí (contenido/guiones/059_regalos_garaje.json y _en) |
+
+Siguiente número: 060.
 
 ## Series de familias (episodios con historia)
 
