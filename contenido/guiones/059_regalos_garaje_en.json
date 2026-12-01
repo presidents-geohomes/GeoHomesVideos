@@ -1,0 +1,13 @@
+{
+  "titulo": "Gifts sitting on your doorstep?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Gifts sitting on *your doorstep?*", "dur": 2.8},
+    {"type": "text", "kicker": "Peace of mind", "text": "Have them left *inside.*", "dur": 2.8},
+    {"type": "list", "title": "*Garage + camera:*", "items": ["Alert when it arrives", "Watch the driver live", "Open the garage remotely", "Close it with one tap"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Your gifts, *out of sight.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Holiday packages piling up on the porch? 🎁 Open the garage from your phone, watch the driver drop it inside, then close it. We install it in your home anywhere in Southwest Florida. Message us 🏠 #NaplesFL #SmartHome #GeoHomes #SmartGarage #HolidayShopping",
+  "tiktok_title": "Gifts left on the porch? Have them dropped in the garage instead 🎁"
+}

@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Tus regalos se quedan en la puerta?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Tus regalos se quedan *en la puerta?*", "dur": 2.8},
+    {"type": "text", "kicker": "Seguridad y tranquilidad", "text": "Que los dejen *adentro.*", "dur": 2.8},
+    {"type": "list", "title": "*Garaje y cámara:*", "items": ["Aviso cuando llega", "Ves al repartidor en vivo", "Abres el garaje desde lejos", "Lo cierras con un toque"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Tus regalos, *bajo techo.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Tus regalos se quedan en la puerta? 🎁 Abre el garaje desde el celular, mira al repartidor dejarlo y ciérralo. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠 #NaplesFL #SmartHome #CasaInteligente #GeoHomes #GarajeInteligente",
+  "tiktok_title": "¿Tus regalos se quedan en la puerta? Que los dejen en el garaje 🎁"
+}
