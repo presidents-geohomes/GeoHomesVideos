@@ -1,0 +1,15 @@
+{
+  "tipo": "imagen",
+  "carpeta": "planos/EN18",
+  "archivo": "p7_lily_cierra.png",
+  "formato": "9:16",
+  "referencias": [
+    "planos/EN18/ref_puerta_abierta.jpg",
+    "familias/familia_2/personajes/lily_cuerpo.png",
+    "familias/familia_2/personajes/biscuit_cuerpo.png"
+  ],
+  "prompt": "Edit the first photo. Keep the exact same entryway, camera angle, framing, white front door standing half open to the sunny porch, shiplap wall, framed picture, purple backpack hanging on the hook, console table, gray sofa arm in the foreground and the afternoon light, exactly as they are. The 9-year-old girl from the second photo (light brown ponytail, yellow t-shirt, denim shorts, white sneakers, no backpack on) stands at the door seen from behind, one hand flat on the edge of the door, pushing it closed. The fluffy orange tabby cat from the third photo sits calmly on the floor a step behind her, inside the house, small and realistic in size. Realistic photo, vertical, warm cozy family moment. No other people, no text, no brand names, no logos.",
+  "estado": "error",
+  "error": "Higgsfield: la generación falló (no se cobra). Detalle: {\"status\": \"failed\", \"error\": \"Your credit balance is too low to complete this request. Please top up your balance and try again.\", \"request_id\": \"01a23713-20f8-71e0-a1a3-4b8bc09a1dbd\", \"status_url\": \"https://api.higgsfield.ai/requests/01a23713-20f8-71e0-a1a3-4b8bc09a1dbd/status\", \"cancel_url\": \"https://api.higgsfield.ai/requests/01a23713-20f8-71e0-a1a3-4b8bc09a1dbd/cancel\", \"expires_at\": \"2026-12-09T14:05:32.144653+00:00\"}",
+  "fecha_error": "2026-12-02T14:05:32Z"
+}
