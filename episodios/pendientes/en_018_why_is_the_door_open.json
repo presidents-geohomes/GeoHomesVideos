@@ -1,0 +1,111 @@
+{
+  "id": "en_018_why_is_the_door_open",
+  "familia": "familia_2",
+  "serie": "Home, Simplified",
+  "carpeta": "series/ingles/EN18_why-is-the-door-open",
+  "archivo": "EN18.mp4",
+  "idioma": "en",
+  "sonido": "efectos",
+  "musica": {
+    "prompt": "Original warm afternoon instrumental for a cozy family smart-home story: opens with a light curious pizzicato and soft marimba motif (a small mystery: the front door left wide open and a curious cat), then resolves into a tender, reassuring theme with fingerpicked acoustic guitar and gentle piano, around 90 BPM, hopeful, homey, clean mix, no vocals, soft gentle ending."
+  },
+  "escenas": [
+    {
+      "clip": "banco/tomas/f2/f2-ent-lily-biscuit.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "3:15 PM · Lily's home from school",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Lily comes in through the wide-open front door and bends down to greet Biscuit."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-sal-videollamada.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "Video call with Dad · Front door still open",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Lily on the gray sofa in the living room, on a video call with Dad on her tablet (screen not visible)."
+    },
+    {
+      "clip": "banco/insertos/f2/f2-ins-sensor-puertas.mp4",
+      "duracion": 3,
+      "musica": "media",
+      "texto": "Front door sensor · Open 4 min · Alert to Mom",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "Close-up of the white contact sensor on the front door frame."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-emma-turno-celular.mp4",
+      "duracion": 4,
+      "musica": "media",
+      "prompt": "Emma at the hospital in her navy scrubs checks the alert on her phone (screen hidden) and taps it."
+    },
+    {
+      "clip": "planos/EN18/p5_altavoz_aviso.mp4",
+      "duracion": 3,
+      "musica": "media",
+      "texto": "Lily, close the front door, please",
+      "estilo_texto": "orden",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.4,
+      "prompt": "The kitchen speaker's light ring pulses as it plays Mom's reminder."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-ent-mochila.mp4",
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "3:20 PM · Front door · Closed",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Lily back at the entryway, front door shut, hangs her purple backpack on its hook."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-ent-biscuit.mp4",
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "Door locked · Biscuit safe inside",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Biscuit sits calmly inside, in front of the closed front door."
+    }
+  ],
+  "narracion": {
+    "voice_id": "MFZUKuGQUsGJPQjTS4wC",
+    "partes": [
+      {"escena": 1, "texto": "Lily's home. So why is the door open?", "desde": 0.1},
+      {"escena": 2, "texto": "She's on a call with Dad. Door forgotten.", "desde": 0.2},
+      {"escena": 3, "texto": "The door sensor notices, and tells Mom.", "desde": 0.1},
+      {"escena": 4, "texto": "She's on shift. One tap.", "desde": 0.4},
+      {"escena": 5, "texto": "The kitchen speaker reminds Lily.", "desde": 0.2},
+      {"escena": 6, "texto": "Door shut. Backpack on its hook.", "desde": 0.3},
+      {"escena": 7, "texto": "And Biscuit stays right where he belongs.", "desde": 0.2},
+      {"escena": "cierre", "texto": "Geo Homes. Home that keeps up.", "desde": 0.4}
+    ]
+  },
+  "cierre": {
+    "frase": "Home that keeps up.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Free visit & estimate · We make your home smart",
+      "Free estimate · Your current home, now smart",
+      "No-obligation quote · We make your home smart"
+    ],
+    "segundos": 3.5,
+    "musica": "media"
+  },
+  "subtitulos": false,
+  "portada": {
+    "imagen": "planos/EN18/portada_base.jpg",
+    "titulo": "Lily's home. So why is the door open?",
+    "etiqueta": "Home, Simplified · Ep. 18"
+  },
+  "notas": "Sensor de puerta (contacto) en la entrada + altavoz de la cocina que repite el recordatorio de Emma. Solo tomas del banco + aro del altavoz animado en local: Higgsfield sigue sin créditos (pruebas en18_p2 y en18_p7 fallaron 2026-12-02). Producido sin supervisión 2026-12-02. Temas propuestos: 1) Lily's home. So why is the door open? (sensor de puerta + altavoz) [elegido]; 2) It's 55° out. Who lit the fireplace? (chimenea + termostato al volver Emma) — necesita tomas de noche nuevas y se parece a ES08; 3) Who told Lily the laundry was done? (lavadora inteligente) — poco misterio y lavadora no está en la biblia."
+}
