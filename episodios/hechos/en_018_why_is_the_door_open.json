@@ -80,14 +80,46 @@
   "narracion": {
     "voice_id": "MFZUKuGQUsGJPQjTS4wC",
     "partes": [
-      {"escena": 1, "texto": "Lily's home. So why is the door open?", "desde": 0.1},
-      {"escena": 2, "texto": "She's on a call with Dad. Door forgotten.", "desde": 0.2},
-      {"escena": 3, "texto": "The door sensor notices, and tells Mom.", "desde": 0.1},
-      {"escena": 4, "texto": "She's on shift. One tap.", "desde": 0.4},
-      {"escena": 5, "texto": "The kitchen speaker reminds Lily.", "desde": 0.2},
-      {"escena": 6, "texto": "Door shut. Backpack on its hook.", "desde": 0.3},
-      {"escena": 7, "texto": "And Biscuit stays right where he belongs.", "desde": 0.2},
-      {"escena": "cierre", "texto": "Geo Homes. Home that keeps up.", "desde": 0.4}
+      {
+        "escena": 1,
+        "texto": "Lily's home. So why is the door open?",
+        "desde": 0.1
+      },
+      {
+        "escena": 2,
+        "texto": "She's on a call with Dad. Door forgotten.",
+        "desde": 0.2
+      },
+      {
+        "escena": 3,
+        "texto": "The door sensor notices, and tells Mom.",
+        "desde": 0.1
+      },
+      {
+        "escena": 4,
+        "texto": "She's on shift. One tap.",
+        "desde": 0.4
+      },
+      {
+        "escena": 5,
+        "texto": "The kitchen speaker reminds Lily.",
+        "desde": 0.2
+      },
+      {
+        "escena": 6,
+        "texto": "Door shut. Backpack on its hook.",
+        "desde": 0.3
+      },
+      {
+        "escena": 7,
+        "texto": "And Biscuit stays right where he belongs.",
+        "desde": 0.2
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Home that keeps up.",
+        "desde": 0.4
+      }
     ]
   },
   "cierre": {
@@ -107,5 +139,9 @@
     "titulo": "Lily's home. So why is the door open?",
     "etiqueta": "Home, Simplified · Ep. 18"
   },
-  "notas": "Sensor de puerta (contacto) en la entrada + altavoz de la cocina que repite el recordatorio de Emma. Solo tomas del banco + aro del altavoz animado en local: Higgsfield sigue sin créditos (pruebas en18_p2 y en18_p7 fallaron 2026-12-02). Producido sin supervisión 2026-12-02. Temas propuestos: 1) Lily's home. So why is the door open? (sensor de puerta + altavoz) [elegido]; 2) It's 55° out. Who lit the fireplace? (chimenea + termostato al volver Emma) — necesita tomas de noche nuevas y se parece a ES08; 3) Who told Lily the laundry was done? (lavadora inteligente) — poco misterio y lavadora no está en la biblia."
+  "notas": "Sensor de puerta (contacto) en la entrada + altavoz de la cocina que repite el recordatorio de Emma. Solo tomas del banco + aro del altavoz animado en local: Higgsfield sigue sin créditos (pruebas en18_p2 y en18_p7 fallaron 2026-12-02). Producido sin supervisión 2026-12-02. Temas propuestos: 1) Lily's home. So why is the door open? (sensor de puerta + altavoz) [elegido]; 2) It's 55° out. Who lit the fireplace? (chimenea + termostato al volver Emma) — necesita tomas de noche nuevas y se parece a ES08; 3) Who told Lily the laundry was done? (lavadora inteligente) — poco misterio y lavadora no está en la biblia.",
+  "estado": "hecho",
+  "video": "series/ingles/EN18_why-is-the-door-open/EN18.mp4",
+  "duracion": 26.0,
+  "fecha": "2026-12-02T14:18:11Z"
 }
