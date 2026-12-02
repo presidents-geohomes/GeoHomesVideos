@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Te vas de crucero estas fiestas?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Te vas de crucero *estas fiestas?*", "dur": 2.8},
+    {"type": "text", "kicker": "Florida y temporada", "text": "Tu casa, *en tu celular.*", "dur": 2.8},
+    {"type": "list", "title": "*Desde el barco:*", "items": ["Ves las cámaras", "Aviso si hay agua", "Luces con horario", "Revisas la puerta"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Tú de viaje, *tu casa al tanto.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Te vas de crucero estas fiestas? 🛳️ Mira las cámaras, revisa la puerta y deja las luces con horario desde el celular. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠 #NaplesFL #SmartHome #CasaInteligente #GeoHomes #ViajeDeFiestas",
+  "tiktok_title": "¿Te vas de crucero estas fiestas? Tu casa va en tu celular 🛳️"
+}

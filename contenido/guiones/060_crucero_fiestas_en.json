@@ -1,0 +1,13 @@
+{
+  "titulo": "Holiday cruise this year?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Taking a *holiday cruise?*", "dur": 2.8},
+    {"type": "text", "kicker": "Florida living", "text": "Bring your home *along.*", "dur": 2.8},
+    {"type": "list", "title": "*From the ship:*", "items": ["Check your cameras", "Leak alerts", "Lights on a schedule", "Check the front door"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "You relax, *your home reports in.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Cruising for the holidays? 🛳️ Check the cameras, the front door and keep the lights on a schedule, all from your phone. We install it in your home anywhere in Southwest Florida. Message us 🏠 #NaplesFL #SmartHome #GeoHomes #HolidayTravel #FloridaLiving",
+  "tiktok_title": "Holiday cruise? Keep an eye on your Florida home from the ship 🛳️"
+}
