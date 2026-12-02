@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
+El próximo video de texto toca el pilar 4 (Mito o pregunta frecuente).
 
 ## Banco de temas
 
@@ -220,6 +220,7 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 - ¿Domingo sin prisa? Escena "Domingo" con un toque (usado: 057)
 - ¿Tus hijos pierden la llave otra vez? Un código para cada uno (usado: 058)
 - ¿Tus regalos se quedan en la puerta? Que los dejen en el garaje (usado: 059)
+- ¿Te vas de crucero estas fiestas? Tu casa en tu celular desde el barco (usado: 060)
 
 ## Registro de videos
 
@@ -316,7 +317,9 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 
 | 059 | ¿Tus regalos se quedan en la puerta? (paquetes de las fiestas: aviso cuando llega, ver al repartidor en vivo, abrir el garaje desde lejos, cerrarlo con un toque) | Texto ES/EN | Seguridad y tranquilidad | No | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-01 (EN 12:00, ES 18:00) | Sí (contenido/guiones/059_regalos_garaje.json y _en) |
 
-Siguiente número: 060.
+| 060 | ¿Te vas de crucero estas fiestas? (viaje en las fiestas: ver las cámaras, aviso si hay agua, luces con horario, revisar la puerta desde el barco) | Texto ES/EN | Florida y temporada | No | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-02 (EN 12:00, ES 18:00) | Sí (contenido/guiones/060_crucero_fiestas.json y _en) |
+
+Siguiente número: 061.
 
 ## Series de familias (episodios con historia)
 
