@@ -143,5 +143,18 @@
   "estado": "hecho",
   "video": "series/ingles/EN18_why-is-the-door-open/EN18.mp4",
   "duracion": 26.0,
-  "fecha": "2026-12-02T14:18:11Z"
+  "fecha": "2026-12-02T14:18:11Z",
+  "publicacion": {
+    "metricool_id": 451060208,
+    "fecha": "2026-12-03T10:00:00",
+    "zona": "America/New_York",
+    "redes": [
+      "instagram",
+      "tiktok",
+      "facebook",
+      "youtube"
+    ],
+    "video": "series/ingles/EN18_why-is-the-door-open/EN18_con_portada.mp4",
+    "titulo": "Lily's home. So why is the door open? 🚪"
+  }
 }
