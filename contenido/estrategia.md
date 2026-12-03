@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 4 (Mito o pregunta frecuente).
+El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 ## Banco de temas
 
@@ -221,6 +221,7 @@ El próximo video de texto toca el pilar 4 (Mito o pregunta frecuente).
 - ¿Tus hijos pierden la llave otra vez? Un código para cada uno (usado: 058)
 - ¿Tus regalos se quedan en la puerta? Que los dejen en el garaje (usado: 059)
 - ¿Te vas de crucero estas fiestas? Tu casa en tu celular desde el barco (usado: 060)
+- ¿Tu casa va a parecer una nave? Se ve como tu casa, solo que más lista (usado: 061)
 
 ## Registro de videos
 
@@ -319,7 +320,9 @@ El próximo video de texto toca el pilar 4 (Mito o pregunta frecuente).
 
 | 060 | ¿Te vas de crucero estas fiestas? (viaje en las fiestas: ver las cámaras, aviso si hay agua, luces con horario, revisar la puerta desde el barco) | Texto ES/EN | Florida y temporada | No | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-02 (EN 12:00, ES 18:00) | Sí (contenido/guiones/060_crucero_fiestas.json y _en) |
 
-Siguiente número: 061.
+| 061 | ¿Tu casa va a parecer una nave? (mito: casi ni se nota: interruptores de diseño limpio, sensores pequeños y discretos, cámaras que combinan, persianas que lucen igual) | Texto ES/EN | Mito o pregunta frecuente | No | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-12-03 (EN 12:00, ES 18:00) | Sí (contenido/guiones/061_casa_nave.json y _en) |
+
+Siguiente número: 062.
 
 ## Series de familias (episodios con historia)
 
