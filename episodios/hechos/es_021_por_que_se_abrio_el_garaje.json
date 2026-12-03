@@ -1,0 +1,151 @@
+{
+  "id": "es_021_por_que_se_abrio_el_garaje",
+  "familia": "familia_1",
+  "serie": "Casa que te entiende",
+  "carpeta": "series/espanol/ES21_por-que-se-abrio-el-garaje",
+  "archivo": "ES21.mp4",
+  "idioma": "es",
+  "musica": {
+    "prompt": "Curious, lightly suspenseful cool-morning opening for the first ten seconds (soft plucked notes, a low gentle pulse and quiet felt piano asking a question), then it resolves into warm, reassuring relief as a garage door opens to the morning sun: warm fingerpicked acoustic guitar and light piano around 95 BPM, fresh golden sunrise, calm and safe feeling, clean mix, instrumental, no vocals, gentle fading ending."
+  },
+  "escenas": [
+    {
+      "clip": "banco/tomas/f1/f1-ext-amanecer.mp4",
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "7:00 a. m. · 54 °F afuera",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The house at sunrise from the street, garage door closed."
+    },
+    {
+      "clip": "banco/tomas/f1/f1-coc-desayuno.mp4",
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Daniel enciende la pickup a distancia",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Daniel and Mariana have breakfast at the kitchen island, seen from behind."
+    },
+    {
+      "clip": "planos/ES21/p2_pickup_encendida.mp4",
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Garaje · Pickup encendida · Puerta cerrada",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "Inside the closed garage the black pickup's headlights turn on, engine running."
+    },
+    {
+      "clip": "planos/ES21/p4_detector_rojo.mp4",
+      "duracion": 3,
+      "musica": "media",
+      "texto": "Detector del garaje · Monóxido subiendo",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "The smoke and carbon monoxide detector's ring light glows red and pulses."
+    },
+    {
+      "clip": "planos/ES21/p5_garaje_se_abre.mp4",
+      "duracion": 4.5,
+      "musica": "alta",
+      "musica_desde": 1.0,
+      "texto": "Garaje · Se abre solo · Entra aire",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The garage door rises on its own and morning sunlight pours in."
+    },
+    {
+      "clip": "banco/tomas/f1/f1-coc-celular.mp4",
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Aviso a Mariana y Daniel · Garaje abierto",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Mariana checks her phone at the kitchen island, screen hidden."
+    },
+    {
+      "clip": "planos/ES21/p7_garaje_abierto.mp4",
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "7:05 a. m. · Aire limpio · Listo para salir",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The open garage full of sunlight, the pickup ready to go."
+    }
+  ],
+  "narracion": {
+    "voice_id": "dlGxemPxFMTY7iXagmOj",
+    "partes": [
+      {
+        "escena": 1,
+        "texto": "¿Por qué se abrió el garaje solo?",
+        "desde": 0.2
+      },
+      {
+        "escena": 2,
+        "texto": "Daniel encendió la pickup desde la cocina,",
+        "desde": 0.2
+      },
+      {
+        "escena": 3,
+        "texto": "pero el garaje seguía cerrado.",
+        "desde": 0.3
+      },
+      {
+        "escena": 4,
+        "texto": "El monóxido no se ve ni se huele.",
+        "desde": 0.1
+      },
+      {
+        "escena": 5,
+        "texto": "El detector lo nota y la casa abre el garaje.",
+        "desde": 0.2
+      },
+      {
+        "escena": 6,
+        "texto": "Y les avisa a los dos.",
+        "desde": 0.3
+      },
+      {
+        "escena": 7,
+        "texto": "Aire limpio antes de salir.",
+        "desde": 0.2
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Tu casa, a tu ritmo.",
+        "desde": 0.4
+      }
+    ]
+  },
+  "cierre": {
+    "frase": "Tu casa, a tu ritmo.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Visita y estimado sin costo · Convertimos tu casa en inteligente",
+      "Estimado gratis · Tu casa actual, ahora inteligente",
+      "Cotiza sin compromiso · Hacemos tu casa inteligente"
+    ],
+    "segundos": 3.5,
+    "musica": "baja"
+  },
+  "subtitulos": true,
+  "portada": {
+    "imagen": "planos/ES21/portada_base.jpg",
+    "titulo": "¿Por qué se abrió el garaje solo?",
+    "etiqueta": "Casa que te entiende · Ep. 21"
+  },
+  "notas": "Detector de humo y monóxido del garaje (aparato protagonista nuevo en la serie) + rutina que abre el garaje y avisa. Tomas del banco + efectos locales (planos/ES21/efectos_es21.py: faros de la pickup, aro del detector en rojo, puerta del garaje que sube entre las tomas cerrado/abierto, mismo encuadre). Higgsfield sin créditos según los últimos intentos (2026-12-02), así que no se generaron fotos nuevas. Producido sin supervisión 2026-12-03. Temas propuestos: 1) ¿Por qué se abrió el garaje solo? (detector de CO + garaje) [elegido: misterio fuerte, real en mañanas frías de diciembre]; 2) ¿Por qué la casa no huele a parrilla? (purificador) — mismo aparato que EN10; 3) ¿Quién cortó el césped del jardinero? (podadora robot) — mismo aparato y gancho que EN08.",
+  "estado": "hecho",
+  "video": "series/espanol/ES21_por-que-se-abrio-el-garaje/ES21.mp4",
+  "duracion": 25.0,
+  "fecha": "2026-12-03T14:19:20Z"
+}
