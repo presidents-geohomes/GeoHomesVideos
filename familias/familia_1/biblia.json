@@ -63,7 +63,7 @@
  "vehiculos": {
   "pickup_daniel": {
    "foto": "familias/familia_1/vehiculos/pickup_daniel.png",
-   "descripcion": "Pickup full-size negra de 2020 con la forma de una F-150 (cabina doble, caja corta), SIN emblemas ni logos, rines negros.",
+   "descripcion": "Pickup full-size negra de 2020 con la forma de una F-150 (cabina doble, caja corta), SIN emblemas ni logos, rines negros. Tiene arranque a distancia (en las mañanas frías Daniel la enciende desde la cocina, ES21).",
    "lugar": "Lado IZQUIERDO del garaje (mirando desde la calle)."
   },
   "sedan_mariana": {
@@ -110,7 +110,8 @@
   "sensor_movimiento": "Sensor de movimiento blanco (sin logo) en la pared de la sala; cuando detecta algo con la alarma activada, la cámara de la sala revisa antes de que suene la sirena (añadido en ES12, 2026-11-02).",
   "ventiladores_lanai": "Ventiladores de techo inteligentes en el techo del lanai (negros con aspas de madera oscura y luz redonda, sin logo). La rutina de la casa los enciende cuando la cámara del lanai ve a Floyd afuera con calor y los apaga cuando él vuelve a entrar por su puerta (añadidos en ES14, 2026-11-09).",
   "calentador": "Calentador de agua inteligente (tanque blanco con controlador blanco de pantalla pequeña, sin logo) en el garaje, en la pared junto al sedán rojo. La rutina de la casa lo enciende unos 20 minutos antes de la alarma de Daniel (6:00 a. m.) y lo pone en pausa cuando no hace falta (añadido en ES17, 2026-11-19).",
-  "reflector_camara": "Reflector con cámara negro con dos paneles de luz (sin logo) bajo el alero sobre el garaje; es la cámara del garaje. Se enciende solo al anochecer, ilumina la entrada y vigila la pickup de Daniel cuando duerme afuera cargada de herramientas; si detecta a alguien de noche: luz fuerte, sirena y aviso al celular (añadido en ES18, 2026-11-23)."
+  "reflector_camara": "Reflector con cámara negro con dos paneles de luz (sin logo) bajo el alero sobre el garaje; es la cámara del garaje. Se enciende solo al anochecer, ilumina la entrada y vigila la pickup de Daniel cuando duerme afuera cargada de herramientas; si detecta a alguien de noche: luz fuerte, sirena y aviso al celular (añadido en ES18, 2026-11-23).",
+  "detector_humo_co": "Detectores de humo y monóxido inteligentes (blancos, redondos, con aro de luz, sin logo): uno en el pasillo junto a la cocina y otro en el garaje, en la pared de la puerta a la lavandería. Aro verde = normal, rojo = alerta. Si el del garaje detecta monóxido, la rutina de la casa abre la puerta del garaje sola y avisa al celular de Daniel y Mariana (añadido en ES21, 2026-12-03)."
  },
  "set": {
   "_nota": "Fotos fijas aprobadas. Cada plano de un episodio parte de una de estas fotos (o de una edición de ellas con Grok usando la foto como referencia).",
