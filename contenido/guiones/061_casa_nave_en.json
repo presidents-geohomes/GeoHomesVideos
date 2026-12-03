@@ -1,0 +1,13 @@
+{
+  "titulo": "Will your home look like a spaceship?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Will your home look like *a spaceship?*", "dur": 2.8},
+    {"type": "text", "kicker": "Myth vs. fact", "text": "It looks like your home. *Just smarter.*", "dur": 2.8},
+    {"type": "list", "title": "*You barely notice:*", "items": ["Clean, simple switches", "Small, quiet sensors", "Cameras that blend in", "Shades that look the same"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Your style, *just smarter.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Worried a smart home looks like a sci-fi set? 🚀 It doesn't. It still looks like your home, just smarter. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #MythVsFact #HomeDesign",
+  "tiktok_title": "Does a smart home look like a spaceship? Myth vs. fact 🚀"
+}

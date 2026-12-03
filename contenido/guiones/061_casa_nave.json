@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Tu casa va a parecer una nave?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Tu casa va a parecer *una nave?*", "dur": 2.8},
+    {"type": "text", "kicker": "Mito o verdad", "text": "Se ve como tu casa. *Solo que más lista.*", "dur": 2.8},
+    {"type": "list", "title": "*Casi ni se nota:*", "items": ["Interruptores de diseño limpio", "Sensores pequeños y discretos", "Cámaras que combinan", "Persianas que lucen igual"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Tu estilo, *más inteligente.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Casa inteligente = casa de película futurista? 🚀 Para nada: se ve como tu casa, solo que más lista. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠 #NaplesFL #SmartHome #CasaInteligente #GeoHomes #MitoOVerdad",
+  "tiktok_title": "¿Casa inteligente es casa de nave espacial? Mito 🚀"
+}
