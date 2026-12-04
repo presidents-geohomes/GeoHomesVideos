@@ -1,0 +1,13 @@
+{
+  "titulo": "Working out at home today?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Working out *at home today?*", "dur": 2.8},
+    {"type": "text", "kicker": "Workout Scene", "text": "One tap and *your living room is ready.*", "dur": 2.8},
+    {"type": "list", "title": "*With one tap:*", "items": ["AC cools things down", "Fan kicks on", "Bright, clear lights", "Your music starts"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "You sweat, *your home handles it.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Home workout today? 💪 One tap cools the room, starts the fan and gets your music going. We install it in your home anywhere in Southwest Florida. Message us 🏠\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #HomeWorkout #SmartLiving",
+  "tiktok_title": "Home workout? One tap and your living room is ready 💪"
+}
