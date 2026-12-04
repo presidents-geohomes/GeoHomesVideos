@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
+El próximo video de texto toca el pilar 1 (Molestia diaria).
 
 ## Banco de temas
 
@@ -222,6 +222,7 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 - ¿Tus regalos se quedan en la puerta? Que los dejen en el garaje (usado: 059)
 - ¿Te vas de crucero estas fiestas? Tu casa en tu celular desde el barco (usado: 060)
 - ¿Tu casa va a parecer una nave? Se ve como tu casa, solo que más lista (usado: 061)
+- ¿Hoy toca ejercicio en casa? Escena "Ejercicio" con un toque (usado: 062)
 
 ## Registro de videos
 
@@ -322,7 +323,9 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 | 061 | ¿Tu casa va a parecer una nave? (mito: casi ni se nota: interruptores de diseño limpio, sensores pequeños y discretos, cámaras que combinan, persianas que lucen igual) | Texto ES/EN | Mito o pregunta frecuente | No | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-12-03 (EN 12:00, ES 18:00) | Sí (contenido/guiones/061_casa_nave.json y _en) |
 
-Siguiente número: 062.
+| 062 | ¿Hoy toca ejercicio en casa? (escena "Ejercicio": aire más fresco, ventilador encendido, luz clara y brillante, tu música en la sala) | Texto ES/EN | Escenas y estilo de vida | Sí | es_reggaeton_suave / en_upbeat_pop | Hecho y programado 2026-12-04 (EN 12:00, ES 18:00) | Sí (contenido/guiones/062_ejercicio_casa.json y _en) |
+
+Siguiente número: 063.
 
 ## Series de familias (episodios con historia)
 
