@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 1 (Molestia diaria).
+El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 
 ## Banco de temas
 
@@ -223,6 +223,7 @@ El próximo video de texto toca el pilar 1 (Molestia diaria).
 - ¿Te vas de crucero estas fiestas? Tu casa en tu celular desde el barco (usado: 060)
 - ¿Tu casa va a parecer una nave? Se ve como tu casa, solo que más lista (usado: 061)
 - ¿Hoy toca ejercicio en casa? Escena "Ejercicio" con un toque (usado: 062)
+- ¿Otra vez el aire con la puerta abierta? Sensor de puerta que pausa el aire (usado: 063)
 
 ## Registro de videos
 
@@ -325,7 +326,9 @@ El próximo video de texto toca el pilar 1 (Molestia diaria).
 
 | 062 | ¿Hoy toca ejercicio en casa? (escena "Ejercicio": aire más fresco, ventilador encendido, luz clara y brillante, tu música en la sala) | Texto ES/EN | Escenas y estilo de vida | Sí | es_reggaeton_suave / en_upbeat_pop | Hecho y programado 2026-12-04 (EN 12:00, ES 18:00) | Sí (contenido/guiones/062_ejercicio_casa.json y _en) |
 
-Siguiente número: 063.
+| 063 | ¿Otra vez el aire con la puerta abierta? (sensor de puerta + termostato: el aire se pausa solo, aviso al celular, ves qué puerta fue, vuelve al cerrarla) | Texto ES/EN | Molestia diaria | No | es_tropical_alegre / en_funk_groove | Hecho y programado 2026-12-05 (EN 12:00, ES 18:00) | Sí (contenido/guiones/063_puerta_aire.json y _en) |
+
+Siguiente número: 064.
 
 ## Series de familias (episodios con historia)
 
