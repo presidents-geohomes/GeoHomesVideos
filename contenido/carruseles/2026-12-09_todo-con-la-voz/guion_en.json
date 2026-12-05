@@ -1,0 +1,50 @@
+{
+  "titulo": "Getting up is hard?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/bocina-inteligente.jpg",
+      "etiqueta": "VOICE CONTROL",
+      "titulo": "Is getting up a struggle?",
+      "texto": "Your home listens to your voice."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A bad knee, surgery, or just age",
+      "texto": "Crossing the house for a switch wears you out."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/control-persianas.jpg",
+      "etiqueta": "FROM THE COUCH",
+      "titulo": "\"Open the blinds\"",
+      "texto": "And they open. You stay put."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/bocina-inteligente_2.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Lights by voice",
+        "Blinds without getting up",
+        "AC just how you like it",
+        "See who's at the door"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us VOICE",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Is getting up a struggle? 🗣️ Lights, blinds and AC by voice, no trips across the house. Free estimate. Text us VOICE or call (239) 204-6336.\n\n#SmartHome #VoiceControl #SouthwestFlorida #BonitaSprings #GeoHomes",
+  "tiktok_title": "Getting up is hard? Your home listens to your voice 🗣️"
+}

@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Quién más tiene la llave?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/cerradura-inteligente.jpg",
+      "etiqueta": "CERRADURA INTELIGENTE",
+      "titulo": "¿Casa nueva? ¿Quién más tiene la llave?",
+      "texto": "Empieza tu casa con códigos propios."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Te dieron las llaves",
+      "texto": "Pero no sabes cuántas copias andan por ahí."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/cerradura-inteligente_1.jpg",
+      "etiqueta": "DÍA DE LA MUDANZA",
+      "titulo": "Códigos nuevos desde el día uno",
+      "texto": "Tú decides quién entra."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/camara-exterior_1.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Un código para cada quien",
+        "Aviso de quién entró",
+        "Cámaras para ver la entrada",
+        "Todo en una app"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos LLAVE",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Casa nueva? ¿Quién más tiene la llave? 🔑 Empieza con códigos propios y mira tu entrada desde el celular. Estimado gratis. Escríbenos LLAVE o llama al (239) 204-6336.\n\n#CasaInteligente #CasaNueva #SuroesteDeFlorida #LehighAcres #GeoHomes",
+  "tiktok_title": "¿Casa nueva? ¿Quién más tiene la llave? 🔑"
+}

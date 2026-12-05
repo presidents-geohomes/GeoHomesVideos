@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Levantarte cuesta?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/bocina-inteligente.jpg",
+      "etiqueta": "CONTROL POR VOZ",
+      "titulo": "¿Levantarte te cuesta?",
+      "texto": "Tu casa te hace caso con la voz."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Una rodilla, una cirugía, la edad",
+      "texto": "Cruzar la casa por un interruptor cansa."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/control-persianas.jpg",
+      "etiqueta": "DESDE EL SOFÁ",
+      "titulo": "\"Sube las persianas\"",
+      "texto": "Y suben. Sin pararte."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/bocina-inteligente_2.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Luces con la voz",
+        "Persianas sin levantarte",
+        "Aire a tu gusto",
+        "Ves quién toca la puerta"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos VOZ",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Levantarte te cuesta? 🗣️ Luces, persianas y aire con la voz, sin cruzar la casa. Estimado gratis. Escríbenos VOZ o llama al (239) 204-6336.\n\n#CasaInteligente #ControlPorVoz #SuroesteDeFlorida #BonitaSprings #GeoHomes",
+  "tiktok_title": "¿Levantarte te cuesta? Tu casa te hace caso con la voz 🗣️"
+}

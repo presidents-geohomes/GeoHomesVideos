@@ -1,0 +1,50 @@
+{
+  "titulo": "Does your mom live alone?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/sensor-movimiento.jpg",
+      "etiqueta": "MOTION SENSOR",
+      "titulo": "Does your mom live alone?",
+      "texto": "Know her day started, without calling five times."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "You call. No answer.",
+      "texto": "And the worrying starts at work."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/sensor-movimiento_1.jpg",
+      "etiqueta": "8:00 A.M.",
+      "titulo": "Movement in the hallway",
+      "texto": "You get a heads-up: she's up."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/timbre-video.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Motion alerts at home",
+        "See who's at her door",
+        "A code for her caregiver",
+        "Lights that turn on alone"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us FAMILY",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Does your mom live alone? 💙 A phone alert lets you know her day started, and you can see who's at her door. Free estimate. Text us FAMILY or call (239) 204-6336.\n\n#SmartHome #AgingInPlace #SouthwestFlorida #FortMyers #GeoHomes",
+  "tiktok_title": "Mom lives alone? Know her day started, no 5 calls 💙"
+}

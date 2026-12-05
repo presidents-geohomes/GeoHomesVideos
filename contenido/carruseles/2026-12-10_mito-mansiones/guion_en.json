@@ -1,0 +1,50 @@
+{
+  "titulo": "Myth: only for mansions",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/interruptor.jpg",
+      "etiqueta": "MYTH VS. REALITY",
+      "titulo": "\"That's only for mansions\"",
+      "texto": "Are you sure?"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "You picture movie houses",
+      "texto": "But your everyday home can do it too."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/termostato_1.jpg",
+      "etiqueta": "REALITY",
+      "titulo": "It works in homes of any size",
+      "texto": "Villa, ranch or duplex."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/timbre-video_1.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Pick only what you need",
+        "Fits your current home",
+        "No new build",
+        "All from your phone"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us HOME",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "\"Smart homes are only for mansions\"? 🏠 They work in homes of any size, and you pick only what you need. Free estimate. Text us HOME or call (239) 204-6336.\n\n#SmartHome #MythBusting #SouthwestFlorida #CapeCoral #GeoHomes",
+  "tiktok_title": "Smart homes are only for mansions? Myth 🏠"
+}

@@ -1,0 +1,50 @@
+{
+  "titulo": "Baby finally asleep?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/interruptor-dimmer.jpg",
+      "etiqueta": "SMART DIMMER",
+      "titulo": "Baby finally asleep?",
+      "texto": "Don't let the house wake them up."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "You tiptoe in",
+      "texto": "Reach for the switch and... click. Full blast."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/bocina-inteligente_1.jpg",
+      "etiqueta": "\"NAP TIME\" SCENE",
+      "titulo": "Soft light, soft sound",
+      "texto": "By voice or from your phone."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/camara-interior_1.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Dim lights, hands-free",
+        "Soothing sound for sleep",
+        "Watch live from the kitchen",
+        "Room temp just right"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us BABY",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Baby finally asleep? 👶 Soft light, soothing sound, and a live look from the kitchen. Free estimate. Text us BABY or call (239) 204-6336.\n\n#SmartHome #NewParents #SouthwestFlorida #Estero #GeoHomes",
+  "tiktok_title": "Baby finally asleep? Don't let the house wake them 👶"
+}

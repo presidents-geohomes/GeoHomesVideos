@@ -1,0 +1,50 @@
+{
+  "titulo": "Mito: solo para mansiones",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/interruptor.jpg",
+      "etiqueta": "MITO VS. REALIDAD",
+      "titulo": "\"Eso es solo para mansiones\"",
+      "texto": "¿Seguro?"
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Piensas en casas de película",
+      "texto": "Pero tu casa de siempre también puede."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/termostato_1.jpg",
+      "etiqueta": "REALIDAD",
+      "titulo": "Funciona en casas de todo tamaño",
+      "texto": "Villa, casa de un piso o dúplex."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/timbre-video_1.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Eliges lo que necesitas",
+        "Se instala en tu casa actual",
+        "Sin construcción nueva",
+        "Todo desde tu celular"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos CASA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿\"Eso es solo para mansiones\"? 🏠 Funciona en casas de todo tamaño, y eliges solo lo que necesitas. Estimado gratis. Escríbenos CASA o llama al (239) 204-6336.\n\n#CasaInteligente #MitoORealidad #SuroesteDeFlorida #CapeCoral #GeoHomes",
+  "tiktok_title": "¿Casa inteligente solo para mansiones? Mito 🏠"
+}

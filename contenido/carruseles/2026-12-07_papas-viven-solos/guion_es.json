@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Tu mamá vive sola?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/sensor-movimiento.jpg",
+      "etiqueta": "SENSOR DE MOVIMIENTO",
+      "titulo": "¿Tu mamá vive sola?",
+      "texto": "Sabes que su día empezó, sin llamarla cinco veces."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Llamas y no contesta",
+      "texto": "Y empiezas a preocuparte desde el trabajo."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/sensor-movimiento_1.jpg",
+      "etiqueta": "8:00 A. M.",
+      "titulo": "Movimiento en el pasillo",
+      "texto": "Te llega un aviso: ya se levantó."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/timbre-video.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Aviso de movimiento en casa",
+        "Ves quién toca su puerta",
+        "Código para quien la cuida",
+        "Luces que se prenden solas"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos FAMILIA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Tu mamá vive sola? 💙 Un aviso en tu celular te dice que su día empezó, y ves quién toca su puerta. Estimado gratis. Escríbenos FAMILIA o llama al (239) 204-6336.\n\n#CasaInteligente #CuidarAMamá #SuroesteDeFlorida #FortMyers #GeoHomes",
+  "tiktok_title": "¿Tu mamá vive sola? Así sabes que su día empezó 💙"
+}

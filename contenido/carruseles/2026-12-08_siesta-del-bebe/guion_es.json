@@ -1,0 +1,50 @@
+{
+  "titulo": "¿El bebé por fin se durmió?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/interruptor-dimmer.jpg",
+      "etiqueta": "DIMMER INTELIGENTE",
+      "titulo": "¿El bebé por fin se durmió?",
+      "texto": "Que la casa no lo despierte."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Entras de puntillas",
+      "texto": "Buscas el interruptor y... ¡clic! Luz a todo."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/bocina-inteligente_1.jpg",
+      "etiqueta": "ESCENA \"SIESTA\"",
+      "titulo": "Luz bajita y sonido suave",
+      "texto": "Con la voz o desde el celular."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/camara-interior_1.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Luz tenue sin tocar nada",
+        "Ruido suave para dormir",
+        "Míralo en vivo desde la cocina",
+        "Aire a su gusto"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos BEBE",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿El bebé por fin se durmió? 👶 Luz bajita, sonido suave y lo ves en vivo desde la cocina. Estimado gratis. Escríbenos BEBE o llama al (239) 204-6336.\n\n#CasaInteligente #MamáPrimeriza #SuroesteDeFlorida #Estero #GeoHomes",
+  "tiktok_title": "¿El bebé por fin se durmió? Que la casa no lo despierte 👶"
+}

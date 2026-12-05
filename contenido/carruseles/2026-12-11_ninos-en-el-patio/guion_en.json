@@ -1,0 +1,50 @@
+{
+  "titulo": "Kids out back?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/pantalla-inteligente.jpg",
+      "etiqueta": "SMART DISPLAY + CAMERA",
+      "titulo": "Kids out back while you cook?",
+      "texto": "Keep an eye on them, pan in hand."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Back and forth to the window",
+      "texto": "And dinner starts to burn."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/camara-exterior_2.jpg",
+      "etiqueta": "IN THE KITCHEN",
+      "titulo": "The backyard on screen",
+      "texto": "Live video while you cook."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/pantalla-inteligente_1.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Live backyard view",
+        "Alert if the gate opens",
+        "Talk through the camera",
+        "On your phone too"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us YARD",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Kids out back while you cook? 👀 Watch them live on the kitchen display and talk through the camera. Free estimate. Text us YARD or call (239) 204-6336.\n\n#SmartHome #HomeCameras #SouthwestFlorida #Naples #GeoHomes",
+  "tiktok_title": "Kids out back while you cook? Watch them like this 👀"
+}

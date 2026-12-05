@@ -1,0 +1,50 @@
+{
+  "titulo": "Who else has a key?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/cerradura-inteligente.jpg",
+      "etiqueta": "SMART LOCK",
+      "titulo": "New home? Who else has a key?",
+      "texto": "Start fresh with your own codes."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "You got the keys",
+      "texto": "No idea how many copies are still out there."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/cerradura-inteligente_1.jpg",
+      "etiqueta": "MOVE-IN DAY",
+      "titulo": "New codes from day one",
+      "texto": "You decide who gets in."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/camara-exterior_1.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "A code for each person",
+        "Know who came in",
+        "Cameras on the front door",
+        "All in one app"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us KEY",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "New home? Who else has a key? 🔑 Start fresh with your own codes and see your front door from your phone. Free estimate. Text us KEY or call (239) 204-6336.\n\n#SmartHome #NewHomeowner #SouthwestFlorida #LehighAcres #GeoHomes",
+  "tiktok_title": "Just bought a home? Who else has a key? 🔑"
+}
