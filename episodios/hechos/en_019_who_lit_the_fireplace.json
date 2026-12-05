@@ -132,5 +132,18 @@
   "estado": "hecho",
   "video": "series/ingles/EN19_who-lit-the-fireplace/EN19.mp4",
   "duracion": 25.0,
-  "fecha": "2026-12-05T14:13:53Z"
+  "fecha": "2026-12-05T14:13:53Z",
+  "publicacion": {
+    "metricool_id": 455432864,
+    "fecha": "2026-12-06T10:00:00",
+    "zona": "America/New_York",
+    "redes": [
+      "instagram",
+      "tiktok",
+      "facebook",
+      "youtube"
+    ],
+    "video": "series/ingles/EN19_who-lit-the-fireplace/EN19_con_portada.mp4",
+    "titulo": "It's 52° in Naples. Who lit the fireplace? 🔥"
+  }
 }
