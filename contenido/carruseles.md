@@ -54,6 +54,12 @@ nunca solo Naples. Caption: 2-3 frases cortas + EXACTAMENTE 5 hashtags.
 | 2026-12-02/03 | Mito "hay que cambiar toda la casa" | empieza por un aparato (termostato) y agrega más cuando quieras, todo en una app |
 | 2026-12-03/04 | Regalo de Navidad para los papás (temporada) | regalo que usan todo el año: luces con la voz, timbre con video, código para la familia |
 | 2026-12-04/05 | Trabajas de noche (rutina) | duermes de día: un toque baja las persianas y deja el aire fresco; timbre en silencio |
+| 2026-12-06/07 | Casa recién comprada (situación) | ¿quién más tiene la llave? códigos propios desde el día de la mudanza, aviso de quién entró, cámara en la entrada |
+| 2026-12-07/08 | Papás que viven solos (cuidado a distancia) | ¿tu mamá vive sola? aviso de movimiento en la mañana, ves quién toca su puerta, código para quien la cuida |
+| 2026-12-08/09 | Siesta del bebé (escena) | ¿el bebé por fin se durmió? luz bajita con dimmer, sonido suave en la bocina, verlo en vivo desde la cocina |
+| 2026-12-09/10 | Movilidad reducida / todo con la voz | ¿levantarte te cuesta? luces, persianas y aire con la voz sin cruzar la casa |
+| 2026-12-10/11 | Mito "eso es solo para mansiones" | funciona en casas de todo tamaño (villa, un piso, dúplex); eliges solo lo que necesitas |
+| 2026-12-11/12 | Niños en el patio (pantalla + cámara) | ¿los niños en el patio y tú cocinando? patio en vivo en la pantalla de la cocina, aviso del portón, hablarles por la cámara |
 
 ## Temas sugeridos aún sin usar
-escenas (me voy / buenas noches: ya muy usadas en videos, buscar otro gancho) · casa de vacaciones / snowbirds (muy usado en videos)
+escenas (me voy / buenas noches: ya muy usadas en videos, buscar otro gancho) · casa de vacaciones / snowbirds (muy usado en videos) · ideas aún libres: casa prefabricada/manufactured (tipo de casa) · sol de la tarde en la sala (persianas por horario) · fiesta de fin de año en casa
