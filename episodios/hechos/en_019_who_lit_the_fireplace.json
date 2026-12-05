@@ -74,13 +74,41 @@
   "narracion": {
     "voice_id": "MFZUKuGQUsGJPQjTS4wC",
     "partes": [
-      {"escena": 1, "texto": "It's fifty-two in Naples. Who lit the fire?", "desde": 0.1},
-      {"escena": 2, "texto": "The house feels the chill first.", "desde": 0.1},
-      {"escena": 3, "texto": "Emma and Lily feel it too.", "desde": 0.3},
-      {"escena": 4, "texto": "Emma just asks the house.", "desde": 0.2},
-      {"escena": 5, "texto": "Nobody touches it. The fireplace lights itself.", "desde": 0.3},
-      {"escena": 6, "texto": "Heat's on. Movie night, nice and warm.", "desde": 0.3},
-      {"escena": "cierre", "texto": "Geo Homes. Home that keeps up.", "desde": 0.4}
+      {
+        "escena": 1,
+        "texto": "It's fifty-two in Naples. Who lit the fire?",
+        "desde": 0.1
+      },
+      {
+        "escena": 2,
+        "texto": "The house feels the chill first.",
+        "desde": 0.1
+      },
+      {
+        "escena": 3,
+        "texto": "Emma and Lily feel it too.",
+        "desde": 0.3
+      },
+      {
+        "escena": 4,
+        "texto": "Emma just asks the house.",
+        "desde": 0.2
+      },
+      {
+        "escena": 5,
+        "texto": "Nobody touches it. The fireplace lights itself.",
+        "desde": 0.3
+      },
+      {
+        "escena": 6,
+        "texto": "Heat's on. Movie night, nice and warm.",
+        "desde": 0.3
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Home that keeps up.",
+        "desde": 0.4
+      }
     ]
   },
   "cierre": {
@@ -100,5 +128,9 @@
     "titulo": "It's 52° in Naples. Who lit the fire?",
     "etiqueta": "Home, Simplified · Ep. 19"
   },
-  "notas": "Chimenea de gas con interruptor inteligente (aparato protagonista nuevo en la serie, añadido a la biblia) + termostato en calefacción, con orden de voz al altavoz de la cocina. Tomas del banco + efectos locales (planos/EN19/efectos_en19.py: termostato con luz de noche, aro del altavoz de noche, chimenea que se enciende). Higgsfield sin créditos según los últimos intentos (2026-12-02), así que no se generaron fotos nuevas. Producido sin supervisión 2026-12-05. Temas propuestos: 1) It's 52° in Naples. Who lit the fire? (chimenea inteligente + calefacción en el primer frente frío) [elegido: misterio claro, aparato nunca usado, muy de diciembre]; 2) Why is Biscuit staring at his water? (aviso de fuente vacía) — necesitaba tomas nuevas de Lily rellenando la fuente; 3) Who paused Lily's tablet? (Wi-Fi con horario de tareas) — sin tomas del router y tono más de control que de cariño."
+  "notas": "Chimenea de gas con interruptor inteligente (aparato protagonista nuevo en la serie, añadido a la biblia) + termostato en calefacción, con orden de voz al altavoz de la cocina. Tomas del banco + efectos locales (planos/EN19/efectos_en19.py: termostato con luz de noche, aro del altavoz de noche, chimenea que se enciende). Higgsfield sin créditos según los últimos intentos (2026-12-02), así que no se generaron fotos nuevas. Producido sin supervisión 2026-12-05. Temas propuestos: 1) It's 52° in Naples. Who lit the fire? (chimenea inteligente + calefacción en el primer frente frío) [elegido: misterio claro, aparato nunca usado, muy de diciembre]; 2) Why is Biscuit staring at his water? (aviso de fuente vacía) — necesitaba tomas nuevas de Lily rellenando la fuente; 3) Who paused Lily's tablet? (Wi-Fi con horario de tareas) — sin tomas del router y tono más de control que de cariño.",
+  "estado": "hecho",
+  "video": "series/ingles/EN19_who-lit-the-fireplace/EN19.mp4",
+  "duracion": 25.0,
+  "fecha": "2026-12-05T14:13:53Z"
 }
