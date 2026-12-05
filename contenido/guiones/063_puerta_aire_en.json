@@ -1,0 +1,13 @@
+{
+  "titulo": "AC running with the door wide open?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "AC running *with the door open again?*", "dur": 2.8},
+    {"type": "text", "kicker": "Daily hassle", "text": "Your home *notices.*", "dur": 2.8},
+    {"type": "list", "title": "*If it's left open:*", "items": ["AC pauses on its own", "You get an alert", "See which door", "Resumes once it's closed"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Door open, *AC on pause.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Kids left the lanai door open with the AC blasting? 🚪 Now the AC pauses on its own and you get an alert. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #FloridaLiving #HomeAutomation",
+  "tiktok_title": "AC running with the door open? Let it pause on its own 🚪"
+}

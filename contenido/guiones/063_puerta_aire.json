@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Otra vez el aire con la puerta abierta?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Otra vez el aire *con la puerta abierta?*", "dur": 2.8},
+    {"type": "text", "kicker": "Molestia diaria", "text": "Tu casa *se da cuenta.*", "dur": 2.8},
+    {"type": "list", "title": "*Si queda abierta:*", "items": ["El aire se pausa solo", "Te llega un aviso", "Ves qué puerta fue", "Vuelve al cerrarla"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Puerta abierta, *aire en pausa.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Otra vez el aire prendido con la puerta del lanai abierta? 🚪 Si queda abierta, el aire se pausa solo y te avisa. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #AireAcondicionado",
+  "tiktok_title": "¿El aire prendido con la puerta abierta? Que se pause solo 🚪"
+}
