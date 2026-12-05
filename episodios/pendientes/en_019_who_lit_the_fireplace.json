@@ -1,0 +1,104 @@
+{
+  "id": "en_019_who_lit_the_fireplace",
+  "familia": "familia_2",
+  "serie": "Home, Simplified",
+  "carpeta": "series/ingles/EN19_who-lit-the-fireplace",
+  "archivo": "EN19.mp4",
+  "idioma": "en",
+  "sonido": "efectos",
+  "musica": {
+    "prompt": "Original cozy winter-evening instrumental for a warm family smart-home story: opens with a soft curious celesta and pizzicato motif (a small mystery on the first cold night in Florida), then blooms into a warm, tender theme with fingerpicked acoustic guitar, gentle piano and soft brushed percussion, around 90 BPM, hopeful and homey, like a fireplace crackling, clean mix, no vocals, soft gentle ending."
+  },
+  "escenas": [
+    {
+      "clip": "banco/tomas/f2/f2-ext-noche.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "6:10 PM · Cold front · 52°F outside",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The house at nightfall, porch light on, palms in the cool evening."
+    },
+    {
+      "clip": "planos/EN19/p2_termostato_noche.mp4",
+      "duracion": 3,
+      "musica": "baja",
+      "texto": "Inside · 64°F and dropping",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "The hallway thermostat at night; its display glows cold blue."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-coc-cena.mp4",
+      "duracion": 4,
+      "musica": "media",
+      "texto": "Dinner · Everyone's chilly",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma and Lily eat dinner at the navy island, seen from behind."
+    },
+    {
+      "clip": "planos/EN19/p4_altavoz_noche.mp4",
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Warm up the living room",
+      "estilo_texto": "orden",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The kitchen speaker on the island at night; its light ring turns on as Emma asks."
+    },
+    {
+      "clip": "planos/EN19/p5_chimenea_enciende.mp4",
+      "duracion": 5,
+      "musica": "alta",
+      "texto": "Fireplace · On · Heat to 72°F",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 1.2,
+      "prompt": "The empty living room at night: the fireplace lights by itself and warms the room."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-sal-pelicula.mp4",
+      "duracion": 5,
+      "musica": "alta",
+      "texto": "6:30 PM · 72°F · Movie night",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma and Lily on the gray sofa under a blanket with popcorn, fire glowing, seen from behind."
+    }
+  ],
+  "narracion": {
+    "voice_id": "MFZUKuGQUsGJPQjTS4wC",
+    "partes": [
+      {"escena": 1, "texto": "It's fifty-two in Naples. Who lit the fire?", "desde": 0.1},
+      {"escena": 2, "texto": "The house feels the chill first.", "desde": 0.1},
+      {"escena": 3, "texto": "Emma and Lily feel it too.", "desde": 0.3},
+      {"escena": 4, "texto": "Emma just asks the house.", "desde": 0.2},
+      {"escena": 5, "texto": "Nobody touches it. The fireplace lights itself.", "desde": 0.3},
+      {"escena": 6, "texto": "Heat's on. Movie night, nice and warm.", "desde": 0.3},
+      {"escena": "cierre", "texto": "Geo Homes. Home that keeps up.", "desde": 0.4}
+    ]
+  },
+  "cierre": {
+    "frase": "Home that keeps up.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Free visit & estimate · We make your home smart",
+      "Free estimate · Your current home, now smart",
+      "No-obligation quote · We make your home smart"
+    ],
+    "segundos": 3.5,
+    "musica": "media"
+  },
+  "subtitulos": false,
+  "portada": {
+    "imagen": "planos/EN19/portada_base.jpg",
+    "titulo": "It's 52° in Naples. Who lit the fire?",
+    "etiqueta": "Home, Simplified · Ep. 19"
+  },
+  "notas": "Chimenea de gas con interruptor inteligente (aparato protagonista nuevo en la serie, añadido a la biblia) + termostato en calefacción, con orden de voz al altavoz de la cocina. Tomas del banco + efectos locales (planos/EN19/efectos_en19.py: termostato con luz de noche, aro del altavoz de noche, chimenea que se enciende). Higgsfield sin créditos según los últimos intentos (2026-12-02), así que no se generaron fotos nuevas. Producido sin supervisión 2026-12-05. Temas propuestos: 1) It's 52° in Naples. Who lit the fire? (chimenea inteligente + calefacción en el primer frente frío) [elegido: misterio claro, aparato nunca usado, muy de diciembre]; 2) Why is Biscuit staring at his water? (aviso de fuente vacía) — necesitaba tomas nuevas de Lily rellenando la fuente; 3) Who paused Lily's tablet? (Wi-Fi con horario de tareas) — sin tomas del router y tono más de control que de cariño."
+}
