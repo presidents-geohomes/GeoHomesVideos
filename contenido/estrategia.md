@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
+El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 ## Banco de temas
 
@@ -224,6 +224,7 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 - ¿Tu casa va a parecer una nave? Se ve como tu casa, solo que más lista (usado: 061)
 - ¿Hoy toca ejercicio en casa? Escena "Ejercicio" con un toque (usado: 062)
 - ¿Otra vez el aire con la puerta abierta? Sensor de puerta que pausa el aire (usado: 063)
+- ¿Abres la puerta sin saber quién es? Timbre con cámara: míralo y háblale sin abrir (usado: 064)
 
 ## Registro de videos
 
@@ -328,7 +329,9 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 
 | 063 | ¿Otra vez el aire con la puerta abierta? (sensor de puerta + termostato: el aire se pausa solo, aviso al celular, ves qué puerta fue, vuelve al cerrarla) | Texto ES/EN | Molestia diaria | No | es_tropical_alegre / en_funk_groove | Hecho y programado 2026-12-05 (EN 12:00, ES 18:00) | Sí (contenido/guiones/063_puerta_aire.json y _en) |
 
-Siguiente número: 064.
+| 064 | ¿Abres la puerta sin saber quién es? (timbre con cámara: ves quién toca, le hablas sin abrir, desde cualquier cuarto, o desde el trabajo) | Texto ES/EN | Seguridad y tranquilidad | Sí | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-06 (EN 12:00, ES 18:00) | Sí (contenido/guiones/064_timbre_sin_abrir.json y _en) |
+
+Siguiente número: 065.
 
 ## Series de familias (episodios con historia)
 
