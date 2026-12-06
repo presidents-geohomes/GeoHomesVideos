@@ -1,0 +1,13 @@
+{
+  "titulo": "Opening the door to who knows who?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Opening the door *without knowing who?*", "dur": 2.8},
+    {"type": "text", "kicker": "Peace of mind", "text": "See them *first.*", "dur": 2.8},
+    {"type": "list", "title": "*Video doorbell:*", "items": ["See who's there", "Talk without opening", "From any room", "Or from work"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Your door, *your call.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Someone knocking and no idea who? 🚪 See them on your phone and talk without opening the door. We install it in your home anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #VideoDoorbell #HomeSecurity",
+  "tiktok_title": "Opening the door without knowing who? See them first 🚪"
+}
