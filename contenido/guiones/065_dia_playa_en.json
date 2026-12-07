@@ -1,0 +1,13 @@
+{
+  "titulo": "Beach day? Leave the house worries behind",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Beach day? *Leave worry-free.*", "dur": 2.8},
+    {"type": "text", "kicker": "Florida living", "text": "Your home *keeps an eye out.*", "dur": 2.8},
+    {"type": "list", "title": "*One tap:*", "items": ["Lock the door", "Lights off", "Check the cameras", "Cool when you're back"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "You on the sand, *home at ease.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Beach day? 🏖️ Lock up and shut everything off with one tap, then come back to a cool house. We install it in your home anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #BeachDay #FloridaLiving",
+  "tiktok_title": "Beach day? Leave worry-free, your home keeps an eye out 🏖️"
+}
