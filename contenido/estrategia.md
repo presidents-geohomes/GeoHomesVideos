@@ -225,6 +225,7 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 - ¿Hoy toca ejercicio en casa? Escena "Ejercicio" con un toque (usado: 062)
 - ¿Otra vez el aire con la puerta abierta? Sensor de puerta que pausa el aire (usado: 063)
 - ¿Abres la puerta sin saber quién es? Timbre con cámara: míralo y háblale sin abrir (usado: 064)
+- ¿Día de playa? Sal sin pendientes: puerta, luces, cámaras y casa fresca al volver (usado: 065)
 
 ## Registro de videos
 
@@ -331,7 +332,9 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 | 064 | ¿Abres la puerta sin saber quién es? (timbre con cámara: ves quién toca, le hablas sin abrir, desde cualquier cuarto, o desde el trabajo) | Texto ES/EN | Seguridad y tranquilidad | Sí | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-06 (EN 12:00, ES 18:00) | Sí (contenido/guiones/064_timbre_sin_abrir.json y _en) |
 
-Siguiente número: 065.
+| 065 | ¿Día de playa? Sal sin pendientes (día de playa: cierras la puerta, apagas las luces, ves las cámaras, fresca al volver, todo con un toque) | Texto ES/EN | Florida y temporada | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-07 (EN 12:00, ES 18:00) | Sí (contenido/guiones/065_dia_playa.json y _en) |
+
+Siguiente número: 066.
 
 ## Series de familias (episodios con historia)
 
