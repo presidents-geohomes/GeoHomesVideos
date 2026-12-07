@@ -77,8 +77,11 @@ def p3():
     escribir(frames, "p3_puerta_bloqueada.mp4")
 
 
-def lento(ruta, nombre, seg, k0, k1, cx0, cx1, cy):
+def lento(ruta, nombre, seg, k0, k1, cx0, cx1, cy, subir=0.0):
     img = atardecer(cv2.resize(cv2.imread(ruta), (W, H), interpolation=cv2.INTER_AREA))
+    if subir:  # sube la foto (el piso en sombra se extiende abajo) para que el subtítulo no tape a nadie
+        M = np.float32([[1, 0, 0], [0, 1, -subir * H]])
+        img = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
     n = int(seg * FPS)
     frames = []
     for i in range(n):
@@ -91,5 +94,5 @@ def lento(ruta, nombre, seg, k0, k1, cx0, cx1, cy):
 if __name__ == "__main__":
     p3()
     lento(LANAI_VACIO, "p5_lanai_vacio.mp4", 3.5, 1.04, 1.10, 0.45, 0.50, 0.62)
-    lento(LANAI_FLOYD, "p7_floyd_lanai.mp4", 4.5, 1.02, 1.12, 0.42, 0.40, 0.70)
+    lento(LANAI_FLOYD, "p7_floyd_lanai.mp4", 4.5, 1.02, 1.08, 0.42, 0.40, 0.60, subir=0.13)
     print("listo")
