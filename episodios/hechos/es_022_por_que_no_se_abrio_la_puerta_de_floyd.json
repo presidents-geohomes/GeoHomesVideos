@@ -1,153 +1,157 @@
 {
-  "id": "es_022_por_que_no_se_abrio_la_puerta_de_floyd",
-  "familia": "familia_1",
-  "serie": "Casa que te entiende",
-  "carpeta": "series/espanol/ES22_por-que-no-se-abrio-la-puerta-de-floyd",
-  "archivo": "ES22.mp4",
-  "idioma": "es",
-  "musica": {
-    "prompt": "Curious, lightly suspenseful golden-hour opening for the first ten seconds (soft plucked notes, a low gentle pulse and quiet felt piano asking a question, a hint of playful mystery), then it resolves into warm, happy relief as a dog steps out into the sunset: warm fingerpicked acoustic guitar and light piano around 95 BPM, golden Florida evening, calm and safe feeling, clean mix, instrumental, no vocals, gentle fading ending."
+ "id": "es_022_por_que_no_se_abrio_la_puerta_de_floyd",
+ "familia": "familia_1",
+ "serie": "Casa que te entiende",
+ "carpeta": "series/espanol/ES22_por-que-no-se-abrio-la-puerta-de-floyd",
+ "archivo": "ES22.mp4",
+ "idioma": "es",
+ "musica": {
+  "prompt": "Curious, lightly suspenseful golden-hour opening for the first ten seconds (soft plucked notes, a low gentle pulse and quiet felt piano asking a question, a hint of playful mystery), then it resolves into warm, happy relief as a dog steps out into the sunset: warm fingerpicked acoustic guitar and light piano around 95 BPM, golden Florida evening, calm and safe feeling, clean mix, instrumental, no vocals, gentle fading ending."
+ },
+ "escenas": [
+  {
+   "clip": "banco/tomas/f1/f1-floyd-lanai.mp4",
+   "clip_desde": 0.3,
+   "duracion": 4,
+   "musica": "baja",
+   "texto": "5:30 p. m. · Floyd quiere salir",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Floyd sits at the living room sliding door looking out to the lanai and pool at golden hour."
   },
-  "escenas": [
-    {
-      "clip": "banco/tomas/f1/f1-floyd-lanai.mp4",
-      "clip_desde": 0.3,
-      "duracion": 4,
-      "musica": "baja",
-      "texto": "5:30 p. m. · Floyd quiere salir",
-      "estilo_texto": "aviso",
-      "posicion_texto": "arriba",
-      "texto_desde": 0.3,
-      "prompt": "Floyd sits at the living room sliding door looking out to the lanai and pool at golden hour."
-    },
-    {
-      "clip": "banco/insertos/f1/f1-ins-cam-lanai.mp4",
-      "duracion": 3,
-      "musica": "baja",
-      "texto": "Cámara del lanai · Sapo junto a la piscina",
-      "estilo_texto": "aviso",
-      "posicion_texto": "arriba",
-      "texto_desde": 0.2,
-      "prompt": "The lanai camera turns toward the pool at sunset, its status light blinks."
-    },
-    {
-      "clip": "planos/ES22/p3_puerta_bloqueada.mp4",
-      "duracion": 3.5,
-      "musica": "media",
-      "texto": "Puerta de Floyd · Se queda cerrada",
-      "estilo_texto": "aviso",
-      "posicion_texto": "arriba",
-      "texto_desde": 0.2,
-      "prompt": "Floyd's smart pet door stays shut, its lights blink red."
-    },
-    {
-      "clip": "banco/tomas/f1/f1-coc-celular.mp4",
-      "clip_desde": 0.5,
-      "duracion": 3.5,
-      "musica": "media",
-      "texto": "Aviso a Mariana · Sapo en el lanai",
-      "estilo_texto": "aviso",
-      "posicion_texto": "arriba",
-      "texto_desde": 0.3,
-      "prompt": "Mariana checks her phone at the kitchen island, screen hidden."
-    },
-    {
-      "clip": "planos/ES22/p5_lanai_vacio.mp4",
-      "duracion": 3.5,
-      "musica": "media",
-      "texto": "5:38 p. m. · Cámara del lanai · El sapo se fue",
-      "estilo_texto": "aviso",
-      "posicion_texto": "arriba",
-      "texto_desde": 0.2,
-      "prompt": "The empty lanai and pool deck at golden hour, nothing moving."
-    },
-    {
-      "clip": "banco/insertos/f1/f1-ins-puerta-mascota.mp4",
-      "duracion": 3,
-      "musica": "alta",
-      "musica_desde": 0.3,
-      "texto": "Puerta de Floyd · Abierta",
-      "estilo_texto": "aviso",
-      "posicion_texto": "arriba",
-      "texto_desde": 0.2,
-      "prompt": "The pet door's lights turn green and the flap swings open."
-    },
-    {
-      "clip": "planos/ES22/p7_floyd_lanai.mp4",
-      "duracion": 4.5,
-      "musica": "media",
-      "texto": "Floyd en el lanai · A salvo",
-      "estilo_texto": "aviso",
-      "posicion_texto": "arriba",
-      "texto_desde": 0.3,
-      "prompt": "Floyd lies happily on the lanai at sunset, next to the pool."
-    }
+  {
+   "clip": "banco/insertos/f1/f1-ins-cam-lanai.mp4",
+   "duracion": 3,
+   "musica": "baja",
+   "texto": "Cámara del lanai · Sapo junto a la piscina",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.2,
+   "prompt": "The lanai camera turns toward the pool at sunset, its status light blinks."
+  },
+  {
+   "clip": "planos/ES22/p3_puerta_bloqueada.mp4",
+   "duracion": 3.5,
+   "musica": "media",
+   "texto": "Puerta de Floyd · Se queda cerrada",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.2,
+   "prompt": "Floyd's smart pet door stays shut, its lights blink red."
+  },
+  {
+   "clip": "banco/tomas/f1/f1-coc-celular.mp4",
+   "clip_desde": 0.5,
+   "duracion": 3.5,
+   "musica": "media",
+   "texto": "Aviso a Mariana · Sapo en el lanai",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Mariana checks her phone at the kitchen island, screen hidden."
+  },
+  {
+   "clip": "planos/ES22/p5_lanai_vacio.mp4",
+   "duracion": 3.5,
+   "musica": "media",
+   "texto": "5:38 p. m. · Cámara del lanai · El sapo se fue",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.2,
+   "prompt": "The empty lanai and pool deck at golden hour, nothing moving."
+  },
+  {
+   "clip": "banco/insertos/f1/f1-ins-puerta-mascota.mp4",
+   "duracion": 3,
+   "musica": "alta",
+   "musica_desde": 0.3,
+   "texto": "Puerta de Floyd · Abierta",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.2,
+   "prompt": "The pet door's lights turn green and the flap swings open."
+  },
+  {
+   "clip": "planos/ES22/p7_floyd_lanai.mp4",
+   "duracion": 4.5,
+   "musica": "media",
+   "texto": "Floyd en el lanai · A salvo",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Floyd lies happily on the lanai at sunset, next to the pool."
+  }
+ ],
+ "narracion": {
+  "voice_id": "dlGxemPxFMTY7iXagmOj",
+  "partes": [
+   {
+    "escena": 1,
+    "texto": "¿Por qué la puerta de Floyd no se abrió?",
+    "desde": 0.2
+   },
+   {
+    "escena": 2,
+    "texto": "Al atardecer salen sapos venenosos.",
+    "desde": 0.1
+   },
+   {
+    "escena": 3,
+    "texto": "La cámara vio uno, y la puerta no abre.",
+    "desde": 0.2
+   },
+   {
+    "escena": 4,
+    "texto": "Y Mariana se entera en la cocina.",
+    "desde": 0.3
+   },
+   {
+    "escena": 5,
+    "texto": "Cuando el sapo se va…",
+    "desde": 0.3
+   },
+   {
+    "escena": 6,
+    "texto": "la casa le abre a Floyd.",
+    "desde": 0.1
+   },
+   {
+    "escena": 7,
+    "texto": "Afuera, y sin peligro.",
+    "desde": 0.4
+   },
+   {
+    "escena": "cierre",
+    "texto": "Geo Homes. Tu casa, a tu ritmo.",
+    "desde": 0.4
+   }
+  ]
+ },
+ "cierre": {
+  "frase": "Tu casa, a tu ritmo.",
+  "lugar": "Geo Homes · Naples, FL",
+  "oferta": [
+   "Visita y estimado sin costo · Convertimos tu casa en inteligente",
+   "Estimado gratis · Tu casa actual, ahora inteligente",
+   "Cotiza sin compromiso · Hacemos tu casa inteligente"
   ],
-  "narracion": {
-    "voice_id": "dlGxemPxFMTY7iXagmOj",
-    "partes": [
-      {
-        "escena": 1,
-        "texto": "¿Por qué la puerta de Floyd no se abrió?",
-        "desde": 0.2
-      },
-      {
-        "escena": 2,
-        "texto": "Al atardecer salen sapos venenosos.",
-        "desde": 0.1
-      },
-      {
-        "escena": 3,
-        "texto": "La cámara vio uno, y la puerta no abre.",
-        "desde": 0.2
-      },
-      {
-        "escena": 4,
-        "texto": "Y Mariana se entera en la cocina.",
-        "desde": 0.3
-      },
-      {
-        "escena": 5,
-        "texto": "Cuando el sapo se va…",
-        "desde": 0.3
-      },
-      {
-        "escena": 6,
-        "texto": "la casa le abre a Floyd.",
-        "desde": 0.1
-      },
-      {
-        "escena": 7,
-        "texto": "Afuera, y sin peligro.",
-        "desde": 0.4
-      },
-      {
-        "escena": "cierre",
-        "texto": "Geo Homes. Tu casa, a tu ritmo.",
-        "desde": 0.4
-      }
-    ]
-  },
-  "cierre": {
-    "frase": "Tu casa, a tu ritmo.",
-    "lugar": "Geo Homes · Naples, FL",
-    "oferta": [
-      "Visita y estimado sin costo · Convertimos tu casa en inteligente",
-      "Estimado gratis · Tu casa actual, ahora inteligente",
-      "Cotiza sin compromiso · Hacemos tu casa inteligente"
-    ],
-    "segundos": 3.5,
-    "musica": "baja"
-  },
-  "subtitulos": true,
-  "portada": {
-    "imagen": "planos/ES22/portada_base.jpg",
-    "titulo": "¿Por qué la puerta de Floyd no se abrió?",
-    "etiqueta": "Casa que te entiende · Ep. 22"
-  },
-  "notas": "Puerta inteligente para mascotas + cámara del lanai: si la cámara ve un sapo venenoso (sapo bufo, común en el suroeste de Florida al atardecer) la puerta de Floyd se queda cerrada, avisa a Mariana y se abre cuando el sapo se va. El sapo no se muestra (solo el aviso). Tomas del banco + efectos locales (planos/ES22/efectos_es22.py: luces de la puerta en rojo; lanai vacío y Floyd en el lanai con luz de atardecer a partir de fotos aprobadas de ES14). Higgsfield sin créditos según los últimos intentos, así que no se generaron fotos nuevas. Producido sin supervisión 2026-12-07. Temas propuestos: 1) ¿Por qué la puerta de Floyd no se abrió? (puerta de mascotas + cámara, sapo venenoso) [elegido: misterio claro, muy del suroeste de Florida, aparato nunca protagonista en la familia 1]; 2) ¿Quién salvó el pernil de Nochebuena? (sensor del congelador del garaje) — necesitaba tomas nuevas del congelador; 3) ¿Por qué Mariana ya no plancha? (aviso de la secadora) — misterio más flojo y Mariana tendría que cambiar de habitación sin verse.",
-  "estado": "hecho",
-  "video": "series/espanol/ES22_por-que-no-se-abrio-la-puerta-de-floyd/ES22.mp4",
-  "duracion": 25.0,
-  "fecha": "2026-12-07T14:22:35Z"
+  "segundos": 3.5,
+  "musica": "baja"
+ },
+ "subtitulos": true,
+ "portada": {
+  "imagen": "planos/ES22/portada_base.jpg",
+  "titulo": "¿Por qué la puerta de Floyd no se abrió?",
+  "etiqueta": "Casa que te entiende · Ep. 22"
+ },
+ "notas": "Puerta inteligente para mascotas + cámara del lanai: si la cámara ve un sapo venenoso (sapo bufo, común en el suroeste de Florida al atardecer) la puerta de Floyd se queda cerrada, avisa a Mariana y se abre cuando el sapo se va. El sapo no se muestra (solo el aviso). Tomas del banco + efectos locales (planos/ES22/efectos_es22.py: luces de la puerta en rojo; lanai vacío y Floyd en el lanai con luz de atardecer a partir de fotos aprobadas de ES14). Higgsfield sin créditos según los últimos intentos, así que no se generaron fotos nuevas. Producido sin supervisión 2026-12-07. Temas propuestos: 1) ¿Por qué la puerta de Floyd no se abrió? (puerta de mascotas + cámara, sapo venenoso) [elegido: misterio claro, muy del suroeste de Florida, aparato nunca protagonista en la familia 1]; 2) ¿Quién salvó el pernil de Nochebuena? (sensor del congelador del garaje) — necesitaba tomas nuevas del congelador; 3) ¿Por qué Mariana ya no plancha? (aviso de la secadora) — misterio más flojo y Mariana tendría que cambiar de habitación sin verse.",
+ "estado": "hecho",
+ "video": "series/espanol/ES22_por-que-no-se-abrio-la-puerta-de-floyd/ES22.mp4",
+ "duracion": 25.0,
+ "fecha": "2026-12-07T14:22:35Z",
+ "video_publicado": "series/espanol/ES22_por-que-no-se-abrio-la-puerta-de-floyd/ES22_con_portada.mp4",
+ "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7354229&openWithPostUuid=4869882376164032703",
+ "publicacion": "2026-12-08 10:00",
+ "notas_qa": "QA sin supervisión: fotogramas 1/s OK (letreros arriba sin tapar a nadie; plano final reencuadrado en un segundo montaje para que el subtítulo no tape a Floyd; en la cocina el subtítulo pasa sobre las piernas de Mariana, nunca la cara; luces rojas/verdes de la puerta visibles; tapa que se abre; sin logos; misma luz de atardecer), audio presente (-17.9 dB), 25.2 s (25.7 con portada). Programado en Metricool (IG Reel, TikTok, FB Reel, YouTube Short) sin etiqueta IA."
 }
