@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Tu bocina ya hace tu casa inteligente?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Tu bocina ya hace tu casa *inteligente?*", "dur": 2.8},
+    {"type": "text", "kicker": "Mito o verdad", "text": "Te escucha, pero *sola no mueve nada.*", "dur": 2.8},
+    {"type": "list", "title": "*Lo que le falta:*", "items": ["Luces que te obedecen", "Puerta que se cierra", "Persianas que bajan", "Aire que se ajusta"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Que tu voz *mueva tu casa.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Tienes bocina y ya crees que tu casa es inteligente? 🔊 Te escucha, pero sola no apaga luces ni cierra la puerta. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠 #NaplesFL #SmartHome #CasaInteligente #GeoHomes #MitoOVerdad",
+  "tiktok_title": "¿Tu bocina ya hace tu casa inteligente? Mito 🔊"
+}

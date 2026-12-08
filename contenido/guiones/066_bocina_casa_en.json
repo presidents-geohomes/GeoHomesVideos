@@ -1,0 +1,13 @@
+{
+  "titulo": "Smart speaker = smart home?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Smart speaker = smart home? *Not quite.*", "dur": 2.8},
+    {"type": "text", "kicker": "Myth or fact", "text": "It listens, but *can't move a thing.*", "dur": 2.8},
+    {"type": "list", "title": "*What it's missing:*", "items": ["Lights that respond", "A door that locks", "Blinds that lower", "AC that adjusts"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Let your voice *run your home.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Got a speaker and think your home is smart? 🔊 It listens, but it can't turn off lights or lock the door on its own. We install it in your home anywhere in Southwest Florida. Message us 🏠 #NaplesFL #SmartHome #GeoHomes #SmartSpeaker #MythBusting",
+  "tiktok_title": "Smart speaker = smart home? Not quite, here's the myth 🔊"
+}
