@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 3 (Florida y temporada).
+El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 ## Banco de temas
 
@@ -226,6 +226,7 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 - ¿Otra vez el aire con la puerta abierta? Sensor de puerta que pausa el aire (usado: 063)
 - ¿Abres la puerta sin saber quién es? Timbre con cámara: míralo y háblale sin abrir (usado: 064)
 - ¿Día de playa? Sal sin pendientes: puerta, luces, cámaras y casa fresca al volver (usado: 065)
+- Mito: ¿tu bocina ya hace tu casa inteligente? Le falta lo que se mueve (usado: 066)
 
 ## Registro de videos
 
@@ -334,7 +335,9 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 | 065 | ¿Día de playa? Sal sin pendientes (día de playa: cierras la puerta, apagas las luces, ves las cámaras, fresca al volver, todo con un toque) | Texto ES/EN | Florida y temporada | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-07 (EN 12:00, ES 18:00) | Sí (contenido/guiones/065_dia_playa.json y _en) |
 
-Siguiente número: 066.
+| 066 | ¿Tu bocina ya hace tu casa inteligente? (mito: la bocina escucha pero sola no mueve nada; le faltan luces que obedecen, puerta que se cierra, persianas que bajan, aire que se ajusta) | Texto ES/EN | Mito o pregunta frecuente | No | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-12-08 (EN 12:00, ES 18:00) | Sí (contenido/guiones/066_bocina_casa.json y _en) |
+
+Siguiente número: 067.
 
 ## Series de familias (episodios con historia)
 
