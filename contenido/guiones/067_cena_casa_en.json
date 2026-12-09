@@ -1,0 +1,13 @@
+{
+  "titulo": "Dinner at home tonight?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Dinner at home *tonight?*", "dur": 2.8},
+    {"type": "text", "kicker": "Dinner Scene", "text": "One tap sets *the perfect mood.*", "dur": 2.8},
+    {"type": "list", "title": "*With one tap:*", "items": ["Warm dining room lights", "Blinds open at sunset", "Soft music playing", "AC just right"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "You cook, *your home sets the mood.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Dinner at home tonight? 🍽️ One tap dims the lights, starts soft music and gets the AC just right. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #DinnerScene #SmartLiving",
+  "tiktok_title": "Dinner at home? One tap and your home sets the mood 🍽️"
+}
