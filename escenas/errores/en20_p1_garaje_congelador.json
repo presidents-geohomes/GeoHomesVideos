@@ -1,0 +1,14 @@
+{
+  "tipo": "imagen",
+  "carpeta": "planos/EN20",
+  "archivo": "p1_garaje_congelador.jpg",
+  "formato": "9:16",
+  "cantidad": 2,
+  "referencias": [
+    "familias/familia_2/set/garaje_interior.png"
+  ],
+  "prompt": "Edit this photo. Keep the camera angle, framing, garage door, white SUV on the left, water heater, shelves, pegboard workbench, blue bike and lighting exactly as they are. Do not add a sky; keep the ceiling. Only make this change: add a plain white chest freezer (no logo, no text) standing on the floor against the right wall, in front of the workbench, just to the left of the blue bike. Its lid is open a few centimeters (not fully closed), with a faint cold mist at the gap. Late-afternoon warm light from the open garage door edge. No people, no animals. Photorealistic, vertical 9:16. No text, no logos, no brand emblems, no watermarks.",
+  "estado": "error",
+  "error": "Higgsfield: la generación falló (no se cobra). Detalle: {\"status\": \"failed\", \"error\": \"Your credit balance is too low to complete this request. Please top up your balance and try again.\", \"request_id\": \"01a25b1e-1b80-7d86-8356-531df955f3f4\", \"status_url\": \"https://api.higgsfield.ai/requests/01a25b1e-1b80-7d86-8356-531df955f3f4/status\", \"cancel_url\": \"https://api.higgsfield.ai/requests/01a25b1e-1b80-7d86-8356-531df955f3f4/cancel\", \"expires_at\": \"2026-12-16T14:03:50.574387+00:00\"}",
+  "fecha_error": "2026-12-09T14:03:52Z"
+}
