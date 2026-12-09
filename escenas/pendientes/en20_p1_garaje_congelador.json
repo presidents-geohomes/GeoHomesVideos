@@ -1,0 +1,11 @@
+{
+  "tipo": "imagen",
+  "carpeta": "planos/EN20",
+  "archivo": "p1_garaje_congelador.jpg",
+  "formato": "9:16",
+  "cantidad": 2,
+  "referencias": [
+    "familias/familia_2/set/garaje_interior.png"
+  ],
+  "prompt": "Edit this photo. Keep the camera angle, framing, garage door, white SUV on the left, water heater, shelves, pegboard workbench, blue bike and lighting exactly as they are. Do not add a sky; keep the ceiling. Only make this change: add a plain white chest freezer (no logo, no text) standing on the floor against the right wall, in front of the workbench, just to the left of the blue bike. Its lid is open a few centimeters (not fully closed), with a faint cold mist at the gap. Late-afternoon warm light from the open garage door edge. No people, no animals. Photorealistic, vertical 9:16. No text, no logos, no brand emblems, no watermarks."
+}
