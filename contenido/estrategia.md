@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
+El próximo video de texto toca el pilar 1 (Molestia diaria).
 
 ## Banco de temas
 
@@ -227,6 +227,7 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 - ¿Abres la puerta sin saber quién es? Timbre con cámara: míralo y háblale sin abrir (usado: 064)
 - ¿Día de playa? Sal sin pendientes: puerta, luces, cámaras y casa fresca al volver (usado: 065)
 - Mito: ¿tu bocina ya hace tu casa inteligente? Le falta lo que se mueve (usado: 066)
+- ¿Cena en casa esta noche? Escena "Cena" con un toque (usado: 067)
 
 ## Registro de videos
 
@@ -337,7 +338,9 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 | 066 | ¿Tu bocina ya hace tu casa inteligente? (mito: la bocina escucha pero sola no mueve nada; le faltan luces que obedecen, puerta que se cierra, persianas que bajan, aire que se ajusta) | Texto ES/EN | Mito o pregunta frecuente | No | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-12-08 (EN 12:00, ES 18:00) | Sí (contenido/guiones/066_bocina_casa.json y _en) |
 
-Siguiente número: 067.
+| 067 | ¿Cena en casa esta noche? (escena "Cena": luz cálida en el comedor, persianas al atardecer, música suave de fondo, aire a tu gusto) | Texto ES/EN | Escenas y estilo de vida | No | es_bachata_moderna / en_acoustic_warm | Hecho y programado 2026-12-09 (EN 12:00, ES 18:00) | Sí (contenido/guiones/067_cena_casa.json y _en) |
+
+Siguiente número: 068.
 
 ## Series de familias (episodios con historia)
 
