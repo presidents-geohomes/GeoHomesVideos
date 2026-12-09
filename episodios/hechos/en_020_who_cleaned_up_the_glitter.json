@@ -147,5 +147,18 @@
   "estado": "hecho",
   "video": "series/ingles/EN20_who-cleaned-up-the-glitter/EN20.mp4",
   "duracion": 26.5,
-  "fecha": "2026-12-09T14:18:34Z"
+  "fecha": "2026-12-09T14:18:34Z",
+  "publicacion": {
+    "metricool_id": 460923894,
+    "fecha": "2026-12-10T10:00:00",
+    "zona": "America/New_York",
+    "redes": [
+      "instagram",
+      "tiktok",
+      "facebook",
+      "youtube"
+    ],
+    "video": "series/ingles/EN20_who-cleaned-up-the-glitter/EN20_con_portada.mp4",
+    "titulo": "Glitter everywhere. So who cleaned it up? ✨"
+  }
 }
