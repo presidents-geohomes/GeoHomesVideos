@@ -1,0 +1,147 @@
+{
+  "id": "en_020_who_cleaned_up_the_glitter",
+  "familia": "familia_2",
+  "serie": "Home, Simplified",
+  "carpeta": "series/ingles/EN20_who-cleaned-up-the-glitter",
+  "archivo": "EN20.mp4",
+  "idioma": "en",
+  "sonido": "efectos",
+  "musica": {
+    "prompt": "Original playful holiday-afternoon instrumental for a warm family smart-home story: opens with a light, curious pizzicato and celesta motif with tiny sparkly chimes (a small glittery mystery), then grows into a cheerful, tender theme with fingerpicked acoustic guitar, soft piano and gentle brushed percussion, around 95 BPM, hopeful and homey, a hint of sleigh bells, clean mix, no vocals, soft gentle ending."
+  },
+  "escenas": [
+    {
+      "clip": "planos/EN20/p1_brillantina.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "4:15 PM · Christmas cards · Extra glitter",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Lily makes Christmas cards at the navy island, seen from behind; glitter sparkles all over the kitchen floor."
+    },
+    {
+      "clip": "planos/EN18/p5_altavoz_aviso.mp4",
+      "duracion": 3,
+      "musica": "baja",
+      "texto": "Mom's on her way · Home in 20 min",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "The kitchen speaker on the island; its light ring glows as it announces Mom is on her way."
+    },
+    {
+      "clip": "planos/EN20/p3_brillantina_rev.mp4",
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Clean the kitchen floor",
+      "estilo_texto": "orden",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Lily at the island, glitter still on the floor; she asks the house to clean it."
+    },
+    {
+      "clip": "banco/insertos/f2/f2-ins-aspiradora.mp4",
+      "duracion": 3,
+      "musica": "media",
+      "texto": "Robot vacuum · On its way",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "The white robot vacuum on the wood floor at the end of the island, heading out."
+    },
+    {
+      "clip": "planos/EN20/p5_aspiradora.mp4",
+      "duracion": 5,
+      "musica": "alta",
+      "texto": "Cleaning · Kitchen floor",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The robot vacuum crosses the kitchen floor and picks up every bit of glitter while Lily keeps working."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-auto-compras.mp4",
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "4:35 PM · Mom's home",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma walks up to the front porch with grocery bags in the golden afternoon light, seen from behind."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-coc-juntas.mp4",
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "Kitchen floor · Spotless",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma and Lily cook together at the island; the sunny floor is spotless."
+    }
+  ],
+  "narracion": {
+    "voice_id": "MFZUKuGQUsGJPQjTS4wC",
+    "partes": [
+      {
+        "escena": 1,
+        "texto": "Glitter everywhere. So who cleaned it up?",
+        "desde": 0.1
+      },
+      {
+        "escena": 2,
+        "texto": "Mom's twenty minutes away.",
+        "desde": 0.1
+      },
+      {
+        "escena": 3,
+        "texto": "Lily just asks the house.",
+        "desde": 0.3
+      },
+      {
+        "escena": 4,
+        "texto": "Out rolls the robot vacuum.",
+        "desde": 0.2
+      },
+      {
+        "escena": 5,
+        "texto": "Every sparkle, gone. No broom, no stress.",
+        "desde": 0.4
+      },
+      {
+        "escena": 6,
+        "texto": "Mom walks in with the groceries...",
+        "desde": 0.3
+      },
+      {
+        "escena": 7,
+        "texto": "to a spotless kitchen. Lily's little secret.",
+        "desde": 0.2
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Home that keeps up.",
+        "desde": 0.4
+      }
+    ]
+  },
+  "cierre": {
+    "frase": "Home that keeps up.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Free visit & estimate · We make your home smart",
+      "Free estimate · Your current home, now smart",
+      "No-obligation quote · We make your home smart"
+    ],
+    "segundos": 3.5,
+    "musica": "media"
+  },
+  "subtitulos": false,
+  "portada": {
+    "imagen": "planos/EN20/portada_base.jpg",
+    "titulo": "Glitter everywhere. Who cleaned it up?",
+    "etiqueta": "Home, Simplified · Ep. 20"
+  },
+  "notas": "Aspiradora robot (aparato protagonista nuevo en la familia 2, añadido a la biblia; en la familia 1 solo salió en ES09 con otra historia: pelos de Floyd) + aviso de que Emma viene en camino por el altavoz de la cocina + orden de Lily. Tomas del banco + efectos locales (planos/EN20/efectos_en20.py: brillantina en el piso seguida con homografía, aspiradora recortada del inserto y pegada a escala ~33 cm que va limpiando la brillantina). Altavoz con aro encendido reutilizado de EN18. Higgsfield sin créditos (prueba en20_p1_garaje_congelador falló 2026-12-09). Producido sin supervisión 2026-12-09. Temas propuestos: 1) Glitter everywhere. Who cleaned it up? (aspiradora robot + aviso de llegada) [elegido: misterio claro y muy visual, tarjetas de Navidad, se pudo hacer con el banco]; 2) Mom's at work. How'd she know the freezer was open? (sensor de temperatura del congelador del garaje, aparato nunca usado) — necesitaba fotos nuevas del congelador y Higgsfield no tiene créditos; 3) The gate was open all morning. Who locked it? (portón inteligente del patio) — poco misterio y choca con el carrusel del 11 dic (aviso del portón)."
+}
