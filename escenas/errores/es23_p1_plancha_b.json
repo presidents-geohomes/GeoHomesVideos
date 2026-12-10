@@ -1,0 +1,13 @@
+{
+  "tipo": "imagen",
+  "carpeta": "planos/ES23",
+  "archivo": "p1_plancha_b",
+  "formato": "9:16",
+  "referencias": [
+    "familias/familia_1/set/lavanderia.png"
+  ],
+  "prompt": "Edit this photo. Keep the exact same laundry room: same white door with the black smart lock on the left, same white shaker cabinets, same light quartz counter, same tile backsplash, same front-load washer and dryer, same window, same terracotta tile floor, same camera angle and framing, same warm early-morning sunlight. Add only: a plain white clothes iron standing upright on the counter, with a thin wisp of steam rising from it; next to it a neatly folded light-blue medical scrub uniform; the iron's black cord runs to a small round white smart plug in the outlet on the backsplash. Nobody in the scene, no animals. Realistic photo, vertical. No people, no text, no brand names, no logos.",
+  "estado": "error",
+  "error": "Higgsfield: la generación falló (no se cobra). Detalle: {\"status\": \"failed\", \"error\": \"Your credit balance is too low to complete this request. Please top up your balance and try again.\", \"request_id\": \"01a2604c-3bdf-78b4-8e12-bfbb95186382\", \"status_url\": \"https://api.higgsfield.ai/requests/01a2604c-3bdf-78b4-8e12-bfbb95186382/status\", \"cancel_url\": \"https://api.higgsfield.ai/requests/01a2604c-3bdf-78b4-8e12-bfbb95186382/cancel\", \"expires_at\": \"2026-12-17T14:12:19.698189+00:00\"}",
+  "fecha_error": "2026-12-10T14:12:21Z"
+}
