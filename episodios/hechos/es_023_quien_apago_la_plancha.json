@@ -1,0 +1,152 @@
+{
+  "id": "es_023_quien_apago_la_plancha",
+  "familia": "familia_1",
+  "serie": "Casa que te entiende",
+  "carpeta": "series/espanol/ES23_quien-apago-la-plancha-de-mariana",
+  "archivo": "ES23.mp4",
+  "idioma": "es",
+  "musica": {
+    "prompt": "Curious, lightly suspenseful early-morning opening for the first twelve seconds (soft plucked notes, a quiet ticking pulse and gentle felt piano asking a question, a hint of playful worry), then it resolves into warm, calm relief: warm fingerpicked acoustic guitar and light piano around 95 BPM, sunny Florida morning, safe and easy feeling, clean mix, instrumental, no vocals, gentle fading ending."
+  },
+  "escenas": [
+    {
+      "clip": "banco/tomas/f1/f1-lav-ropa.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "7:10 a. m. · Mariana plancha su uniforme",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Mariana, seen from behind, works at the laundry room counter in warm morning light.",
+      "clip_desde": 0.2
+    },
+    {
+      "clip": "banco/tomas/f1/f1-ext-amanecer.mp4",
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "7:30 a. m. · Mariana se fue al trabajo",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "The house front at sunrise, garage closed, nobody outside."
+    },
+    {
+      "clip": "planos/ES23/p3_enchufe_encendido.mp4",
+      "duracion": 3,
+      "musica": "media",
+      "texto": "Enchufe de la lavandería · La plancha sigue encendida",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "The smart plug's light turns on: the iron is still drawing power."
+    },
+    {
+      "clip": "banco/tomas/f1/f1-lav-floyd.mp4",
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Floyd, solo en casa",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "Floyd walks around the laundry room alone."
+    },
+    {
+      "clip": "planos/ES23/p5_enchufe_apagado.mp4",
+      "duracion": 3,
+      "musica": "alta",
+      "texto": "Casa vacía · El enchufe apaga la plancha",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "The smart plug's light turns off.",
+      "musica_desde": 0.3
+    },
+    {
+      "clip": "banco/tomas/f1/f1-floyd-ventana.mp4",
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Aviso a Mariana · Plancha apagada",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "Floyd looks out the living room glass door, calm."
+    },
+    {
+      "clip": "banco/tomas/f1/f1-floyd-duerme.mp4",
+      "duracion": 4.5,
+      "musica": "media",
+      "texto": "7:50 a. m. · Todo en orden",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Floyd sleeps in his bed by the entrance, morning sun."
+    }
+  ],
+  "narracion": {
+    "voice_id": "dlGxemPxFMTY7iXagmOj",
+    "partes": [
+      {
+        "escena": 1,
+        "texto": "¿Quién apagó la plancha de Mariana?",
+        "desde": 0.2
+      },
+      {
+        "escena": 2,
+        "texto": "Salió con prisa al trabajo…",
+        "desde": 0.2
+      },
+      {
+        "escena": 3,
+        "texto": "y la plancha se quedó encendida.",
+        "desde": 0.1
+      },
+      {
+        "escena": 4,
+        "texto": "Con Floyd solo en casa.",
+        "desde": 0.3
+      },
+      {
+        "escena": 5,
+        "texto": "El enchufe lo notó y la apagó.",
+        "desde": 0.1
+      },
+      {
+        "escena": 6,
+        "texto": "Y a Mariana le llegó el aviso.",
+        "desde": 0.3
+      },
+      {
+        "escena": 7,
+        "texto": "Sin regresar. Sin preocuparse.",
+        "desde": 0.4
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Tu casa, a tu ritmo.",
+        "desde": 0.4
+      }
+    ]
+  },
+  "cierre": {
+    "frase": "Tu casa, a tu ritmo.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Visita y estimado sin costo · Convertimos tu casa en inteligente",
+      "Estimado gratis · Tu casa actual, ahora inteligente",
+      "Cotiza sin compromiso · Hacemos tu casa inteligente"
+    ],
+    "segundos": 3.5,
+    "musica": "baja"
+  },
+  "subtitulos": true,
+  "portada": {
+    "imagen": "planos/ES23/portada_base.jpg",
+    "titulo": "¿Quién apagó la plancha de Mariana?",
+    "etiqueta": "Casa que te entiende · Ep. 23"
+  },
+  "notas": "Enchufe inteligente con medición de consumo en la lavandería (aparato protagonista nuevo en los episodios): Mariana sale al trabajo con la plancha encendida, el enchufe nota que sigue consumiendo con la casa vacía (solo Floyd), la apaga solo y avisa a Mariana. Solo tomas del banco + efectos locales (planos/ES23/efectos_es23.py: luz del enchufe encendida y luego apagada, texto grabado del enchufe borrado). Higgsfield sigue sin créditos (es23_p1_plancha_a/b fallaron 2026-12-10). Producido sin supervisión 2026-12-10. Temas propuestos: 1) ¿Quién apagó la plancha de Mariana? (enchufe inteligente) [elegido: misterio cotidiano que todos reconocen, aparato nunca protagonista en episodios; el video 048 usó enchufes solo para luces de Navidad]; 2) ¿Por qué Daniel no llamó al técnico del aire? (sensor de agua en el drenaje del aire) — muy parecido a EN02 (fuga) y ES16 (aire apagado); 3) ¿Quién salvó el pernil de Nochebuena? (sensor del congelador) — necesita fotos nuevas del congelador y no hay créditos.",
+  "estado": "hecho",
+  "video": "series/espanol/ES23_quien-apago-la-plancha-de-mariana/ES23.mp4",
+  "duracion": 25.0,
+  "fecha": "2026-12-10T14:21:58Z"
+}
