@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 1 (Molestia diaria).
+El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 
 ## Banco de temas
 
@@ -228,6 +228,7 @@ El próximo video de texto toca el pilar 1 (Molestia diaria).
 - ¿Día de playa? Sal sin pendientes: puerta, luces, cámaras y casa fresca al volver (usado: 065)
 - Mito: ¿tu bocina ya hace tu casa inteligente? Le falta lo que se mueve (usado: 066)
 - ¿Cena en casa esta noche? Escena "Cena" con un toque (usado: 067)
+- ¿Otra vez perdiste el control del ventilador? Ventilador desde el celular, la voz o con horario (usado: 068)
 
 ## Registro de videos
 
@@ -340,7 +341,9 @@ El próximo video de texto toca el pilar 1 (Molestia diaria).
 
 | 067 | ¿Cena en casa esta noche? (escena "Cena": luz cálida en el comedor, persianas al atardecer, música suave de fondo, aire a tu gusto) | Texto ES/EN | Escenas y estilo de vida | No | es_bachata_moderna / en_acoustic_warm | Hecho y programado 2026-12-09 (EN 12:00, ES 18:00) | Sí (contenido/guiones/067_cena_casa.json y _en) |
 
-Siguiente número: 068.
+| 068 | ¿Otra vez perdiste el control del ventilador? (ventilador de techo con interruptor inteligente: desde tu celular, con tu voz, con horario fijo, desde la pared) | Texto ES/EN | Molestia diaria | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-10 (EN 12:00, ES 18:00) | Sí (contenido/guiones/068_control_ventilador.json y _en) |
+
+Siguiente número: 069.
 
 ## Series de familias (episodios con historia)
 
