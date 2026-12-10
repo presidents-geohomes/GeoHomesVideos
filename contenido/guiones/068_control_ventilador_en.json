@@ -1,0 +1,13 @@
+{
+  "titulo": "Lost the fan remote again?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Lost the *fan remote* again?", "dur": 2.8},
+    {"type": "text", "kicker": "Daily hassle", "text": "Your fan, *no remote needed.*", "dur": 2.8},
+    {"type": "list", "title": "*Turn it on:*", "items": ["From your phone", "With your voice", "On a schedule", "From the wall switch"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "No remote, *no searching.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Couch cushions ate the fan remote again? 🌀 Run your ceiling fan from your phone, by voice or on a schedule. We install it in your home anywhere in Southwest Florida. Message us 🏠\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #CeilingFan #FloridaLiving",
+  "tiktok_title": "Lost the fan remote? You won't need it anymore 🌀"
+}
