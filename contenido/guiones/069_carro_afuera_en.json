@@ -1,0 +1,13 @@
+{
+  "titulo": "Does your car sleep outside?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Does your car *sleep outside?*", "dur": 2.8},
+    {"type": "text", "kicker": "Peace of mind", "text": "Your driveway, *always in view.*", "dur": 2.8},
+    {"type": "list", "title": "*Driveway watch:*", "items": ["Light when someone approaches", "Alert to your phone", "Live video anytime", "Replay what happened"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Sleep *easy.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Car parked in the driveway overnight? 🚗 If someone walks up, the light comes on and the video hits your phone. We install it in your home anywhere in Southwest Florida. Message us 🏠\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #HomeSecurity #DrivewayCamera",
+  "tiktok_title": "Car sleeps outside? Keep your driveway in view 🚗"
+}

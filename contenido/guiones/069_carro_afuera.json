@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Tu carro duerme afuera?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Tu carro *duerme afuera?*", "dur": 2.8},
+    {"type": "text", "kicker": "Seguridad y tranquilidad", "text": "Tu entrada, *siempre a la vista.*", "dur": 2.8},
+    {"type": "list", "title": "*Entrada vigilada:*", "items": ["Luz si alguien se acerca", "Aviso a tu celular", "Video en vivo", "Revisa lo que pasó"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Duerme *tranquilo.*", "sub": "Suroeste de Florida", "button": "Envíanos un texto", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "¿Tu carro duerme afuera? 🚗 Si alguien se acerca, se prende la luz y te llega el video al celular. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠\n📲 Envíanos un texto al (239) 204-6336\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #CamarasDeSeguridad",
+  "tiktok_title": "¿Tu carro duerme afuera? Tu entrada siempre a la vista 🚗"
+}
