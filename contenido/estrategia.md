@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
+El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 ## Banco de temas
 
@@ -229,6 +229,7 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 - Mito: ¿tu bocina ya hace tu casa inteligente? Le falta lo que se mueve (usado: 066)
 - ¿Cena en casa esta noche? Escena "Cena" con un toque (usado: 067)
 - ¿Otra vez perdiste el control del ventilador? Ventilador desde el celular, la voz o con horario (usado: 068)
+- ¿Tu carro duerme afuera? Entrada vigilada: luz, aviso, video en vivo y grabación (usado: 069)
 
 ## Registro de videos
 
@@ -343,7 +344,9 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 
 | 068 | ¿Otra vez perdiste el control del ventilador? (ventilador de techo con interruptor inteligente: desde tu celular, con tu voz, con horario fijo, desde la pared) | Texto ES/EN | Molestia diaria | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-10 (EN 12:00, ES 18:00) | Sí (contenido/guiones/068_control_ventilador.json y _en) |
 
-Siguiente número: 069.
+| 069 | ¿Tu carro duerme afuera? (entrada vigilada: luz si alguien se acerca, aviso a tu celular, video en vivo, revisa lo que pasó) | Texto ES/EN | Seguridad y tranquilidad | Sí | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-11 (EN 12:00, ES 18:00) | Sí (contenido/guiones/069_carro_afuera.json y _en) |
+
+Siguiente número: 070.
 
 ## Series de familias (episodios con historia)
 
