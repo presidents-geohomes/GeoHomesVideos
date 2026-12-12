@@ -1,0 +1,50 @@
+{
+  "titulo": "Afternoon sun in the living room?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/control-persianas.jpg",
+      "etiqueta": "MOTORIZED SHADES",
+      "titulo": "Afternoon sun glaring on the TV?",
+      "texto": "The shades come down on their own."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Around 4, the sun pours in",
+      "texto": "Glare on the screen. A hot living room."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/control-persianas_2.jpg",
+      "etiqueta": "ON A SCHEDULE",
+      "titulo": "Down when the sun hits",
+      "texto": "Back up once it's gone."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/control-persianas_1.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Down on a schedule",
+        "Cooler room in the afternoon",
+        "Phone or voice control",
+        "No more one by one"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us SHADES",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Afternoon sun glaring on the TV? ☀️ Your shades lower themselves right on time and go back up when it passes. Free estimate. Text us SHADES or call (239) 204-6336.\n\n#SmartHome #MotorizedShades #SouthwestFlorida #CapeCoral #GeoHomes",
+  "tiktok_title": "Afternoon sun glaring on the TV? Try this ☀️"
+}

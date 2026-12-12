@@ -1,0 +1,50 @@
+{
+  "titulo": "Repair visit while you're at work?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/timbre-video.jpg",
+      "etiqueta": "DOORBELL + SMART LOCK",
+      "titulo": "Repair visit while you're at work?",
+      "texto": "No need to take the day off."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"We'll be there between 8 and 12\"",
+      "texto": "So you wait at home all morning."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/cerradura-inteligente_1.jpg",
+      "etiqueta": "ONE-DAY CODE",
+      "titulo": "Give them a code just for today",
+      "texto": "Delete it once they leave."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/camara-interior_1.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "See who's at the door",
+        "Talk through the doorbell",
+        "Alert when they come and go",
+        "A code you control"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us DOOR",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Repair visit while you're at work? 🔧 See them at the doorbell, give them a one-day code and get an alert when they come and go. Free estimate. Text us DOOR or call (239) 204-6336.\n\n#SmartHome #SmartLock #SouthwestFlorida #Estero #GeoHomes",
+  "tiktok_title": "Repair visit while you're at work? Let them in like this 🔧"
+}

@@ -1,0 +1,50 @@
+{
+  "titulo": "¿El sol de la tarde en la sala?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/control-persianas.jpg",
+      "etiqueta": "PERSIANAS MOTORIZADAS",
+      "titulo": "¿El sol de la tarde no te deja ver la tele?",
+      "texto": "Las persianas bajan solas a esa hora."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A las 4 el sol entra de lleno",
+      "texto": "Reflejo en la pantalla y la sala caliente."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/control-persianas_2.jpg",
+      "etiqueta": "POR HORARIO",
+      "titulo": "Bajan cuando pega el sol",
+      "texto": "Y suben cuando ya pasó."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/control-persianas_1.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Bajan solas por horario",
+        "Sala más fresca en la tarde",
+        "Desde el celular o la voz",
+        "Sin bajarlas una por una"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos SOL",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿El sol de la tarde no te deja ver la tele? ☀️ Las persianas bajan solas a esa hora y suben cuando pasa. Estimado gratis. Escríbenos SOL o llama al (239) 204-6336.\n\n#CasaInteligente #PersianasMotorizadas #SuroesteDeFlorida #CapeCoral #GeoHomes",
+  "tiktok_title": "¿El sol de la tarde no te deja ver la tele? Mira esto ☀️"
+}

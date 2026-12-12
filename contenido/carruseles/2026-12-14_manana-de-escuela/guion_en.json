@@ -1,0 +1,50 @@
+{
+  "titulo": "School mornings in a rush?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/bocina-inteligente.jpg",
+      "etiqueta": "MORNING ROUTINE",
+      "titulo": "School mornings always a scramble?",
+      "texto": "Your home wakes up with you."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Lights, shades, yelling the time",
+      "texto": "And the bus is almost here."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/bocina-inteligente_2.jpg",
+      "etiqueta": "AT 7:05",
+      "titulo": "The speaker calls the time",
+      "texto": "\"Ten minutes till the bus.\""
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/interruptor-dimmer.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Soft lights on time",
+        "Shades rise on their own",
+        "Speaker calls the time",
+        "One simple schedule"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us MORNING",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "School mornings always a scramble? 🎒 Lights come on softly, shades go up and the speaker calls out bus time. Free estimate. Text us MORNING or call (239) 204-6336.\n\n#SmartHome #MorningRoutine #SouthwestFlorida #FortMyers #GeoHomes",
+  "tiktok_title": "School mornings a scramble? Let the house wake up with you 🎒"
+}

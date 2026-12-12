@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Viene el técnico y tú en el trabajo?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/timbre-video.jpg",
+      "etiqueta": "TIMBRE + CERRADURA",
+      "titulo": "¿Viene el técnico y tú en el trabajo?",
+      "texto": "No tienes que pedir el día libre."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"Llego entre 8 y 12\"",
+      "texto": "Y tú esperando en casa toda la mañana."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/cerradura-inteligente_1.jpg",
+      "etiqueta": "CÓDIGO DE UN DÍA",
+      "titulo": "Le das un código solo para hoy",
+      "texto": "Y lo borras cuando se va."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/camara-interior_1.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Ves quién toca en vivo",
+        "Le hablas por el timbre",
+        "Aviso cuando entra y sale",
+        "Código que tú controlas"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos PUERTA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Viene el técnico y tú en el trabajo? 🔧 Míralo por el timbre, dale un código solo para ese día y recibe aviso cuando entra y sale. Estimado gratis. Escríbenos PUERTA o llama al (239) 204-6336.\n\n#CasaInteligente #CerraduraInteligente #SuroesteDeFlorida #Estero #GeoHomes",
+  "tiktok_title": "¿Viene el técnico y tú en el trabajo? Ábrele así 🔧"
+}

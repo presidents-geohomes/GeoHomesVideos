@@ -1,0 +1,50 @@
+{
+  "titulo": "Hosting New Year's at home?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/bombillo-tira-led.jpg",
+      "etiqueta": "\"PARTY\" SCENE",
+      "titulo": "Hosting New Year's Eve at home?",
+      "texto": "Lights and music with one phrase."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Guests arrive. You're still running around",
+      "texto": "Flipping lights and hunting for music."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/bocina-inteligente_2.jpg",
+      "etiqueta": "WHOLE HOME",
+      "titulo": "Music in every room",
+      "texto": "Out on the lanai too."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/bombillo-tira-led_1.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Party colors in a second",
+        "Music all through the house",
+        "Patio lights on time",
+        "All by voice"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us PARTY",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Hosting New Year's Eve at home? 🎉 Say \"party\" and the colored lights and music come on all through the house. Free estimate. Text us PARTY or call (239) 204-6336.\n\n#SmartHome #NewYearsEve #SouthwestFlorida #MarcoIsland #GeoHomes",
+  "tiktok_title": "New Year's Eve at home? One phrase starts the party 🎉"
+}

@@ -1,0 +1,48 @@
+{
+  "titulo": "¿Te despiertas con calor a las 3 a. m.?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/termostato.jpg",
+      "etiqueta": "TERMOSTATO INTELIGENTE",
+      "titulo": "¿Te despiertas con calor a las 3 a. m.?",
+      "texto": "El aire cambia solo mientras duermes."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Uno tiene calor, otro tiene frío",
+      "texto": "Y alguien se levanta a mover el aire."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Fresco para dormir",
+      "texto": "Y más templado al despertar."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Temperatura por horario",
+        "Lo ajustas desde la cama",
+        "Con el celular o la voz",
+        "Sin levantarte de noche"
+      ],
+      "foto": "catalogo/seleccion-real/termostato.jpg"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos AIRE",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Te despiertas con calor a las 3 a. m.? 🌙 El aire cambia solo por horario y lo ajustas desde la cama con el celular o la voz. Estimado gratis. Escríbenos AIRE o llama al (239) 204-6336.\n\n#CasaInteligente #TermostatoInteligente #SuroesteDeFlorida #Naples #GeoHomes",
+  "tiktok_title": "¿Te despiertas con calor a las 3 a. m.? Esto lo arregla 🌙"
+}

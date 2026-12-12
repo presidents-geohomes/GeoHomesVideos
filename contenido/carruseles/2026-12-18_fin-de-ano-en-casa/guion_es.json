@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Recibes el Año Nuevo en casa?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/bombillo-tira-led.jpg",
+      "etiqueta": "ESCENA \"FIESTA\"",
+      "titulo": "¿Recibes el Año Nuevo en casa?",
+      "texto": "Luces y música con una sola frase."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Llegan todos y tú corriendo",
+      "texto": "Prendiendo luces y buscando la música."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/bocina-inteligente_2.jpg",
+      "etiqueta": "EN TODA LA CASA",
+      "titulo": "La música suena en cada cuarto",
+      "texto": "Y en el lanai también."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/bombillo-tira-led_1.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Luces de colores al instante",
+        "Música en toda la casa",
+        "Luces del patio a su hora",
+        "Todo con la voz"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos FIESTA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Recibes el Año Nuevo en casa? 🎉 Di \"fiesta\" y se prenden las luces de colores y la música en toda la casa. Estimado gratis. Escríbenos FIESTA o llama al (239) 204-6336.\n\n#CasaInteligente #AnoNuevo #SuroesteDeFlorida #MarcoIsland #GeoHomes",
+  "tiktok_title": "¿Año Nuevo en casa? Una frase y empieza la fiesta 🎉"
+}

@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Vives en una casa prefabricada?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/interruptor.jpg",
+      "etiqueta": "CASA PREFABRICADA",
+      "titulo": "¿Vives en una casa prefabricada?",
+      "texto": "También puede ser inteligente."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"Eso no es para mi casa\"",
+      "texto": "Lo oímos mucho. Y casi siempre se puede."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/cerradura-inteligente_2.jpg",
+      "etiqueta": "SIN OBRAS GRANDES",
+      "titulo": "Usamos lo que ya tienes",
+      "texto": "Interruptores, puerta, aire y enchufes."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/interruptor_2.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Luces desde el celular",
+        "Puerta con código",
+        "Aire a tu horario",
+        "Todo en una sola app"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos CASA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Vives en una casa prefabricada? 🏡 También puede ser inteligente: luces, puerta con código y aire desde el celular, sin obras grandes. Estimado gratis. Escríbenos CASA o llama al (239) 204-6336.\n\n#CasaInteligente #CasaPrefabricada #SuroesteDeFlorida #LehighAcres #GeoHomes",
+  "tiktok_title": "¿Casa prefabricada? También puede ser inteligente 🏡"
+}

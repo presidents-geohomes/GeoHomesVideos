@@ -1,0 +1,50 @@
+{
+  "titulo": "Live in a manufactured home?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/interruptor.jpg",
+      "etiqueta": "MANUFACTURED HOME",
+      "titulo": "Live in a manufactured home?",
+      "texto": "It can be a smart home too."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"That's not for my kind of house\"",
+      "texto": "We hear it a lot. Usually, it is."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/cerradura-inteligente_2.jpg",
+      "etiqueta": "NO BIG REMODEL",
+      "titulo": "We work with what you have",
+      "texto": "Switches, door, AC and outlets."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/interruptor_2.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Lights from your phone",
+        "Keypad front door",
+        "AC on your schedule",
+        "All in one app"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us HOME",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Live in a manufactured home? 🏡 It can be smart too: lights, a keypad door and AC from your phone, no big remodel. Free estimate. Text us HOME or call (239) 204-6336.\n\n#SmartHome #ManufacturedHome #SouthwestFlorida #LehighAcres #GeoHomes",
+  "tiktok_title": "Manufactured home? It can be a smart home too 🏡"
+}

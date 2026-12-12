@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Mañanas de escuela a las carreras?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/bocina-inteligente.jpg",
+      "etiqueta": "RUTINA DE LA MAÑANA",
+      "titulo": "¿Mañanas de escuela a las carreras?",
+      "texto": "La casa despierta contigo."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Prender luces, abrir, gritar la hora",
+      "texto": "Y el bus ya viene."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/bocina-inteligente_2.jpg",
+      "etiqueta": "A LAS 7:05",
+      "titulo": "La bocina avisa la hora",
+      "texto": "\"Diez minutos para el bus\"."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/interruptor-dimmer.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Luces suaves a tu hora",
+        "Persianas que suben solas",
+        "La bocina avisa la hora",
+        "Todo con un solo horario"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos MAÑANA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Mañanas de escuela a las carreras? 🎒 Las luces se prenden solas, suben las persianas y la bocina avisa la hora del bus. Estimado gratis. Escríbenos MAÑANA o llama al (239) 204-6336.\n\n#CasaInteligente #RutinaDeLaManana #SuroesteDeFlorida #FortMyers #GeoHomes",
+  "tiktok_title": "¿Mañanas de escuela a las carreras? Así despierta la casa 🎒"
+}

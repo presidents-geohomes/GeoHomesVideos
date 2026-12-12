@@ -1,0 +1,48 @@
+{
+  "titulo": "Waking up hot at 3 a.m.?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/termostato.jpg",
+      "etiqueta": "SMART THERMOSTAT",
+      "titulo": "Waking up hot at 3 a.m.?",
+      "texto": "The AC adjusts itself while you sleep."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "One's too hot, one's too cold",
+      "texto": "And someone gets up to change the AC."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Cool for sleeping",
+      "texto": "A little warmer by wake-up."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "How it helps",
+      "puntos": [
+        "Temperature on a schedule",
+        "Adjust it from bed",
+        "Phone or voice control",
+        "No midnight trips"
+      ],
+      "foto": "catalogo/seleccion-real/termostato.jpg"
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us COOL",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Waking up hot at 3 a.m.? 🌙 Your AC follows a night schedule and you adjust it from bed by phone or voice. Free estimate. Text us COOL or call (239) 204-6336.\n\n#SmartHome #SmartThermostat #SouthwestFlorida #Naples #GeoHomes",
+  "tiktok_title": "Waking up hot at 3 a.m.? Here's the fix 🌙"
+}
