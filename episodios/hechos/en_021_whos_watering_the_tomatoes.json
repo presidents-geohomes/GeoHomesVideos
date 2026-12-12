@@ -67,7 +67,7 @@
       "texto": "10 min · Garden watered · Sprinklers off",
       "estilo_texto": "aviso",
       "posicion_texto": "arriba",
-      "texto_desde": 1.6,
+      "texto_desde": 2.0,
       "prompt": "Close on the garden bed: the last arcs of water stop, the soil is dark and wet, droplets glisten on the leaves."
     }
   ],
@@ -86,8 +86,8 @@
       },
       {
         "escena": 3,
-        "texto": "One tap, between patients.",
-        "desde": 0.5
+        "texto": "Between patients, she just asks her phone.",
+        "desde": 0.4
       },
       {
         "escena": 4,
@@ -128,9 +128,9 @@
     "titulo": "No rain in weeks. Who's watering Mom's tomatoes?",
     "etiqueta": "Home, Simplified · Ep. 21"
   },
-  "notas": "Riego inteligente del huerto con sensor de humedad de la tierra (aparato de la biblia nunca protagonista en la familia 2; en la familia 1 solo ES15 con otra historia: el riego se apaga con la lluvia). Temporada seca de diciembre en el suroeste de Florida. Tomas del banco + efectos locales (planos/EN21/efectos_en21.py: aspersores emergentes escondidos entre las plantas, seguidos con ORB en f2-pat-porche; primer plano del huerto desde set/patio_trasero.png con tierra mojada). Emma en la estación de enfermeras (clip de EN15; el último lugar usado fue el pasillo en EN18). Higgsfield sin créditos (errores del 2026-12-10). Producido sin supervisión 2026-12-12. Temas propuestos: 1) No rain in weeks. Who's watering Mom's tomatoes? (riego + sensor de tierra) [elegido: misterio claro y muy de la temporada seca, se puede hacer con el banco]; 2) Lily left the fridge open. Who noticed? (sensor de puerta del refrigerador) — aparato nuevo pero no hay ninguna toma ni foto del refrigerador y Higgsfield no tiene créditos; 3) Why is Biscuit staring at his water? (aviso de fuente vacía) — faltan tomas de Lily rellenando la fuente.",
+  "notas": "Riego inteligente del huerto con sensor de humedad de la tierra (aparato de la biblia nunca protagonista en la familia 2; en la familia 1 solo ES15 con otra historia: el riego se apaga con la lluvia). Temporada seca de diciembre en el suroeste de Florida. Tomas del banco + efectos locales (planos/EN21/efectos_en21.py: aspersores emergentes escondidos entre las plantas, seguidos con ORB en f2-pat-porche; primer plano del huerto desde set/patio_trasero.png con tierra mojada). Emma en la estación de enfermeras (clip de EN15; el último lugar usado fue el pasillo en EN18). Higgsfield sin créditos (errores del 2026-12-10). Producido sin supervisión 2026-12-12. Temas propuestos: 1) No rain in weeks. Who's watering Mom's tomatoes? (riego + sensor de tierra) [elegido: misterio claro y muy de la temporada seca, se puede hacer con el banco]; 2) Lily left the fridge open. Who noticed? (sensor de puerta del refrigerador) — aparato nuevo pero no hay ninguna toma ni foto del refrigerador y Higgsfield no tiene créditos; 3) Why is Biscuit staring at his water? (aviso de fuente vacía) — faltan tomas de Lily rellenando la fuente. v2 (QA): la orden sale con estilo de voz, así que la narración dice que se lo pide al celular (antes decía 'one tap'); el letrero 'Sprinklers off' aparece cuando el agua ya paró.",
   "estado": "hecho",
   "video": "series/ingles/EN21_whos-watering-moms-tomatoes/EN21.mp4",
   "duracion": 25.5,
-  "fecha": "2026-12-12T14:17:13Z"
+  "fecha": "2026-12-12T14:25:09Z"
 }
