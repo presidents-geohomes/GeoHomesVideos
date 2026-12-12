@@ -1,0 +1,13 @@
+{
+  "titulo": "Windows open for the cool air?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Windows open *for the cool air?*", "dur": 2.8},
+    {"type": "text", "kicker": "Florida winter", "text": "Enjoy it. *Your home keeps track.*", "dur": 2.8},
+    {"type": "list", "title": "*Window sensors:*", "items": ["See which are open", "Alert when you leave", "Reminder at bedtime", "All from your phone"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Fresh air, *zero worries.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Windows open for the cool air? 🌬️ Leave or head to bed with one still open and your phone lets you know. We install it in your home anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #FloridaWinter #WindowSensors",
+  "tiktok_title": "Windows open for the cool air? Your home keeps track 🌬️"
+}

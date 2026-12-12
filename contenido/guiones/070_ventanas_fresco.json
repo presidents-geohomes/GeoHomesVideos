@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Ventanas abiertas por el fresco?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Ventanas abiertas *por el fresco?*", "dur": 2.8},
+    {"type": "text", "kicker": "Florida en invierno", "text": "Disfrútalo. *Tu casa te avisa.*", "dur": 2.8},
+    {"type": "list", "title": "*Sensores de ventana:*", "items": ["Ves cuáles están abiertas", "Aviso si sales", "Aviso al dormir", "Todo desde tu celular"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Aire fresco, *cero pendientes.*", "sub": "Suroeste de Florida", "button": "Envíanos un texto", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "¿Abriste las ventanas por el fresco? 🌬️ Si sales o te acuestas con una abierta, tu celular te avisa. Lo instalamos en tu casa en el suroeste de Florida.\n📲 Envíanos un texto al (239) 204-6336\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #InviernoEnFlorida",
+  "tiktok_title": "¿Ventanas abiertas por el fresco? Tu casa te avisa 🌬️"
+}
