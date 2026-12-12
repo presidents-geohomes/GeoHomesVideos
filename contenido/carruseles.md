@@ -60,6 +60,12 @@ nunca solo Naples. Caption: 2-3 frases cortas + EXACTAMENTE 5 hashtags.
 | 2026-12-09/10 | Movilidad reducida / todo con la voz | ¿levantarte te cuesta? luces, persianas y aire con la voz sin cruzar la casa |
 | 2026-12-10/11 | Mito "eso es solo para mansiones" | funciona en casas de todo tamaño (villa, un piso, dúplex); eliges solo lo que necesitas |
 | 2026-12-11/12 | Niños en el patio (pantalla + cámara) | ¿los niños en el patio y tú cocinando? patio en vivo en la pantalla de la cocina, aviso del portón, hablarles por la cámara |
+| 2026-12-13/14 | Sol de la tarde en la sala (persianas por horario) | ¿el sol de la tarde no te deja ver la tele? persianas que bajan solas a esa hora y suben cuando pasa |
+| 2026-12-14/15 | Mañana de escuela (rutina) | mañanas a las carreras: luces suaves a las 6:30, persianas que suben, la bocina avisa la hora del bus |
+| 2026-12-15/16 | Técnico en casa (timbre + cerradura) | ¿viene el técnico y tú en el trabajo? lo ves por el timbre, código de un día, aviso cuando entra y sale |
+| 2026-12-16/17 | Casa prefabricada / manufactured (tipo de casa) | ¿vives en una casa prefabricada? también se puede: luces, puerta con código y aire, sin obras grandes |
+| 2026-12-17/18 | Aire de noche (termostato por horario) | ¿te despiertas con calor a las 3 a. m.? fresco para dormir, más templado al despertar, ajuste desde la cama |
+| 2026-12-18/19 | Fin de año en casa (temporada) | ¿recibes el Año Nuevo en casa? escena "fiesta": luces de colores y música en toda la casa con una frase |
 
 ## Temas sugeridos aún sin usar
-escenas (me voy / buenas noches: ya muy usadas en videos, buscar otro gancho) · casa de vacaciones / snowbirds (muy usado en videos) · ideas aún libres: casa prefabricada/manufactured (tipo de casa) · sol de la tarde en la sala (persianas por horario) · fiesta de fin de año en casa
+escenas (me voy / buenas noches: ya muy usadas en videos, buscar otro gancho) · casa de vacaciones / snowbirds (muy usado en videos) · ideas aún libres: inventar ángulos nuevos (escenas, rutinas, temporadas, tipos de casa, mitos)
