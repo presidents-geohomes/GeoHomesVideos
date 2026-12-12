@@ -230,6 +230,7 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 - ¿Cena en casa esta noche? Escena "Cena" con un toque (usado: 067)
 - ¿Otra vez perdiste el control del ventilador? Ventilador desde el celular, la voz o con horario (usado: 068)
 - ¿Tu carro duerme afuera? Entrada vigilada: luz, aviso, video en vivo y grabación (usado: 069)
+- ¿Ventanas abiertas por el fresco? Sensores de ventana que avisan si sales o te acuestas con una abierta (usado: 070)
 
 ## Registro de videos
 
@@ -346,7 +347,9 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 | 069 | ¿Tu carro duerme afuera? (entrada vigilada: luz si alguien se acerca, aviso a tu celular, video en vivo, revisa lo que pasó) | Texto ES/EN | Seguridad y tranquilidad | Sí | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-11 (EN 12:00, ES 18:00) | Sí (contenido/guiones/069_carro_afuera.json y _en) |
 
-Siguiente número: 070.
+| 070 | ¿Ventanas abiertas por el fresco? (sensores de ventana en el invierno de Florida: ves cuáles están abiertas, aviso si sales, aviso al dormir, todo desde tu celular) | Texto ES/EN | Florida y temporada | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-12 (EN 12:00, ES 18:00) | Sí (contenido/guiones/070_ventanas_fresco.json y _en) |
+
+Siguiente número: 071.
 
 ## Series de familias (episodios con historia)
 
