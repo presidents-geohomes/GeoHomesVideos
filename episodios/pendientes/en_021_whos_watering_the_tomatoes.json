@@ -1,0 +1,104 @@
+{
+  "id": "en_021_whos_watering_the_tomatoes",
+  "familia": "familia_2",
+  "serie": "Home, Simplified",
+  "carpeta": "series/ingles/EN21_whos-watering-moms-tomatoes",
+  "archivo": "EN21.mp4",
+  "idioma": "en",
+  "sonido": "efectos",
+  "musica": {
+    "prompt": "Original warm afternoon instrumental for a gentle family smart-home story: opens with a light, curious plucked acoustic guitar and soft marimba motif (a small garden mystery under the sun), then blooms into a tender, hopeful theme with fingerpicked guitar, soft piano and light shaker, around 90 BPM, sunny and homey, clean mix, no vocals, soft gentle ending."
+  },
+  "escenas": [
+    {
+      "clip": "banco/tomas/f2/f2-pat-porche.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "4:30 PM · 3 weeks without rain",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The empty backyard in golden afternoon light: screened porch, swing in the tree and Mom's raised vegetable garden with tomatoes."
+    },
+    {
+      "clip": "planos/EN21/p2_huerto_seco.mp4",
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Garden soil · Too dry · Alert sent to Mom",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "Slow push-in on the raised garden bed; the soil sensor notices the soil is too dry."
+    },
+    {
+      "clip": "planos/EN15/p3_emma_estacion.mp4",
+      "duracion": 4,
+      "musica": "media",
+      "texto": "Water the garden · 10 min",
+      "estilo_texto": "orden",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.6,
+      "prompt": "Emma at the nurses' station, seen from behind, taps her phone (screen hidden)."
+    },
+    {
+      "clip": "planos/EN21/p4_riego_on.mp4",
+      "duracion": 5,
+      "musica": "alta",
+      "texto": "Garden sprinklers · On",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 1.0,
+      "prompt": "The garden sprinklers pop on and arc water over the vegetable bed, only the garden, in the golden light."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-bis-ventana.mp4",
+      "duracion": 3.5,
+      "musica": "alta",
+      "texto": "Biscuit · Front-row seat",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Biscuit sits on the back of the gray sofa, watching the yard through the living room window, tail swishing."
+    },
+    {
+      "clip": "planos/EN21/p6_huerto_mojado.mp4",
+      "duracion": 5,
+      "musica": "alta",
+      "texto": "10 min · Garden watered · Sprinklers off",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 1.6,
+      "prompt": "Close on the garden bed: the last arcs of water stop, the soil is dark and wet, droplets glisten on the leaves."
+    }
+  ],
+  "narracion": {
+    "voice_id": "MFZUKuGQUsGJPQjTS4wC",
+    "partes": [
+      {"escena": 1, "texto": "No rain in weeks. So who's watering Mom's tomatoes?", "desde": 0.1},
+      {"escena": 2, "texto": "Mom's on a twelve-hour shift.", "desde": 0.2},
+      {"escena": 3, "texto": "One tap, between patients.", "desde": 0.5},
+      {"escena": 4, "texto": "And the sprinklers wake up. Just the garden.", "desde": 1.0},
+      {"escena": 5, "texto": "Biscuit gets the best seat.", "desde": 0.2},
+      {"escena": 6, "texto": "Ten minutes later, happy tomatoes. Mom never left work.", "desde": 0.3},
+      {"escena": "cierre", "texto": "Geo Homes. Home that keeps up.", "desde": 0.4}
+    ]
+  },
+  "cierre": {
+    "frase": "Home that keeps up.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Free visit & estimate · We make your home smart",
+      "Free estimate · Your current home, now smart",
+      "No-obligation quote · We make your home smart"
+    ],
+    "segundos": 3.5,
+    "musica": "media"
+  },
+  "subtitulos": false,
+  "portada": {
+    "imagen": "planos/EN21/portada_base.jpg",
+    "titulo": "No rain in weeks. Who's watering Mom's tomatoes?",
+    "etiqueta": "Home, Simplified · Ep. 21"
+  },
+  "notas": "Riego inteligente del huerto con sensor de humedad de la tierra (aparato de la biblia nunca protagonista en la familia 2; en la familia 1 solo ES15 con otra historia: el riego se apaga con la lluvia). Temporada seca de diciembre en el suroeste de Florida. Tomas del banco + efectos locales (planos/EN21/efectos_en21.py: aspersores emergentes escondidos entre las plantas, seguidos con ORB en f2-pat-porche; primer plano del huerto desde set/patio_trasero.png con tierra mojada). Emma en la estación de enfermeras (clip de EN15; el último lugar usado fue el pasillo en EN18). Higgsfield sin créditos (errores del 2026-12-10). Producido sin supervisión 2026-12-12. Temas propuestos: 1) No rain in weeks. Who's watering Mom's tomatoes? (riego + sensor de tierra) [elegido: misterio claro y muy de la temporada seca, se puede hacer con el banco]; 2) Lily left the fridge open. Who noticed? (sensor de puerta del refrigerador) — aparato nuevo pero no hay ninguna toma ni foto del refrigerador y Higgsfield no tiene créditos; 3) Why is Biscuit staring at his water? (aviso de fuente vacía) — faltan tomas de Lily rellenando la fuente."
+}

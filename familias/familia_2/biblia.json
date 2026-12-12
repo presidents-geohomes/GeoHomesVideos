@@ -94,7 +94,7 @@
   "_nota": "Lugares de Emma en el hospital. Rotarlos; el último usado no se repite. Añadir aquí cada lugar nuevo. Sin el celular mostrando pantalla.",
   "pasillo": "planos/EN02/p3_emma_hospital_1.png (usado en EN02, EN04, EN07, EN08, EN09)",
   "sala_descanso": "planos/EN10/p6_descanso_b_1.png (mesa redonda, café, casilleros; usado en EN10)",
-  "estacion_enfermeras": "planos/EN10/p6_estacion_a_1.png (sin usar)",
+  "estacion_enfermeras": "planos/EN10/p6_estacion_a_1.png → clip planos/EN15/p3_emma_estacion.mp4 (Emma de espaldas con el celular; usado en EN15 y EN21)",
   "estacion_mostrador": "planos/EN11/p3_emma_a_1.png (mostrador blanco junto a ventana, plano abierto con espacio arriba para el letrero; usado en EN11)",
   "terraza": "planos/EN10/p6_estacion_b_1.png (sin usar; la cabeza queda muy arriba: revisar que el letrero no la tape)"
  },
@@ -109,7 +109,7 @@
   "comedero": "Comedero automático y fuente de agua de Biscuit en la cocina, junto a la puerta de la lavandería.",
   "sensor_fugas": "Sensor de fugas de agua en el garaje junto al calentador (y bajo el fregadero).",
   "garaje": "Puerta de garaje automática.",
-  "riego": "Riego automático del patio y del huerto.",
+  "riego": "Riego automático del patio y del huerto. Sensor de humedad de la tierra en el huerto (escondido entre las plantas): si la tierra está muy seca avisa al celular de Emma y ella riega desde el celular; aspersores emergentes en las esquinas del cajón del huerto (solo se ven los chorros). Efecto: planos/EN21/efectos_en21.py. Protagonista en EN21, 2026-12-12.",
   "puerta_mascotas": "Puerta inteligente para mascotas en la puerta del porche trasero (malla) que da al patio: solo se abre para Biscuit.",
   "valvula": "Válvula de cierre de agua automática en la tubería principal, en el garaje junto al calentador (añadida en EN02, 2026-10-08).",
   "altavoz_mesita": "Altavoz inteligente pequeño, el mismo modelo genérico del de la cocina (cilindro de tela gris claro con aro de luz, sin logo), en la mesita de noche IZQUIERDA del cuarto principal, junto a la lámpara. Emma le da órdenes de voz (sin verla hablar: la orden va como texto y se enciende el aro). Añadido en EN05, 2026-10-17.",
