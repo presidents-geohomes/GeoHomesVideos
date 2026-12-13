@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 3 (Florida y temporada).
+El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 ## Banco de temas
 
@@ -231,6 +231,7 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 - ¿Otra vez perdiste el control del ventilador? Ventilador desde el celular, la voz o con horario (usado: 068)
 - ¿Tu carro duerme afuera? Entrada vigilada: luz, aviso, video en vivo y grabación (usado: 069)
 - ¿Ventanas abiertas por el fresco? Sensores de ventana que avisan si sales o te acuestas con una abierta (usado: 070)
+- Mito: ¿vives en condo y crees que no se puede? Dentro de tu condo: luces, aire, persianas, puerta con código (usado: 071)
 
 ## Registro de videos
 
@@ -349,7 +350,9 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 | 070 | ¿Ventanas abiertas por el fresco? (sensores de ventana en el invierno de Florida: ves cuáles están abiertas, aviso si sales, aviso al dormir, todo desde tu celular) | Texto ES/EN | Florida y temporada | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-12 (EN 12:00, ES 18:00) | Sí (contenido/guiones/070_ventanas_fresco.json y _en) |
 
-Siguiente número: 071.
+| 071 | ¿Vives en condo? (mito: no hace falta una casa grande; dentro de tu condo: luces desde el celular, aire con horario, persianas que bajan solas, puerta con código) | Texto ES/EN | Mito o pregunta frecuente | No | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-12-13 (EN 12:00, ES 18:00) | Sí (contenido/guiones/071_condo_inteligente.json y _en) |
+
+Siguiente número: 072.
 
 ## Series de familias (episodios con historia)
 
