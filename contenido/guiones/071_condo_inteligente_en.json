@@ -1,0 +1,13 @@
+{
+  "titulo": "Live in a condo? It can be smart too",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Live in a condo? *Think it can't be smart?*", "dur": 2.8},
+    {"type": "text", "kicker": "Myth or fact", "text": "You don't need *a big house.*", "dur": 2.8},
+    {"type": "list", "title": "*Inside your condo:*", "items": ["Lights from your phone", "AC on a schedule", "Blinds that lower", "Keypad front door"], "dur": 5.0},
+    {"type": "text", "text": "Your current condo. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Your condo, *just smarter.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Think smart homes are only for big houses? 🏢 Your condo can do it too: lights, AC, blinds and the door from your phone. We install anywhere in Southwest Florida. Message us 🏠 #NaplesFL #SmartHome #GeoHomes #CondoLiving #MythBusting",
+  "tiktok_title": "Live in a condo? It can be a smart home too 🏢"
+}

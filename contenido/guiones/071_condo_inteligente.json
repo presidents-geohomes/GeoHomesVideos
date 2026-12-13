@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Vives en condo? También puede ser inteligente",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Vives en condo? *¿Y eso se puede?*", "dur": 2.8},
+    {"type": "text", "kicker": "Mito o verdad", "text": "No hace falta *una casa grande.*", "dur": 2.8},
+    {"type": "list", "title": "*Dentro de tu condo:*", "items": ["Luces desde el celular", "Aire con horario", "Persianas que bajan solas", "Puerta con código"], "dur": 5.0},
+    {"type": "text", "text": "Tu condo actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Tu condo, *más listo.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Crees que eso es solo para casas grandes? 🏢 En tu condo también: luces, aire, persianas y puerta desde el celular. Lo instalamos en el suroeste de Florida. Escríbenos 🏠 #NaplesFL #SmartHome #CasaInteligente #GeoHomes #VidaEnCondo",
+  "tiktok_title": "¿Vives en condo? También puede ser inteligente 🏢"
+}
