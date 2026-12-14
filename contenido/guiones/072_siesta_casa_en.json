@@ -1,0 +1,13 @@
+{
+  "titulo": "Time for a nap?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Time for a *nap?*", "dur": 2.8},
+    {"type": "text", "kicker": "Nap Scene", "text": "One tap and *your home goes quiet.*", "dur": 2.8},
+    {"type": "list", "title": "*With one tap:*", "items": ["Blinds come down", "Lights go off", "AC a bit cooler", "Fan on low"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "You rest, *your home handles it.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Time for a nap? 😴 One tap lowers the blinds, turns off the lights and cools the room. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #NapTime #SmartLiving",
+  "tiktok_title": "Time for a nap? One tap and your home goes quiet 😴"
+}
