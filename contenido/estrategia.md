@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
+El próximo video de texto toca el pilar 1 (Molestia diaria → solución).
 
 ## Banco de temas
 
@@ -232,6 +232,7 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 - ¿Tu carro duerme afuera? Entrada vigilada: luz, aviso, video en vivo y grabación (usado: 069)
 - ¿Ventanas abiertas por el fresco? Sensores de ventana que avisan si sales o te acuestas con una abierta (usado: 070)
 - Mito: ¿vives en condo y crees que no se puede? Dentro de tu condo: luces, aire, persianas, puerta con código (usado: 071)
+- ¿Hora de la siesta? Escena "Siesta" con un toque (usado: 072)
 
 ## Registro de videos
 
@@ -352,7 +353,9 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 | 071 | ¿Vives en condo? (mito: no hace falta una casa grande; dentro de tu condo: luces desde el celular, aire con horario, persianas que bajan solas, puerta con código) | Texto ES/EN | Mito o pregunta frecuente | No | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-12-13 (EN 12:00, ES 18:00) | Sí (contenido/guiones/071_condo_inteligente.json y _en) |
 
-Siguiente número: 072.
+| 072 | ¿Hora de la siesta? (escena "Siesta": persianas abajo, luces apagadas, aire más fresco, ventilador suave, todo con un toque) | Texto ES/EN | Escenas y estilo de vida | No | es_bossa_latina / en_acoustic_warm | Hecho y programado 2026-12-14 (EN 12:00, ES 18:00) | Sí (contenido/guiones/072_siesta_casa.json y _en) |
+
+Siguiente número: 073.
 
 ## Series de familias (episodios con historia)
 
