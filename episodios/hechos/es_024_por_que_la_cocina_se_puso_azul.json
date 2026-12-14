@@ -1,0 +1,153 @@
+{
+  "id": "es_024_por_que_la_cocina_se_puso_azul",
+  "familia": "familia_1",
+  "serie": "Casa que te entiende",
+  "carpeta": "series/espanol/ES24_por-que-la-cocina-se-puso-azul",
+  "archivo": "ES24.mp4",
+  "idioma": "es",
+  "musica": {
+    "prompt": "Curious, playful, lightly mysterious opening for the first twelve seconds (soft plucked pizzicato notes, a gentle ticking pulse, a subtle hint of festive sleigh-bell shimmer), then it resolves into warm, happy relief: fingerpicked acoustic guitar and light piano around 95 BPM, sunny Florida afternoon, cozy holiday surprise feeling, clean mix, instrumental, no vocals, gentle fading ending."
+  },
+  "escenas": [
+    {
+      "clip": "banco/tomas/f1/f1-coc-mariana.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "4:30 p. m. · Mariana cocina con la campana encendida",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Mariana, seen from behind, cooks at the stove with steam rising, warm afternoon light."
+    },
+    {
+      "clip": "banco/tomas/f1/f1-ent-paquete.mp4",
+      "clip_desde": 0.3,
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Afuera · Llega un repartidor",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "A delivery man, seen from behind, walks up to the front door with a package."
+    },
+    {
+      "clip": "banco/insertos/f1/f1-ins-timbre.mp4",
+      "duracion": 3,
+      "musica": "media",
+      "texto": "Timbre · Tocan la puerta",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "The video doorbell's light ring glows: someone rings."
+    },
+    {
+      "clip": "planos/ES24/p4_cocina_azul.mp4",
+      "clip_desde": 1.0,
+      "duracion": 4,
+      "musica": "media",
+      "texto": "Luces de la cocina · Aviso del timbre en azul",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "Mariana washes dishes at the sink; the LED strips under the cabinets blink blue."
+    },
+    {
+      "clip": "banco/tomas/f1/f1-ent-floyd-puerta.mp4",
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Floyd ya espera en la puerta",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "Floyd sits at the front door wagging his tail."
+    },
+    {
+      "clip": "banco/tomas/f1/f1-coc-celular.mp4",
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "Cámara del timbre · Es el regalo de Daniel",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Mariana at the kitchen island checks her phone (screen hidden) and smiles.",
+      "musica_desde": 0.3
+    },
+    {
+      "clip": "banco/tomas/f1/f1-ext-dia.mp4",
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "4:35 p. m. · Regalo escondido · Daniel no sabe nada",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The house front on a sunny afternoon, calm, nobody outside."
+    }
+  ],
+  "narracion": {
+    "voice_id": "dlGxemPxFMTY7iXagmOj",
+    "partes": [
+      {
+        "escena": 1,
+        "texto": "¿Por qué la cocina se puso azul?",
+        "desde": 0.2
+      },
+      {
+        "escena": 2,
+        "texto": "Llegó un repartidor…",
+        "desde": 0.3
+      },
+      {
+        "escena": 3,
+        "texto": "y tocó el timbre.",
+        "desde": 0.1
+      },
+      {
+        "escena": 4,
+        "texto": "Mariana no lo oyó… pero la cocina sí.",
+        "desde": 0.2
+      },
+      {
+        "escena": 5,
+        "texto": "Floyd también.",
+        "desde": 0.6
+      },
+      {
+        "escena": 6,
+        "texto": "Era el regalo de Navidad de Daniel.",
+        "desde": 0.3
+      },
+      {
+        "escena": 7,
+        "texto": "Y la sorpresa sigue a salvo.",
+        "desde": 0.3
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Tu casa, a tu ritmo.",
+        "desde": 0.4
+      }
+    ]
+  },
+  "cierre": {
+    "frase": "Tu casa, a tu ritmo.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Visita y estimado sin costo · Convertimos tu casa en inteligente",
+      "Estimado gratis · Tu casa actual, ahora inteligente",
+      "Cotiza sin compromiso · Hacemos tu casa inteligente"
+    ],
+    "segundos": 3.5,
+    "musica": "baja"
+  },
+  "subtitulos": true,
+  "portada": {
+    "imagen": "planos/ES24/portada_base.jpg",
+    "titulo": "¿Por qué la cocina se puso azul?",
+    "etiqueta": "Casa que te entiende · Ep. 24"
+  },
+  "notas": "Tiras LED inteligentes bajo los gabinetes de la cocina como aviso visual del timbre (aparato protagonista nuevo en los episodios; añadido a la biblia): Mariana cocina y lava con la campana y el agua, no oye el timbre; las luces de la cocina parpadean en azul, Floyd ya espera en la puerta y Mariana ve por la cámara que es el regalo de Navidad de Daniel, que esconde antes de que él llegue. Solo tomas del banco + efecto local (planos/ES24/efectos_es24.py: LED azul bajo los gabinetes seguido con ORB en f1-coc-platos). Higgsfield sin créditos según los últimos intentos. Producido sin supervisión 2026-12-14. Temas propuestos: 1) ¿Por qué la cocina se puso azul? (tiras LED como aviso del timbre) [elegido: misterio visual fuerte, aparato nunca protagonista, se puede hacer con el banco]; 2) ¿Quién salvó el pernil de Nochebuena? (sensor de temperatura del refrigerador) — no hay tomas del refrigerador y Higgsfield sin créditos; 3) ¿Por qué se prende la cocina a las 2 a. m.? (luz de noche con sensor para Floyd) — se parece al video 043 (luz del pasillo, hace 29 días) y faltan tomas de noche de Floyd.",
+  "estado": "hecho",
+  "video": "series/espanol/ES24_por-que-la-cocina-se-puso-azul/ES24.mp4",
+  "duracion": 25.5,
+  "fecha": "2026-12-14T14:10:46Z"
+}
