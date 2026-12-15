@@ -1,0 +1,13 @@
+{
+  "titulo": "Forgot the laundry in the washer?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Left the laundry *in the washer again?*", "dur": 2.8},
+    {"type": "text", "kicker": "We've all done it", "text": "Let your home *remind you.*", "dur": 2.8},
+    {"type": "list", "title": "*When the cycle ends:*", "items": ["Alert on your phone", "The speaker tells you", "A nudge if you forget", "The whole family knows"], "dur": 5.0},
+    {"type": "text", "text": "Same washer you have. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Your home *remembers for you.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Rewashing the same load because you forgot it? 🧺 A smart plug notices the washer is done and lets you know. We install it in your home anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #LaundryDay #HomeAutomation",
+  "tiktok_title": "Laundry stuck in the washer again? Let your home remind you 🧺"
+}

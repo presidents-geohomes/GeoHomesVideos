@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Se te olvidó la ropa en la lavadora?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Otra vez la ropa olvidada *en la lavadora?*", "dur": 2.8},
+    {"type": "text", "kicker": "Pasa en toda casa", "text": "Que tu casa *te avise.*", "dur": 2.8},
+    {"type": "list", "title": "*Al terminar el ciclo:*", "items": ["Aviso a tu celular", "La bocina te lo dice", "Recordatorio si se olvida", "Aviso a toda la familia"], "dur": 5.0},
+    {"type": "text", "text": "Tu lavadora de siempre. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Tu casa *se acuerda por ti.*", "sub": "Suroeste de Florida", "button": "Envíanos un texto", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "¿Lavaste la ropa y se quedó ahí hasta mañana? 🧺 Un enchufe inteligente nota que terminó y te avisa. Lo instalamos en tu casa en el suroeste de Florida.\n📲 Envíanos un texto al (239) 204-6336\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #DiaDeLavado",
+  "tiktok_title": "¿Ropa olvidada en la lavadora? Que tu casa te avise 🧺"
+}
