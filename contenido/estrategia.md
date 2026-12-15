@@ -233,6 +233,7 @@ El próximo video de texto toca el pilar 1 (Molestia diaria → solución).
 - ¿Ventanas abiertas por el fresco? Sensores de ventana que avisan si sales o te acuestas con una abierta (usado: 070)
 - Mito: ¿vives en condo y crees que no se puede? Dentro de tu condo: luces, aire, persianas, puerta con código (usado: 071)
 - ¿Hora de la siesta? Escena "Siesta" con un toque (usado: 072)
+- ¿Otra vez la ropa olvidada en la lavadora? Enchufe inteligente que avisa al terminar el ciclo (usado: 073)
 
 ## Registro de videos
 
@@ -355,7 +356,9 @@ El próximo video de texto toca el pilar 1 (Molestia diaria → solución).
 
 | 072 | ¿Hora de la siesta? (escena "Siesta": persianas abajo, luces apagadas, aire más fresco, ventilador suave, todo con un toque) | Texto ES/EN | Escenas y estilo de vida | No | es_bossa_latina / en_acoustic_warm | Hecho y programado 2026-12-14 (EN 12:00, ES 18:00) | Sí (contenido/guiones/072_siesta_casa.json y _en) |
 
-Siguiente número: 073.
+| 073 | ¿Otra vez la ropa olvidada en la lavadora? (enchufe inteligente que nota el fin del ciclo: aviso a tu celular, la bocina te lo dice, recordatorio si se olvida, aviso a toda la familia) | Texto ES/EN | Molestia diaria | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-15 (EN 12:00, ES 18:00) | Sí (contenido/guiones/073_lavadora_aviso.json y _en) |
+
+Siguiente número: 074.
 
 ## Series de familias (episodios con historia)
 
