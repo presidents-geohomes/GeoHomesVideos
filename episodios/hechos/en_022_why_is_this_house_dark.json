@@ -132,5 +132,20 @@
   "estado": "hecho",
   "video": "series/ingles/EN22_why-is-this-house-dark/EN22.mp4",
   "duracion": 25.0,
-  "fecha": "2026-12-16T14:18:42Z"
+  "fecha": "2026-12-16T14:18:42Z",
+  "publicacion": {
+    "metricool_id": 471236937,
+    "fecha": "2026-12-17T10:00:00",
+    "zona": "America/New_York",
+    "redes": [
+      "instagram",
+      "tiktok",
+      "facebook",
+      "youtube"
+    ],
+    "video": "series/ingles/EN22_why-is-this-house-dark/EN22_con_portada.mp4",
+    "portada": "series/ingles/EN22_why-is-this-house-dark/EN22_portada_v2.jpg",
+    "titulo": "It's almost Christmas. Why is this house dark? 🎄",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7354229&openWithPostUuid=-6329900282940405658"
+  }
 }
