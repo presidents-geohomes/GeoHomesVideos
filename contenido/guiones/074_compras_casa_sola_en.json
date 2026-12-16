@@ -1,0 +1,13 @@
+{
+  "titulo": "Out shopping and the house is empty?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Out shopping and the house *is empty?*", "dur": 2.8},
+    {"type": "text", "kicker": "Peace of mind", "text": "Your home, *in your pocket.*", "dur": 2.8},
+    {"type": "list", "title": "*While you shop:*", "items": ["Door locks itself", "Cameras on your phone", "Lights on at dusk", "Alert if anything opens"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Shop *without the worry.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Holiday shopping and nobody's home? 🛍️ Check the cameras and the front door right from the checkout line. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #HolidayShopping #HomeSecurity",
+  "tiktok_title": "Out shopping and the house is empty? Keep it in your pocket 🛍️"
+}

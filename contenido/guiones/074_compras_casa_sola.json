@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Sales de compras y la casa queda sola?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Sales de compras y la casa *queda sola?*", "dur": 2.8},
+    {"type": "text", "kicker": "Seguridad y tranquilidad", "text": "Tu casa, *en tu bolsillo.*", "dur": 2.8},
+    {"type": "list", "title": "*Mientras compras:*", "items": ["La puerta se cierra sola", "Cámaras en tu celular", "Luces al anochecer", "Aviso si algo se abre"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Compra *sin pendientes.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Te vas de compras navideñas y la casa queda sola? 🛍️ Mira las cámaras y revisa la puerta desde la fila. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #ComprasNavideñas",
+  "tiktok_title": "¿De compras y la casa sola? Llévala en tu bolsillo 🛍️"
+}
