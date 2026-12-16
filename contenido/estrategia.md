@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 1 (Molestia diaria → solución).
+El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 ## Banco de temas
 
@@ -234,6 +234,7 @@ El próximo video de texto toca el pilar 1 (Molestia diaria → solución).
 - Mito: ¿vives en condo y crees que no se puede? Dentro de tu condo: luces, aire, persianas, puerta con código (usado: 071)
 - ¿Hora de la siesta? Escena "Siesta" con un toque (usado: 072)
 - ¿Otra vez la ropa olvidada en la lavadora? Enchufe inteligente que avisa al terminar el ciclo (usado: 073)
+- ¿Sales de compras y la casa queda sola? Puerta, cámaras, luces y avisos mientras compras (usado: 074)
 
 ## Registro de videos
 
@@ -358,7 +359,9 @@ El próximo video de texto toca el pilar 1 (Molestia diaria → solución).
 
 | 073 | ¿Otra vez la ropa olvidada en la lavadora? (enchufe inteligente que nota el fin del ciclo: aviso a tu celular, la bocina te lo dice, recordatorio si se olvida, aviso a toda la familia) | Texto ES/EN | Molestia diaria | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-15 (EN 12:00, ES 18:00) | Sí (contenido/guiones/073_lavadora_aviso.json y _en) |
 
-Siguiente número: 074.
+| 074 | ¿Sales de compras y la casa queda sola? (compras navideñas con la casa sola: la puerta se cierra sola, cámaras en tu celular, luces al anochecer, aviso si algo se abre) | Texto ES/EN | Seguridad y tranquilidad | No | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-16 (EN 12:00, ES 18:00) | Sí (contenido/guiones/074_compras_casa_sola.json y _en) |
+
+Siguiente número: 075.
 
 ## Series de familias (episodios con historia)
 
