@@ -128,5 +128,9 @@
     "titulo": "Why is this house dark?",
     "etiqueta": "Home, Simplified · Ep. 22"
   },
-  "notas": "Enchufe inteligente exterior (nunca protagonista en los episodios; añadido a la biblia) + ubicación del celular de Emma: las luces de Navidad esperan apagadas y se encienden solas cuando ella está por llegar. Los videos 048 (luces por horario) y 049 (porche oscuro) son de texto y con otra historia. Tomas del banco + efectos locales (planos/EN22/efectos_en22.py). Higgsfield sin créditos (prueba en22_p3_suv_calle falló 2026-12-16). Producido sin supervisión 2026-12-16. Temas propuestos: 1) It's almost Christmas. Why is this house dark? [elegido: misterio visual fuerte, de temporada, con un final emotivo]; 2) The doorbell rang. Why didn't Mom hear it? (casa en silencio tras el turno de noche) — el timbre ya salió en ES24 y el carrusel del 4 dic cuenta lo mismo; 3) Nobody's home. So who's turning on the lights? (simular presencia en vacaciones) — ya contado en los videos 022 y 060."
+  "notas": "Enchufe inteligente exterior (nunca protagonista en los episodios; añadido a la biblia) + ubicación del celular de Emma: las luces de Navidad esperan apagadas y se encienden solas cuando ella está por llegar. Los videos 048 (luces por horario) y 049 (porche oscuro) son de texto y con otra historia. Tomas del banco + efectos locales (planos/EN22/efectos_en22.py). Higgsfield sin créditos (prueba en22_p3_suv_calle falló 2026-12-16). Producido sin supervisión 2026-12-16. Temas propuestos: 1) It's almost Christmas. Why is this house dark? [elegido: misterio visual fuerte, de temporada, con un final emotivo]; 2) The doorbell rang. Why didn't Mom hear it? (casa en silencio tras el turno de noche) — el timbre ya salió en ES24 y el carrusel del 4 dic cuenta lo mismo; 3) Nobody's home. So who's turning on the lights? (simular presencia en vacaciones) — ya contado en los videos 022 y 060.",
+  "estado": "hecho",
+  "video": "series/ingles/EN22_why-is-this-house-dark/EN22.mp4",
+  "duracion": 25.0,
+  "fecha": "2026-12-16T14:18:42Z"
 }
