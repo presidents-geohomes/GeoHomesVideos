@@ -1,0 +1,132 @@
+{
+  "id": "en_022_why_is_this_house_dark",
+  "familia": "familia_2",
+  "serie": "Home, Simplified",
+  "carpeta": "series/ingles/EN22_why-is-this-house-dark",
+  "archivo": "EN22.mp4",
+  "idioma": "en",
+  "sonido": "efectos",
+  "musica": {
+    "prompt": "Original Christmas-evening instrumental for a warm family smart-home story: opens quiet and curious for the first eleven seconds (sparse soft piano notes, a gentle celesta, a held low string, a small nighttime mystery), then blooms with a bright shimmer of sleigh bells into a tender, joyful theme with fingerpicked acoustic guitar, warm piano and light strings, around 90 BPM, cozy and hopeful, original melody, clean mix, no vocals, soft gentle ending."
+  },
+  "escenas": [
+    {
+      "clip": "planos/EN22/p1_casa_oscura.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "6:10 PM · Christmas lights · Still off",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The family home at night with every Christmas light off; only a faint lamp glows behind the window."
+    },
+    {
+      "clip": "planos/EN22/p2_biscuit_noche.mp4",
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Nobody home · Biscuit's watching the street",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "Biscuit sits on the back of the gray sofa at night, looking out the dark window, tail swishing."
+    },
+    {
+      "clip": "planos/EN22/p3_enchufe.mp4",
+      "duracion": 4,
+      "musica": "media",
+      "texto": "Mom's phone · 2 min from home",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "The smart outdoor plug on the wall: its green lights turn on and a warm glow reaches the wall."
+    },
+    {
+      "clip": "planos/EN22/p4_casa_enciende.mp4",
+      "duracion": 5,
+      "musica": "alta",
+      "texto": "Christmas lights · On",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 1.2,
+      "prompt": "The porch, the columns and then the palm tree light up one after another at night."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-auto-emma-celular.mp4",
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "6:12 PM · Mom's home",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma's white SUV parked in the garage at night; the garage lights come on one by one."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-coc-cena.mp4",
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "7:00 PM · Dinner · Lights off at 10",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma and Lily have dinner at the kitchen island at night, seen from behind."
+    }
+  ],
+  "narracion": {
+    "voice_id": "MFZUKuGQUsGJPQjTS4wC",
+    "partes": [
+      {
+        "escena": 1,
+        "texto": "It's almost Christmas. Why is this house dark?",
+        "desde": 0.1
+      },
+      {
+        "escena": 2,
+        "texto": "Nobody's home yet. Just Biscuit.",
+        "desde": 0.3
+      },
+      {
+        "escena": 3,
+        "texto": "Then Mom's phone gets close, and the plug wakes up.",
+        "desde": 0.2
+      },
+      {
+        "escena": 4,
+        "texto": "First the porch. Then the palm tree.",
+        "desde": 1.0
+      },
+      {
+        "escena": 5,
+        "texto": "The house wasn't off. It was waiting for her.",
+        "desde": 0.2
+      },
+      {
+        "escena": 6,
+        "texto": "And nobody touched a switch.",
+        "desde": 0.6
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Home that keeps up.",
+        "desde": 0.4
+      }
+    ]
+  },
+  "cierre": {
+    "frase": "Home that keeps up.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Free visit & estimate · We make your home smart",
+      "Free estimate · Your current home, now smart",
+      "No-obligation quote · We make your home smart"
+    ],
+    "segundos": 3.5,
+    "musica": "media"
+  },
+  "subtitulos": false,
+  "portada": {
+    "imagen": "planos/EN22/portada_base.jpg",
+    "titulo": "Why is this house dark?",
+    "etiqueta": "Home, Simplified · Ep. 22"
+  },
+  "notas": "Enchufe inteligente exterior (nunca protagonista en los episodios; añadido a la biblia) + ubicación del celular de Emma: las luces de Navidad esperan apagadas y se encienden solas cuando ella está por llegar. Los videos 048 (luces por horario) y 049 (porche oscuro) son de texto y con otra historia. Tomas del banco + efectos locales (planos/EN22/efectos_en22.py). Higgsfield sin créditos (prueba en22_p3_suv_calle falló 2026-12-16). Producido sin supervisión 2026-12-16. Temas propuestos: 1) It's almost Christmas. Why is this house dark? [elegido: misterio visual fuerte, de temporada, con un final emotivo]; 2) The doorbell rang. Why didn't Mom hear it? (casa en silencio tras el turno de noche) — el timbre ya salió en ES24 y el carrusel del 4 dic cuenta lo mismo; 3) Nobody's home. So who's turning on the lights? (simular presencia en vacaciones) — ya contado en los videos 022 y 060."
+}
