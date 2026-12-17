@@ -1,0 +1,13 @@
+{
+  "titulo": "Florida winter nights belong on the lanai",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Florida winter nights *belong on the lanai.*", "dur": 2.8},
+    {"type": "text", "kicker": "Winter in Florida", "text": "One tap and *it's ready.*", "dur": 2.8},
+    {"type": "list", "title": "*On your lanai:*", "items": ["Warm outdoor lights", "Gentle ceiling fan", "Your favorite music", "Shades for privacy"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Just step out *and enjoy.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Perfect night to sit outside? 🌴 One tap turns on the lanai lights, the fan and your music. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #LanaiLife #FloridaWinter",
+  "tiktok_title": "Florida winter nights belong on the lanai 🌴 One tap, all set"
+}

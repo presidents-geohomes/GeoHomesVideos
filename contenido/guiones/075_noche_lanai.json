@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Noche fresca? Hoy toca lanai",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Noche fresca? *Hoy toca lanai.*", "dur": 2.8},
+    {"type": "text", "kicker": "Florida en invierno", "text": "Un toque y *está listo.*", "dur": 2.8},
+    {"type": "list", "title": "*En tu lanai:*", "items": ["Luces cálidas afuera", "Ventilador suave", "Tu música de fondo", "Persianas para privacidad"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Tú solo *sal y disfruta.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Noche fresca? Hoy toca lanai 🌴 Un toque y se prenden las luces, el ventilador y tu música. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #InviernoEnFlorida",
+  "tiktok_title": "¿Noche fresca? Tu lanai se prepara con un toque 🌴"
+}
