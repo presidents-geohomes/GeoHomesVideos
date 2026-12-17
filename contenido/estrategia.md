@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 3 (Florida y temporada).
+El próximo video de texto toca el pilar 4 (Mito o pregunta frecuente).
 
 ## Banco de temas
 
@@ -235,6 +235,7 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 - ¿Hora de la siesta? Escena "Siesta" con un toque (usado: 072)
 - ¿Otra vez la ropa olvidada en la lavadora? Enchufe inteligente que avisa al terminar el ciclo (usado: 073)
 - ¿Sales de compras y la casa queda sola? Puerta, cámaras, luces y avisos mientras compras (usado: 074)
+- ¿Noche fresca? Hoy toca lanai: luces, ventilador, música y persianas con un toque (usado: 075)
 
 ## Registro de videos
 
@@ -361,7 +362,9 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 | 074 | ¿Sales de compras y la casa queda sola? (compras navideñas con la casa sola: la puerta se cierra sola, cámaras en tu celular, luces al anochecer, aviso si algo se abre) | Texto ES/EN | Seguridad y tranquilidad | No | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-16 (EN 12:00, ES 18:00) | Sí (contenido/guiones/074_compras_casa_sola.json y _en) |
 
-Siguiente número: 075.
+| 075 | ¿Noche fresca? Hoy toca lanai (noches de invierno en el lanai con un toque: luces cálidas afuera, ventilador suave, tu música de fondo, persianas para privacidad) | Texto ES/EN | Florida y temporada | No | es_bachata_moderna / en_acoustic_warm | Hecho y programado 2026-12-17 (EN 12:00, ES 18:00) | Sí (contenido/guiones/075_noche_lanai.json y _en) |
+
+Siguiente número: 076.
 
 ## Series de familias (episodios con historia)
 
