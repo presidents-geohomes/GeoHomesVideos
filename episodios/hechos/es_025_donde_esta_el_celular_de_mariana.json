@@ -36,7 +36,7 @@
       "duracion": 4,
       "musica": "baja",
       "texto": "Dos toques · Buscar mi celular",
-      "estilo_texto": "orden",
+      "estilo_texto": "aviso",
       "posicion_texto": "arriba",
       "texto_desde": 0.3,
       "prompt": "A finger taps the smart switch twice; its small light turns on."
@@ -63,9 +63,9 @@
     },
     {
       "clip": "banco/tomas/f1/f1-coc-celular.mp4",
-      "duracion": 3.5,
+      "duracion": 3,
       "musica": "alta",
-      "texto": "Celular encontrado · Con pelos de Floyd",
+      "texto": "Encontrado en 10 segundos · Con pelos de Floyd",
       "estilo_texto": "aviso",
       "posicion_texto": "arriba",
       "texto_desde": 0.3,
@@ -98,7 +98,7 @@
       },
       {
         "escena": 3,
-        "texto": "Entonces toca dos veces el interruptor…",
+        "texto": "Toca dos veces el interruptor…",
         "desde": 0.3
       },
       {
@@ -110,11 +110,6 @@
         "escena": 5,
         "texto": "¡Entre las patas de Floyd!",
         "desde": 0.9
-      },
-      {
-        "escena": 6,
-        "texto": "Apareció en diez segundos.",
-        "desde": 0.3
       },
       {
         "escena": 7,
@@ -145,9 +140,9 @@
     "titulo": "¿Dónde está el celular de Mariana?",
     "etiqueta": "Casa que te entiende · Ep. 25"
   },
-  "notas": "Interruptor inteligente con doble toque que hace sonar el celular (aparato nunca protagonista en los episodios; añadido a la biblia). Tomas del banco + efectos locales (planos/ES25/efectos_es25.py). Floyd dormido ya se ve en el primer plano: es la pista. 'sonido: kling' solo sirve para conservar el clic del interruptor y el timbre del celular (hechos en local); no hay escenas de Kling. Higgsfield sin créditos (prueba es25_p5_floyd_celular falló 2026-12-17). Producido sin supervisión 2026-12-17. Temas propuestos: 1) ¿Dónde está el celular de Mariana? (doble toque del interruptor) [elegido: le pasa a todo el mundo, misterio con final gracioso, historia nunca contada]; 2) ¿Por qué esta casa habla en susurros? (altavoz en modo susurro cuando Daniel madruga) — el altavoz ya fue protagonista en ES20 hace 2 semanas; queda como idea para más adelante; 3) Nadie en casa, ¿quién abrió la puerta? (código para la mamá de Mariana) — el carrusel del 15-16 dic ya cuenta los códigos para visitas.",
+  "notas": "Interruptor inteligente con doble toque que hace sonar el celular (aparato nunca protagonista en los episodios; añadido a la biblia). Tomas del banco + efectos locales (planos/ES25/efectos_es25.py). Floyd dormido ya se ve en el primer plano: es la pista. 'sonido: kling' solo sirve para conservar el clic del interruptor y el timbre del celular (hechos en local); no hay escenas de Kling. Higgsfield sin créditos (prueba es25_p5_floyd_celular falló 2026-12-17). Producido sin supervisión 2026-12-17. Temas propuestos: 1) ¿Dónde está el celular de Mariana? (doble toque del interruptor) [elegido: le pasa a todo el mundo, misterio con final gracioso, historia nunca contada]; 2) ¿Por qué esta casa habla en susurros? (altavoz en modo susurro cuando Daniel madruga) — el altavoz ya fue protagonista en ES20 hace 2 semanas; queda como idea para más adelante; 3) Nadie en casa, ¿quién abrió la puerta? (código para la mamá de Mariana) — el carrusel del 15-16 dic ya cuenta los códigos para visitas. v2: plano 6 sin narración (el subtítulo tapaba a Mariana), plano 1 y portada reencuadrados para no tapar a Floyd.",
   "estado": "hecho",
   "video": "series/espanol/ES25_donde-esta-el-celular-de-mariana/ES25.mp4",
-  "duracion": 25.0,
-  "fecha": "2026-12-17T14:13:09Z"
+  "duracion": 24.5,
+  "fecha": "2026-12-17T14:22:57Z"
 }
