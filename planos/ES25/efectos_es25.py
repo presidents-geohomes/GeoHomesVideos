@@ -112,7 +112,7 @@ def p1():
         m = cv2.warpPerspective(cama, Hs[i], (W, H))[..., None]
         f = ent[i].astype(np.float32) * (1 - m) + d.astype(np.float32) * m
         z = k / n
-        out.append(recorte(np.clip(f, 0, 255).astype(np.uint8), 560 + 20 * z, 270 + 20 * z, 800 - 30 * z))
+        out.append(recorte(np.clip(f, 0, 255).astype(np.uint8), 560 + 20 * z, 355 + 20 * z, 800 - 30 * z))
     escribir(out, "p1_bolso.mp4")
 
 
@@ -233,7 +233,7 @@ def p7():
 
 def portada():
     f = leer(T1 + "f1-floyd-levanta.mp4")[100]
-    cv2.imwrite(os.path.join(AQUI, "portada_base.jpg"), recorte(f, 325, 640, 600), [cv2.IMWRITE_JPEG_QUALITY, 95])
+    cv2.imwrite(os.path.join(AQUI, "portada_base.jpg"), recorte(f, 325, 490, 600), [cv2.IMWRITE_JPEG_QUALITY, 95])
 
 
 if __name__ == "__main__":
