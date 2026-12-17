@@ -1,40 +1,6 @@
 [
  {
   "etiqueta": "despues",
-  "fecha": "2026-10-14T13:56:07Z",
-  "rutas": {
-   "/v1/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/v1/account": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/account": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/v1/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/v1/credits": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/credits": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/v1/billing/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/billing/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/v1/users/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}"
-  }
- },
- {
-  "etiqueta": "antes",
-  "fecha": "2026-10-15T13:03:00Z",
-  "rutas": {
-   "/v1/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/v1/account": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/account": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/v1/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/v1/credits": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/credits": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/v1/billing/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/billing/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
-   "/v1/users/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}"
-  }
- },
- {
-  "etiqueta": "despues",
   "fecha": "2026-10-15T13:03:02Z",
   "rutas": {
    "/v1/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
@@ -3385,6 +3351,40 @@
  {
   "etiqueta": "despues",
   "fecha": "2026-12-17T14:02:55Z",
+  "rutas": {
+   "/v1/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/v1/account": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/account": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/v1/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/v1/credits": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/credits": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/v1/billing/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/billing/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/v1/users/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}"
+  }
+ },
+ {
+  "etiqueta": "antes",
+  "fecha": "2026-12-17T14:10:16Z",
+  "rutas": {
+   "/v1/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/v1/account": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/account": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/v1/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/v1/credits": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/credits": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/v1/billing/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/billing/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
+   "/v1/users/me": "HTTP 405: {\"detail\":\"Method Not Allowed\"}"
+  }
+ },
+ {
+  "etiqueta": "despues",
+  "fecha": "2026-12-17T14:13:09Z",
   "rutas": {
    "/v1/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
    "/balance": "HTTP 405: {\"detail\":\"Method Not Allowed\"}",
