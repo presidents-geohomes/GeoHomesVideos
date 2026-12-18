@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 4 (Mito o pregunta frecuente).
+El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 ## Banco de temas
 
@@ -236,6 +236,7 @@ El próximo video de texto toca el pilar 4 (Mito o pregunta frecuente).
 - ¿Otra vez la ropa olvidada en la lavadora? Enchufe inteligente que avisa al terminar el ciclo (usado: 073)
 - ¿Sales de compras y la casa queda sola? Puerta, cámaras, luces y avisos mientras compras (usado: 074)
 - ¿Noche fresca? Hoy toca lanai: luces, ventilador, música y persianas con un toque (usado: 075)
+- Mito: ¿y si te mudas, pierdes todo? Muchos equipos se van contigo (usado: 076)
 
 ## Registro de videos
 
@@ -364,7 +365,9 @@ El próximo video de texto toca el pilar 4 (Mito o pregunta frecuente).
 
 | 075 | ¿Noche fresca? Hoy toca lanai (noches de invierno en el lanai con un toque: luces cálidas afuera, ventilador suave, tu música de fondo, persianas para privacidad) | Texto ES/EN | Florida y temporada | No | es_bachata_moderna / en_acoustic_warm | Hecho y programado 2026-12-17 (EN 12:00, ES 18:00) | Sí (contenido/guiones/075_noche_lanai.json y _en) |
 
-Siguiente número: 076.
+| 076 | ¿Y si te mudas? ¿Pierdes todo? (mito: muchos equipos se van contigo: enchufes y bocinas, cámaras; los interruptores pueden quedarse; borras tus códigos y accesos) | Texto ES/EN | Mito o pregunta frecuente | Sí | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-12-18 (EN 12:00, ES 18:00) | Sí (contenido/guiones/076_si_te_mudas.json y _en) |
+
+Siguiente número: 077.
 
 ## Series de familias (episodios con historia)
 
