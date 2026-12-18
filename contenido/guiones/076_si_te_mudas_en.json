@@ -1,0 +1,13 @@
+{
+  "titulo": "What if you move? Do you lose it all?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "What if you move? *Lose it all?*", "dur": 2.8},
+    {"type": "text", "kicker": "Myth or fact", "text": "A lot of it *comes with you.*", "dur": 2.8},
+    {"type": "list", "title": "*On moving day:*", "items": ["Plugs and speakers: pack them", "Cameras: can come along", "Switches: can stay behind", "Erase your codes and access"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "This home today, *the next one later.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Holding off on a smart home because you might move? 📦 A lot of it packs up and comes with you. We install it in your home anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #MythVsFact #MovingDay",
+  "tiktok_title": "Smart home, then you move? You don't lose it all 📦"
+}

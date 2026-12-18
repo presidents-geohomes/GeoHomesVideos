@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Y si te mudas? ¿Pierdes todo?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Y si te mudas? *¿Pierdes todo?*", "dur": 2.8},
+    {"type": "text", "kicker": "Mito o verdad", "text": "Mucho *se va contigo.*", "dur": 2.8},
+    {"type": "list", "title": "*El día de la mudanza:*", "items": ["Enchufes y bocinas: contigo", "Cámaras: se pueden llevar", "Interruptores: pueden quedarse", "Borras tus códigos y accesos"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Hoy aquí, *mañana donde vayas.*", "sub": "Suroeste de Florida", "button": "Envíanos un texto", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "¿No te animas porque quizá te mudas? 📦 Muchos equipos se van contigo a la próxima casa. Lo instalamos en tu casa en el suroeste de Florida.\n📲 Envíanos un texto al (239) 204-6336\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #MitoOVerdad",
+  "tiktok_title": "¿Casa inteligente y te mudas? No lo pierdes todo 📦"
+}
