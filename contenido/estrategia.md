@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
+El próximo video de texto toca el pilar 1 (Molestia diaria).
 
 ## Banco de temas
 
@@ -237,6 +237,7 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 - ¿Sales de compras y la casa queda sola? Puerta, cámaras, luces y avisos mientras compras (usado: 074)
 - ¿Noche fresca? Hoy toca lanai: luces, ventilador, música y persianas con un toque (usado: 075)
 - Mito: ¿y si te mudas, pierdes todo? Muchos equipos se van contigo (usado: 076)
+- ¿Un rato para leer en paz? Escena "Lectura" con un toque (usado: 077)
 
 ## Registro de videos
 
@@ -367,7 +368,9 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 | 076 | ¿Y si te mudas? ¿Pierdes todo? (mito: muchos equipos se van contigo: enchufes y bocinas, cámaras; los interruptores pueden quedarse; borras tus códigos y accesos) | Texto ES/EN | Mito o pregunta frecuente | Sí | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-12-18 (EN 12:00, ES 18:00) | Sí (contenido/guiones/076_si_te_mudas.json y _en) |
 
-Siguiente número: 077.
+| 077 | ¿Un rato para leer en paz? (escena "Lectura": luz cálida al sillón, persianas a media altura, la tele se apaga, aire a tu gusto) | Texto ES/EN | Escenas y estilo de vida | No | es_bossa_latina / en_acoustic_warm | Hecho y programado 2026-12-19 (EN 12:00, ES 18:00) | Sí (contenido/guiones/077_lectura_casa.json y _en) |
+
+Siguiente número: 078.
 
 ## Series de familias (episodios con historia)
 
