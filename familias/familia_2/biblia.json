@@ -95,7 +95,7 @@
   "pasillo": "planos/EN02/p3_emma_hospital_1.png (usado en EN02, EN04, EN07, EN08, EN09)",
   "sala_descanso": "planos/EN10/p6_descanso_b_1.png (mesa redonda, café, casilleros; usado en EN10)",
   "estacion_enfermeras": "planos/EN10/p6_estacion_a_1.png → clip planos/EN15/p3_emma_estacion.mp4 (Emma de espaldas con el celular; usado en EN15 y EN21)",
-  "estacion_mostrador": "planos/EN11/p3_emma_a_1.png (mostrador blanco junto a ventana, plano abierto con espacio arriba para el letrero; usado en EN11)",
+  "estacion_mostrador": "planos/EN11/p3_emma_a_1.png (mostrador blanco junto a ventana, plano abierto con espacio arriba para el letrero; usado en EN11 y EN23 → clip planos/EN23/p3_emma_mostrador.mp4)",
   "terraza": "planos/EN10/p6_estacion_b_1.png (sin usar; la cabeza queda muy arriba: revisar que el letrero no la tape)"
  },
  "aparatos": {
@@ -120,7 +120,8 @@
   "caja_paquetes": "Caja inteligente para paquetes gris oscuro mate, cuadrada, con tapa y luz de estado verde (diseño de banco/insertos/f2/f2-ins-caja-paquetes.mp4, sin logo) en el piso del porche delantero, a la izquierda de la puerta, junto a la maceta con palmera. Emma la abre desde el celular cuando llega un repartidor; se cierra sola con la luz verde. Añadida en EN15, 2026-11-21.",
   "chimenea": "Chimenea de gas de la sala (la de ladrillo pintado de blanco, bajo la TV) con interruptor inteligente: se enciende por voz al altavoz de la cocina o desde el celular, junto con la calefacción del termostato. Toma: banco/tomas/f2/f2-sal-noche.mp4 editada (apagada → encendida: planos/EN19/p5_chimenea_enciende.mp4). Añadida en EN19, 2026-12-05.",
   "aspiradora": "Aspiradora robot blanca redonda genérica (diseño de banco/insertos/f2/f2-ins-aspiradora.mp4, sin logo, ~33 cm de diámetro) con su base de carga en el piso de la cocina, al final de la isla azul marino del lado de la sala. Sale sola o por orden de voz al altavoz de la cocina. Se pega a escala desde ese inserto (planos/EN20/efectos_en20.py). Añadida en EN20, 2026-12-09.",
-  "enchufe_exterior": "Enchufe inteligente exterior negro con dos luces verdes (diseño de catalogo/fotos-reales/tomacorriente-exterior, sin logo) en la pared del porche delantero. Enciende las luces de Navidad (porche, columnas y palmera) cuando el celular de Emma está por llegar y las apaga a las 10 p. m. Tomas: planos/EN22/p1, p3 y p4. Añadido en EN22, 2026-12-16."
+  "enchufe_exterior": "Enchufe inteligente exterior negro con dos luces verdes (diseño de catalogo/fotos-reales/tomacorriente-exterior, sin logo) en la pared del porche delantero. Enciende las luces de Navidad (porche, columnas y palmera) cuando el celular de Emma está por llegar y las apaga a las 10 p. m. Tomas: planos/EN22/p1, p3 y p4. Añadido en EN22, 2026-12-16.",
+  "sensor_movimiento": "Sensor de movimiento blanco (diseño de banco/insertos/f2/f2-ins-sensor-mov.mp4, sin logo) en la pared alta de la lavandería, frente a las repisas. Avisa al celular de Emma. Toma con la lavandería al fondo: planos/EN23/p2_sensor.mp4. Añadido en EN23, 2026-12-19."
  },
  "set": {
   "_nota": "Fotos fijas aprobadas. Cada plano parte de una de estas fotos (o de una edición de ellas con Grok usando la foto como referencia).",
