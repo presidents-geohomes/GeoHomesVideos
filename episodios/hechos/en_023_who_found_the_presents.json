@@ -1,0 +1,151 @@
+{
+  "id": "en_023_who_found_the_presents",
+  "familia": "familia_2",
+  "serie": "Home, Simplified",
+  "carpeta": "series/ingles/EN23_who-found-the-presents",
+  "archivo": "EN23.mp4",
+  "idioma": "en",
+  "sonido": "efectos",
+  "musica": {
+    "prompt": "Original playful holiday-mystery instrumental for a warm family smart-home story: the first fourteen seconds tiptoe along like a friendly detective (pizzicato strings, soft upright bass, light celesta, a few finger snaps), then it opens into a bright, funny and tender resolution with fingerpicked acoustic guitar, warm piano and soft sleigh bells, around 92 BPM, sunny Florida afternoon before Christmas, original melody, clean mix, no vocals, soft gentle ending."
+  },
+  "escenas": [
+    {
+      "clip": "planos/EN23/p1_regalos.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "Mom's secret shelf · Dec 20",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Laundry room shelves: wrapped Christmas presents half hidden behind the folded white towels."
+    },
+    {
+      "clip": "planos/EN23/p2_sensor.mp4",
+      "duracion": 3,
+      "musica": "baja",
+      "texto": "4:12 PM · Laundry room · Motion",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "The motion sensor in the laundry room blinks red."
+    },
+    {
+      "clip": "planos/EN23/p3_emma_mostrador.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "Mom's phone · Motion near the presents",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma, from behind, checks her phone at the hospital front desk (screen hidden)."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-coc-tareas.mp4",
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Suspect #1 · Doing homework",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Lily does her homework at the kitchen island."
+    },
+    {
+      "clip": "planos/EN23/p5_biscuit.mp4",
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "Suspect #2 · Four paws",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Biscuit strolls through the laundry room, the presents on the shelves behind him."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-bis-sol.mp4",
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "Living room camera · Biscuit",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Biscuit stretches on the living room rug in the sun, as if nothing happened."
+    },
+    {
+      "clip": "planos/EN23/p7_regalos.mp4",
+      "duracion": 3.5,
+      "musica": "alta",
+      "texto": "Presents · Still a secret",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The shelves again: every present is still in its place."
+    }
+  ],
+  "narracion": {
+    "voice_id": "MFZUKuGQUsGJPQjTS4wC",
+    "partes": [
+      {
+        "escena": 1,
+        "texto": "Mom hid the presents. So who found them?",
+        "desde": 0.1
+      },
+      {
+        "escena": 2,
+        "texto": "Something just moved in there.",
+        "desde": 0.3
+      },
+      {
+        "escena": 3,
+        "texto": "Mom gets the alert at work. Is it Lily?",
+        "desde": 0.3
+      },
+      {
+        "escena": 4,
+        "texto": "Nope. She's busy with homework.",
+        "desde": 0.3
+      },
+      {
+        "escena": 5,
+        "texto": "That leaves one suspect. Four paws, zero shame.",
+        "desde": 0.3
+      },
+      {
+        "escena": 6,
+        "texto": "The camera catches him, acting innocent.",
+        "desde": 0.4
+      },
+      {
+        "escena": 7,
+        "texto": "The secret's safe. Lily has no idea.",
+        "desde": 0.3
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Home that keeps up.",
+        "desde": 0.4
+      }
+    ]
+  },
+  "cierre": {
+    "frase": "Home that keeps up.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Free visit & estimate · We make your home smart",
+      "Free estimate · Your current home, now smart",
+      "No-obligation quote · We make your home smart"
+    ],
+    "segundos": 3.5,
+    "musica": "media"
+  },
+  "subtitulos": false,
+  "portada": {
+    "imagen": "planos/EN23/portada_base.jpg",
+    "titulo": "Who found the presents?",
+    "etiqueta": "Home, Simplified · Ep. 23"
+  },
+  "notas": "Sensor de movimiento en la lavandería (aparato nunca protagonista en la familia 2; añadido a la biblia; en ES12 la historia era la alarma) + cámara de mascotas de la sala: Emma esconde los regalos de Navidad detrás de las toallas, el sensor le avisa al trabajo y el sospechoso es Biscuit. Tomas del banco + efectos locales (planos/EN23/efectos_en23.py; regalos hechos en 3D con regalo_3d.py y pegados detrás de las toallas, seguidos con homografía en f2-lav-biscuit). Emma en el mostrador del hospital (foto de EN11; el último lugar usado fue la estación de enfermeras en EN21). Higgsfield sin créditos (prueba en23_p1_regalos falló 2026-12-19). Producido sin supervisión 2026-12-19. Temas propuestos: 1) Mom hid the presents. So who found them? (sensor de movimiento) [elegido: misterio de temporada que todo padre reconoce, con final gracioso]; 2) 2 a.m. Who turned on the hallway light? (luz de pasillo con sensor) — muy cerca de EN03 y EN06; 3) It's 8 a.m. Why is Mom's room pitch dark? (persianas tras el turno de noche) — ya contado en el carrusel del 5-6 dic.",
+  "estado": "hecho",
+  "video": "series/ingles/EN23_who-found-the-presents/EN23.mp4",
+  "duracion": 26.0,
+  "fecha": "2026-12-19T14:18:11Z"
+}
