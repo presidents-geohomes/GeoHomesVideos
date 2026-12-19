@@ -1,0 +1,13 @@
+{
+  "tipo": "imagen",
+  "carpeta": "planos/EN23",
+  "archivo": "p1_regalos",
+  "formato": "9:16",
+  "referencias": [
+    "familias/familia_2/set/lavanderia.png"
+  ],
+  "prompt": "Edit this photo. Keep the exact same laundry room, wooden shelves, folded white towels, white cabinet, washer, dryer, framing and warm afternoon light. Only add three small wrapped Christmas presents (red paper with a cream ribbon, green paper with a gold ribbon) on the wooden shelves, half hidden behind the folded white towels. No people, no animals, no text, no logos.",
+  "estado": "error",
+  "error": "Higgsfield: la generación falló (no se cobra). Detalle: {\"status\": \"failed\", \"error\": \"Your credit balance is too low to complete this request. Please top up your balance and try again.\", \"request_id\": \"01a28ea2-8117-73d4-9aad-e9062bdf2042\", \"status_url\": \"https://api.higgsfield.ai/requests/01a28ea2-8117-73d4-9aad-e9062bdf2042/status\", \"cancel_url\": \"https://api.higgsfield.ai/requests/01a28ea2-8117-73d4-9aad-e9062bdf2042/cancel\", \"expires_at\": \"2026-12-26T14:09:05.259363+00:00\"}",
+  "fecha_error": "2026-12-19T14:09:07Z"
+}

@@ -1,8 +1,0 @@
-{
-  "tipo": "imagen",
-  "carpeta": "planos/EN23",
-  "archivo": "p1_regalos",
-  "formato": "9:16",
-  "referencias": ["familias/familia_2/set/lavanderia.png"],
-  "prompt": "Edit this photo. Keep the exact same laundry room, wooden shelves, folded white towels, white cabinet, washer, dryer, framing and warm afternoon light. Only add three small wrapped Christmas presents (red paper with a cream ribbon, green paper with a gold ribbon) on the wooden shelves, half hidden behind the folded white towels. No people, no animals, no text, no logos."
-}
