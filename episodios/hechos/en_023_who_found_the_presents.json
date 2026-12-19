@@ -147,5 +147,20 @@
   "estado": "hecho",
   "video": "series/ingles/EN23_who-found-the-presents/EN23.mp4",
   "duracion": 26.0,
-  "fecha": "2026-12-19T14:25:34Z"
+  "fecha": "2026-12-19T14:25:34Z",
+  "publicacion": {
+    "metricool_id": 475925116,
+    "fecha": "2026-12-20T10:00:00",
+    "zona": "America/New_York",
+    "redes": [
+      "instagram",
+      "tiktok",
+      "facebook",
+      "youtube"
+    ],
+    "video": "series/ingles/EN23_who-found-the-presents/EN23_con_portada.mp4",
+    "portada": "series/ingles/EN23_who-found-the-presents/EN23_portada_v2.jpg",
+    "titulo": "Mom hid the presents. So who found them? 🎁",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7354229&openWithPostUuid=944203035522646755"
+  }
 }
