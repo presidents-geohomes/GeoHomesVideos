@@ -1,0 +1,50 @@
+{
+  "titulo": "Got a smart gift still in the box?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/pantalla-inteligente.jpg",
+      "etiqueta": "AFTER CHRISTMAS",
+      "titulo": "Got a smart gift still in the box?",
+      "texto": "Don't let it end up in a drawer."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Three apps that don't talk to each other",
+      "texto": "One gadget alone isn't a smart home."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/cerradura-inteligente.jpg",
+      "etiqueta": "ALL TOGETHER",
+      "titulo": "Door, lights and AC, connected",
+      "texto": "Run them all from one place."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/termostato.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "We look at what you have and need",
+        "Compatible devices in one app",
+        "Scenes for your routine",
+        "We show you how to use it"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us GIFTBOX",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Got a smart gift still in the box? 🎁 Tell us what it is and we'll see how it fits into a home that works together. Free estimate. Text us GIFTBOX or call (239) 204-6336.\n\n#SmartHome #ChristmasGifts #SouthwestFlorida #Estero #GeoHomes",
+  "tiktok_title": "Smart gift still in the box? Make it part of your home 🎁"
+}

@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Te regalaron algo inteligente y sigue en la caja?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/pantalla-inteligente.jpg",
+      "etiqueta": "DESPUÉS DE NAVIDAD",
+      "titulo": "¿Te regalaron algo inteligente y sigue en la caja?",
+      "texto": "Que no termine en una gaveta."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Tres apps y ninguna se habla",
+      "texto": "Un aparato suelto no hace una casa inteligente."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/cerradura-inteligente.jpg",
+      "etiqueta": "TODO JUNTO",
+      "titulo": "Puerta, luces y aire conectados",
+      "texto": "Y los manejas desde un solo lugar."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/termostato.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Vemos qué tienes y qué te falta",
+        "Lo compatible, en una sola app",
+        "Escenas para tu rutina",
+        "Te enseñamos a usarlo"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos CAJA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Te regalaron algo inteligente y sigue en la caja? 🎁 Cuéntanos qué es y vemos cómo sumarlo a una casa que funciona junta. Estimado gratis. Escríbenos CAJA o llama al (239) 204-6336.\n\n#CasaInteligente #RegalosDeNavidad #SuroesteDeFlorida #Estero #GeoHomes",
+  "tiktok_title": "¿Regalo inteligente todavía en la caja? Hazlo parte de tu casa 🎁"
+}

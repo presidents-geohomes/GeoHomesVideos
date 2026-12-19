@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Niños de vacaciones y la tele todo el día?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/tomacorriente-inteligente.jpg",
+      "etiqueta": "ENCHUFE INTELIGENTE",
+      "titulo": "¿Niños de vacaciones y la tele todo el día?",
+      "texto": "Que el horario lo ponga el enchufe."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"¡Cinco minutos más!\"",
+      "texto": "Y así pasa toda la mañana."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/bocina-inteligente_2.jpg",
+      "etiqueta": "AVISO EN LA SALA",
+      "titulo": "La bocina avisa que ya casi es hora",
+      "texto": "Así no eres tú quien lo repite."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/tomacorriente-inteligente_1.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "La tele se apaga a su hora",
+        "Tú decides el horario",
+        "Lo cambias desde el celular",
+        "Menos pleitos por la tele"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos TELE",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Niños de vacaciones y la tele todo el día? 📺 La bocina avisa, y el enchufe la apaga a la hora que tú elijas. Estimado gratis. Escríbenos TELE o llama al (239) 204-6336.\n\n#CasaInteligente #VacacionesEnCasa #SuroesteDeFlorida #LehighAcres #GeoHomes",
+  "tiktok_title": "¿Niños de vacaciones y la tele todo el día? Ponle horario 📺"
+}

@@ -1,0 +1,50 @@
+{
+  "titulo": "Di \"Feliz Navidad\" y la casa despierta",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/bocina-inteligente.jpg",
+      "etiqueta": "ESCENA \"NAVIDAD\"",
+      "titulo": "Di \"Feliz Navidad\" y la casa despierta",
+      "texto": "Arbolito, luces y música con una frase."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Los niños ya están en la sala",
+      "texto": "Y tú a oscuras buscando el enchufe."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/interruptor-dimmer.jpg",
+      "etiqueta": "LUZ SUAVE",
+      "titulo": "La sala se prende poco a poco",
+      "texto": "Sin encandilar a nadie a las 6 a. m."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/bombillo-tira-led.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Arbolito prendido al instante",
+        "Música navideña en la sala",
+        "Luz suave para las fotos",
+        "Tú, con el café en la mano"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos NAVIDAD",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "Mañana de Navidad sin buscar enchufes 🎄 Di una frase y se prenden el arbolito, las luces y la música. Estimado gratis. Escríbenos NAVIDAD o llama al (239) 204-6336.\n\n#CasaInteligente #MañanaDeNavidad #SuroesteDeFlorida #Naples #GeoHomes",
+  "tiktok_title": "Di \"Feliz Navidad\" y la casa despierta 🎄"
+}

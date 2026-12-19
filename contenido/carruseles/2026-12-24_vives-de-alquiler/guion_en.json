@@ -1,0 +1,50 @@
+{
+  "titulo": "Renting? You can still go smart",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion/dimmer-lampara_1.jpg",
+      "etiqueta": "FOR RENTERS",
+      "titulo": "Renting? You can still go smart",
+      "texto": "No remodeling, no touching the wiring."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"It's not my house, I can't\"",
+      "texto": "Plenty of devices just plug in."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/bocina-inteligente_1.jpg",
+      "etiqueta": "JUST PLUG IT IN",
+      "titulo": "Lights and music by voice",
+      "texto": "The lamp you already own, now it listens."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/camara-interior.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Lamps from your phone",
+        "Plugs on a schedule",
+        "Indoor camera, no drilling",
+        "Moving? Take it with you"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us RENTER",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Renting? 🔑 You can still have voice-controlled lamps and plugs on a schedule, no remodeling. Free estimate. Text us RENTER or call (239) 204-6336.\n\n#SmartHome #RenterFriendly #SouthwestFlorida #CapeCoral #GeoHomes",
+  "tiktok_title": "Renting? Your place can be smart too 🔑"
+}

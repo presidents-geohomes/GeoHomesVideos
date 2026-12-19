@@ -1,0 +1,50 @@
+{
+  "titulo": "Say \"Merry Christmas\" and the house wakes up",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/bocina-inteligente.jpg",
+      "etiqueta": "\"CHRISTMAS\" SCENE",
+      "titulo": "Say \"Merry Christmas\" and the house wakes up",
+      "texto": "Tree, lights and music with one phrase."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "The kids are already by the tree",
+      "texto": "And you're in the dark, feeling for the plug."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/interruptor-dimmer.jpg",
+      "etiqueta": "SOFT LIGHT",
+      "titulo": "The living room eases on",
+      "texto": "No harsh lights at 6 a.m."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/bombillo-tira-led.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Tree lit in an instant",
+        "Christmas music in the living room",
+        "Soft light for photos",
+        "Coffee already in your hand"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us MERRY",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Christmas morning, no crawling for the plug 🎄 Say one phrase and the tree, lights and music come on. Free estimate. Text us MERRY or call (239) 204-6336.\n\n#SmartHome #ChristmasMorning #SouthwestFlorida #Naples #GeoHomes",
+  "tiktok_title": "Say \"Merry Christmas\" and the house wakes up 🎄"
+}

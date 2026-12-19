@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Vives de alquiler? También se puede",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion/dimmer-lampara_1.jpg",
+      "etiqueta": "CASA DE ALQUILER",
+      "titulo": "¿Vives de alquiler? También se puede",
+      "texto": "Sin obras y sin tocar los cables."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"No es mi casa, no puedo\"",
+      "texto": "Muchos aparatos solo se enchufan."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/bocina-inteligente_1.jpg",
+      "etiqueta": "SE ENCHUFA Y YA",
+      "titulo": "Luces y música con la voz",
+      "texto": "Tu lámpara de siempre, ahora te hace caso."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/camara-interior.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Lámparas desde el celular",
+        "Enchufes con horario",
+        "Cámara interior sin taladrar",
+        "Si te mudas, te lo llevas"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos RENTA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Vives de alquiler? 🔑 También puedes tener luces con la voz y enchufes con horario, sin obras. Estimado gratis. Escríbenos RENTA o llama al (239) 204-6336.\n\n#CasaInteligente #CasaDeAlquiler #SuroesteDeFlorida #CapeCoral #GeoHomes",
+  "tiktok_title": "¿Vives de alquiler? Tu casa también puede ser inteligente 🔑"
+}

@@ -1,0 +1,50 @@
+{
+  "titulo": "Kids on break and the TV on all day?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/tomacorriente-inteligente.jpg",
+      "etiqueta": "SMART PLUG",
+      "titulo": "Kids on break and the TV on all day?",
+      "texto": "Let the plug keep the schedule."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"Five more minutes!\"",
+      "texto": "And there goes the whole morning."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/bocina-inteligente_2.jpg",
+      "etiqueta": "LIVING ROOM REMINDER",
+      "titulo": "The speaker says time's almost up",
+      "texto": "So you don't have to say it again."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/tomacorriente-inteligente_1.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "TV goes off on time",
+        "You set the schedule",
+        "Change it from your phone",
+        "Fewer fights over the TV"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us TV",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Kids on break and the TV on all day? 📺 The speaker gives a heads-up, then the plug turns it off when you choose. Free estimate. Text us TV or call (239) 204-6336.\n\n#SmartHome #WinterBreak #SouthwestFlorida #LehighAcres #GeoHomes",
+  "tiktok_title": "Kids on break, TV on all day? Put it on a schedule 📺"
+}

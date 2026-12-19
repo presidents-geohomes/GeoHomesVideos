@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Casa llena y el wifi no da más?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/wifi-mesh.jpg",
+      "etiqueta": "WIFI EN TODA LA CASA",
+      "titulo": "¿Casa llena y el wifi no da más?",
+      "texto": "Todos conectados a la vez estas fiestas."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"¿Cuál es la clave del wifi?\"",
+      "texto": "Diez celulares, dos teles y una videollamada."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/wifi-mesh_1.jpg",
+      "etiqueta": "VARIOS PUNTOS",
+      "titulo": "La señal se reparte por la casa",
+      "texto": "No todo depende de un solo aparato."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/pantalla-inteligente.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Señal en más cuartos",
+        "Una red aparte para visitas",
+        "Tu clave principal no se comparte",
+        "Cámaras y luces en tu propia red"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos WIFI",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Casa llena y el wifi no da más? 📶 Varios puntos reparten la señal y tus visitas usan su propia red. Estimado gratis. Escríbenos WIFI o llama al (239) 204-6336.\n\n#CasaInteligente #WifiEnCasa #SuroesteDeFlorida #FortMyers #GeoHomes",
+  "tiktok_title": "¿Casa llena y el wifi lento? Dale una red a tus visitas 📶"
+}

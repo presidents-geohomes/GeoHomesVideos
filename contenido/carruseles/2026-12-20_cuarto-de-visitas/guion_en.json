@@ -1,0 +1,50 @@
+{
+  "titulo": "Family staying over for the holidays?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/control-ventilador.jpg",
+      "etiqueta": "GUEST ROOM",
+      "titulo": "Family staying over for the holidays?",
+      "texto": "Let them set the room the way they like it."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"How do I turn this on?\"",
+      "texto": "And there you are, explaining every switch."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/control-persianas.jpg",
+      "etiqueta": "BY VOICE",
+      "titulo": "They ask for light, fan or shades",
+      "texto": "No hunting for switches in a strange room."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/control-ventilador_2.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Fan control from bed",
+        "Soft light at bedtime",
+        "Shades without getting up",
+        "Wall switches still work"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us GUESTS",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Family staying over for the holidays? 🛏️ Lights, fan and shades by voice, no switch tour needed. Free estimate. Text us GUESTS or call (239) 204-6336.\n\n#SmartHome #GuestRoom #SouthwestFlorida #BonitaSprings #GeoHomes",
+  "tiktok_title": "Family staying over? A guest room that runs itself 🛏️"
+}

@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Familia durmiendo en casa estas fiestas?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/control-ventilador.jpg",
+      "etiqueta": "CUARTO DE VISITAS",
+      "titulo": "¿Familia durmiendo en casa estas fiestas?",
+      "texto": "Que cada quien ponga el cuarto a su gusto."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"¿Cómo se prende esto?\"",
+      "texto": "Y tú explicando cada interruptor."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/control-persianas.jpg",
+      "etiqueta": "CON LA VOZ",
+      "titulo": "Piden luz, ventilador o persianas",
+      "texto": "Sin buscar el interruptor en un cuarto ajeno."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/control-ventilador_2.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Ventilador desde la cama",
+        "Luz bajita para dormir",
+        "Persianas sin levantarse",
+        "Los interruptores siguen igual"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos VISITAS",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Familia durmiendo en casa estas fiestas? 🛏️ Luz, ventilador y persianas con la voz, sin explicar cada interruptor. Estimado gratis. Escríbenos VISITAS o llama al (239) 204-6336.\n\n#CasaInteligente #CuartoDeVisitas #SuroesteDeFlorida #BonitaSprings #GeoHomes",
+  "tiktok_title": "¿Familia durmiendo en casa? El cuarto de visitas a su gusto 🛏️"
+}

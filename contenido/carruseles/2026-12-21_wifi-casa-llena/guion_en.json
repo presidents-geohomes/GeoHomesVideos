@@ -1,0 +1,50 @@
+{
+  "titulo": "Full house and the wifi can't keep up?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/wifi-mesh.jpg",
+      "etiqueta": "WHOLE-HOME WIFI",
+      "titulo": "Full house and the wifi can't keep up?",
+      "texto": "Everyone's online at once this season."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "\"What's the wifi password?\"",
+      "texto": "Ten phones, two TVs and a video call."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/wifi-mesh_1.jpg",
+      "etiqueta": "SEVERAL POINTS",
+      "titulo": "The signal spreads through the house",
+      "texto": "It's not all on one device."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/pantalla-inteligente.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Signal in more rooms",
+        "A separate network for guests",
+        "Keep your main password private",
+        "Cameras and lights on your own network"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us WIFI",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Full house and the wifi can't keep up? 📶 Several points spread the signal, and guests get their own network. Free estimate. Text us WIFI or call (239) 204-6336.\n\n#SmartHome #HomeWifi #SouthwestFlorida #FortMyers #GeoHomes",
+  "tiktok_title": "Full house, slow wifi? Give guests their own network 📶"
+}
