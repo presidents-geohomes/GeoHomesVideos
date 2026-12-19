@@ -160,7 +160,7 @@ def nitido(img):
 def p1():
     img = nitido(set_con_regalos()[0])
     escribir(camara(img, (1254, 860, 660), (1245, 815, 570), 4.5), "p1_regalos.mp4")
-    g = list(camara(img, (1250, 838, 615), (1250, 838, 615), .07))[0]
+    g = list(camara(img, (1250, 700, 600), (1250, 700, 600), .07))[0]
     cv2.imwrite(os.path.join(AQUI, "portada_base.jpg"), np.clip(g, 0, 255).astype(np.uint8), [1, 95])
 
 
