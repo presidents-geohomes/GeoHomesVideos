@@ -1,0 +1,13 @@
+{
+  "titulo": "Time to read in peace?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Time to *read in peace?*", "dur": 2.8},
+    {"type": "text", "kicker": "Reading Scene", "text": "One tap and *your nook is ready.*", "dur": 2.8},
+    {"type": "list", "title": "*With one tap:*", "items": ["Warm light by chair", "Blinds halfway down", "TV turns off", "AC just right"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "You read, *your home handles it.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Time to read in peace? 📖 One tap turns on the reading light, lowers the blinds a bit and shuts off the TV. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #ReadingNook #SmartLiving",
+  "tiktok_title": "Time to read in peace? One tap and your nook is ready 📖"
+}
