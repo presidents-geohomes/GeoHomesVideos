@@ -66,6 +66,12 @@ nunca solo Naples. Caption: 2-3 frases cortas + EXACTAMENTE 5 hashtags.
 | 2026-12-16/17 | Casa prefabricada / manufactured (tipo de casa) | ¿vives en una casa prefabricada? también se puede: luces, puerta con código y aire, sin obras grandes |
 | 2026-12-17/18 | Aire de noche (termostato por horario) | ¿te despiertas con calor a las 3 a. m.? fresco para dormir, más templado al despertar, ajuste desde la cama |
 | 2026-12-18/19 | Fin de año en casa (temporada) | ¿recibes el Año Nuevo en casa? escena "fiesta": luces de colores y música en toda la casa con una frase |
+| 2026-12-20/21 | Cuarto de visitas (temporada) | ¿familia durmiendo en casa? luz, ventilador y persianas con la voz, sin explicar cada interruptor |
+| 2026-12-21/22 | Wifi con la casa llena | ¿casa llena y el wifi no da más? varios puntos y una red aparte para las visitas |
+| 2026-12-22/23 | Mañana de Navidad (escena) | di "Feliz Navidad": arbolito, luz suave y música con una frase |
+| 2026-12-23/24 | Niños de vacaciones (enchufe + bocina) | ¿la tele todo el día? la bocina avisa y el enchufe la apaga a su hora |
+| 2026-12-24/25 | Vives de alquiler (tipo de casa) | sin obras ni tocar cables: lámparas, enchufes, bocina y cámara que te llevas si te mudas |
+| 2026-12-25/26 | Regalo inteligente en la caja (temporada) | ¿te regalaron algo inteligente y sigue en la caja? súmalo a una casa que funciona junta |
 
 ## Temas sugeridos aún sin usar
 escenas (me voy / buenas noches: ya muy usadas en videos, buscar otro gancho) · casa de vacaciones / snowbirds (muy usado en videos) · ideas aún libres: inventar ángulos nuevos (escenas, rutinas, temporadas, tipos de casa, mitos)
