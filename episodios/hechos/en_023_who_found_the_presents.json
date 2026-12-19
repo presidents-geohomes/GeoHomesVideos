@@ -24,7 +24,7 @@
       "clip": "planos/EN23/p2_sensor.mp4",
       "duracion": 3,
       "musica": "baja",
-      "texto": "4:12 PM · Laundry room · Motion",
+      "texto": "4:12 PM · Motion detected",
       "estilo_texto": "aviso",
       "posicion_texto": "arriba",
       "texto_desde": 0.2,
@@ -147,5 +147,5 @@
   "estado": "hecho",
   "video": "series/ingles/EN23_who-found-the-presents/EN23.mp4",
   "duracion": 26.0,
-  "fecha": "2026-12-19T14:18:11Z"
+  "fecha": "2026-12-19T14:25:34Z"
 }
