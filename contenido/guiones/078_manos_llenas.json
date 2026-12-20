@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Llegas con las manos llenas?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Llegas con las *manos llenas?*", "dur": 2.8},
+    {"type": "text", "kicker": "Sin soltar las bolsas", "text": "Tu casa te *abre paso.*", "dur": 2.8},
+    {"type": "list", "title": "*Al llegar:*", "items": ["El garaje se abre", "La luz te recibe", "Abres sin buscar llaves", "Se cierra sola después"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Llegas cargado, *tu casa se encarga.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Llegas con las manos llenas? 🛍️ Abres el garaje y la puerta sin buscar llaves, y la luz ya te espera. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠 #NaplesFL #SmartHome #CasaInteligente #GeoHomes #ManosLlenas",
+  "tiktok_title": "¿Llegas con las manos llenas? Tu casa te abre paso 🛍️"
+}

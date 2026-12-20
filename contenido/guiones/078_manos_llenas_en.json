@@ -1,0 +1,13 @@
+{
+  "titulo": "Coming home with full hands?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Coming home with *full hands?*", "dur": 2.8},
+    {"type": "text", "kicker": "Keep holding the bags", "text": "Your home *makes way.*", "dur": 2.8},
+    {"type": "list", "title": "*When you arrive:*", "items": ["Garage door opens", "Lights welcome you in", "Unlock without keys", "Locks behind you"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Hands full? *Your home handles it.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Coming home with full hands? 🛍️ Garage and door open without digging for keys, lights already on. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #HandsFree #SmartLiving",
+  "tiktok_title": "Coming home with full hands? Your home makes way 🛍️"
+}
