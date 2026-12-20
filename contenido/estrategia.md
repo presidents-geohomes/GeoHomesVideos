@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 1 (Molestia diaria).
+El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 
 ## Banco de temas
 
@@ -238,6 +238,7 @@ El próximo video de texto toca el pilar 1 (Molestia diaria).
 - ¿Noche fresca? Hoy toca lanai: luces, ventilador, música y persianas con un toque (usado: 075)
 - Mito: ¿y si te mudas, pierdes todo? Muchos equipos se van contigo (usado: 076)
 - ¿Un rato para leer en paz? Escena "Lectura" con un toque (usado: 077)
+- ¿Llegas con las manos llenas? Garaje, luz y puerta te abren paso (usado: 078)
 
 ## Registro de videos
 
@@ -370,7 +371,9 @@ El próximo video de texto toca el pilar 1 (Molestia diaria).
 
 | 077 | ¿Un rato para leer en paz? (escena "Lectura": luz cálida al sillón, persianas a media altura, la tele se apaga, aire a tu gusto) | Texto ES/EN | Escenas y estilo de vida | No | es_bossa_latina / en_acoustic_warm | Hecho y programado 2026-12-19 (EN 12:00, ES 18:00) | Sí (contenido/guiones/077_lectura_casa.json y _en) |
 
-Siguiente número: 078.
+| 078 | ¿Llegas con las manos llenas? (llegar con bolsas: el garaje se abre, la luz te recibe, abres sin buscar llaves, se cierra sola después) | Texto ES/EN | Molestia diaria | No | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-20 (EN 12:00, ES 18:00) | Sí (contenido/guiones/078_manos_llenas.json y _en) |
+
+Siguiente número: 079.
 
 ## Series de familias (episodios con historia)
 
