@@ -88,7 +88,7 @@
   }
  },
  "aparatos": {
-  "altavoz": "Altavoz inteligente genérico (cilindro de tela gris claro con aro de luz arriba, sin logo) en el CENTRO de la isla de la cocina. Siempre ahí.",
+  "altavoz": "Altavoz inteligente genérico (cilindro de tela gris claro con aro de luz arriba, sin logo) en el CENTRO de la isla de la cocina. Siempre ahí. Tiene modo susurro: si le hablan bajito, contesta bajito (ES26, 2026-12-21).",
   "luces": "Todas las luces de la casa se controlan con interruptores inteligentes (smart switches) en su lugar de siempre; las lámparas y luces NO cambian de posición.",
   "termostato": "En la pared del pasillo junto a la cocina.",
   "timbre": "Timbre con cámara junto a la puerta de entrada (solo se muestra si la toma incluye la entrada).",
