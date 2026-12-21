@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Quién abrió la puerta hoy?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Quién abrió la puerta *hoy?*", "dur": 2.8},
+    {"type": "text", "kicker": "Seguridad y tranquilidad", "text": "Tu puerta *te lo cuenta.*", "dur": 2.8},
+    {"type": "list", "title": "*En tu celular:*", "items": ["Quién abrió la puerta", "A qué hora entró", "Con qué código", "Video de la entrada"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Sabe quién *entra y sale.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Quién abrió la puerta hoy? 🔐 Tu cerradura te dice quién entró, a qué hora y con qué código. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #CerraduraInteligente",
+  "tiktok_title": "¿Quién abrió la puerta hoy? Tu cerradura te lo cuenta 🔐"
+}

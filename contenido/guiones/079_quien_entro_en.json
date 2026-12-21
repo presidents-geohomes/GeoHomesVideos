@@ -1,0 +1,13 @@
+{
+  "titulo": "Who opened the door today?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Who opened the door *today?*", "dur": 2.8},
+    {"type": "text", "kicker": "Peace of mind", "text": "Your door *tells you.*", "dur": 2.8},
+    {"type": "list", "title": "*On your phone:*", "items": ["Who unlocked it", "What time they came", "Which code they used", "Video of the entry"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Know who *comes and goes.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Who opened the door today? 🔐 Your smart lock shows who came in, when, and with which code. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #SmartLock #HomeSecurity",
+  "tiktok_title": "Who opened the door today? Your smart lock tells you 🔐"
+}
