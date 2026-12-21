@@ -1,0 +1,143 @@
+{
+ "id": "es_026_por_que_esta_casa_habla_en_susurros",
+ "familia": "familia_1",
+ "serie": "Casa que te entiende",
+ "carpeta": "series/espanol/ES26_por-que-esta-casa-habla-en-susurros",
+ "archivo": "ES26.mp4",
+ "idioma": "es",
+ "musica": {
+  "prompt": "Hushed, curious pre-dawn mystery for the first fourteen seconds (soft music-box celesta, tiptoeing muted pizzicato, very quiet warm pad), then it opens gently into a warm, happy sunrise: fingerpicked acoustic guitar and light piano around 95 BPM, tender and lighthearted, clean mix, instrumental, no vocals, gentle fading ending."
+ },
+ "sonido": "kling",
+ "volumen_ambiente": 0.5,
+ "escenas": [
+  {
+   "clip": "planos/ES26/p1_altavoz.mp4",
+   "duracion": 4,
+   "musica": "baja",
+   "texto": "5:45 a. m. · Modo susurro activado",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Dark kitchen before dawn; the smart speaker's light ring breathes softly."
+  },
+  {
+   "clip": "planos/ES26/p2_mariana.mp4",
+   "duracion": 3.5,
+   "musica": "baja",
+   "texto": "Mariana · Duerme una hora más",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Mariana sleeps alone in the moonlit bedroom."
+  },
+  {
+   "clip": "banco/tomas/f1/f1-coc-cafe-daniel.mp4",
+   "duracion": 4,
+   "musica": "baja",
+   "texto": "Daniel (bajito) · ¿Va a llover hoy?",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Daniel, from behind, makes coffee in the dark kitchen."
+  },
+  {
+   "clip": "planos/ES26/p4_altavoz.mp4",
+   "duracion": 3.5,
+   "musica": "baja",
+   "texto": "Casa (bajito) · Hoy no llueve, Daniel",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "The speaker's light ring answers softly."
+  },
+  {
+   "clip": "planos/ES26/p5_floyd.mp4",
+   "duracion": 3,
+   "musica": "baja",
+   "texto": "Floyd · Ni se enteró",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Floyd sleeps in his bed in the dark."
+  },
+  {
+   "clip": "banco/tomas/f1/f1-auto-daniel-sale.mp4",
+   "duracion": 3.5,
+   "musica": "media",
+   "texto": "Daniel sale · Nadie se despertó",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Daniel, from behind, walks to his pickup at sunrise."
+  },
+  {
+   "clip": "planos/ES26/p7_mariana.mp4",
+   "duracion": 4,
+   "musica": "media",
+   "texto": "7:15 a. m. · Casa: ¡Buenos días, Mariana!",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Mariana, from behind, stretches on the bed in the morning light."
+  }
+ ],
+ "narracion": {
+  "voice_id": "dlGxemPxFMTY7iXagmOj",
+  "partes": [
+   {
+    "escena": 1,
+    "texto": "¿Por qué esta casa habla en susurros?",
+    "desde": 0.2
+   },
+   {
+    "escena": 2,
+    "texto": "Porque Mariana todavía duerme.",
+    "desde": 0.3
+   },
+   {
+    "escena": 3,
+    "texto": "Daniel madruga, y pregunta bajito…",
+    "desde": 0.3
+   },
+   {
+    "escena": 4,
+    "texto": "y la casa contesta igual de bajito.",
+    "desde": 0.2
+   },
+   {
+    "escena": 5,
+    "texto": "Ni Floyd se despierta.",
+    "desde": 0.3
+   },
+   {
+    "escena": 7,
+    "texto": "¿El truco? Si le susurras, te susurra.",
+    "desde": 0.2
+   },
+   {
+    "escena": "cierre",
+    "texto": "Geo Homes. Tu casa, a tu ritmo.",
+    "desde": 0.4
+   }
+  ]
+ },
+ "cierre": {
+  "frase": "Tu casa, a tu ritmo.",
+  "lugar": "Geo Homes · Naples, FL",
+  "oferta": [
+   "Visita y estimado sin costo · Convertimos tu casa en inteligente",
+   "Estimado gratis · Tu casa actual, ahora inteligente",
+   "Cotiza sin compromiso · Hacemos tu casa inteligente"
+  ],
+  "segundos": 3.5,
+  "musica": "baja"
+ },
+ "subtitulos": true,
+ "portada": {
+  "imagen": "planos/ES26/portada_base.jpg",
+  "titulo": "¿Por qué esta casa habla en susurros?",
+  "etiqueta": "Casa que te entiende · Ep. 26"
+ },
+ "notas": "Modo susurro del altavoz de la cocina: si le hablas bajito, contesta bajito. Tomas del banco + efectos locales (planos/ES26/efectos_es26.py). Higgsfield sin créditos (prueba es26_p5_mariana_duerme falló 2026-12-21). 'sonido: kling' solo conserva los avisos suaves hechos en local. Producido sin supervisión 2026-12-21. Temas propuestos: 1) ¿Por qué esta casa habla en susurros? (modo susurro) [elegido: gancho más raro y curioso, función que casi nadie conoce, nunca contada]; 2) Se fueron de viaje, ¿quién prendió la luz? (simulación de presencia) — ya contado en los videos de texto 060 y 074; 3) ¿Por qué Mariana sabe que la nevera quedó abierta? (sensor de puerta) — parecido a EN18."
+}
