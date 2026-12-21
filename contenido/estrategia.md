@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
+El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 ## Banco de temas
 
@@ -239,6 +239,7 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 - Mito: ¿y si te mudas, pierdes todo? Muchos equipos se van contigo (usado: 076)
 - ¿Un rato para leer en paz? Escena "Lectura" con un toque (usado: 077)
 - ¿Llegas con las manos llenas? Garaje, luz y puerta te abren paso (usado: 078)
+- ¿Quién abrió la puerta hoy? Historial de la cerradura: quién, a qué hora, con qué código, video (usado: 079)
 
 ## Registro de videos
 
@@ -373,7 +374,9 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 
 | 078 | ¿Llegas con las manos llenas? (llegar con bolsas: el garaje se abre, la luz te recibe, abres sin buscar llaves, se cierra sola después) | Texto ES/EN | Molestia diaria | No | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-20 (EN 12:00, ES 18:00) | Sí (contenido/guiones/078_manos_llenas.json y _en) |
 
-Siguiente número: 079.
+| 079 | ¿Quién abrió la puerta hoy? (historial de la cerradura: quién abrió la puerta, a qué hora entró, con qué código, video de la entrada) | Texto ES/EN | Seguridad y tranquilidad | No | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-21 (EN 12:00, ES 18:00) | Sí (contenido/guiones/079_quien_entro.json y _en) |
+
+Siguiente número: 080.
 
 ## Series de familias (episodios con historia)
 
