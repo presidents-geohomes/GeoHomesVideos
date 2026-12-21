@@ -1,0 +1,13 @@
+{
+  "tipo": "imagen",
+  "carpeta": "planos/ES26",
+  "archivo": "p5_mariana_duerme",
+  "formato": "9:16",
+  "referencias": [
+    "planos/ES26/ref_cuarto_noche.jpg"
+  ],
+  "prompt": "Edit this photo. Keep the exact same bedroom, bed, headboard, lamps, sliding door, framing and dark moonlit night light. Remove only the man on the left: his side of the bed is empty, with plain white pillows and the white duvet folded back. The woman keeps sleeping peacefully on the right side, same pose. Lamps off. No other people, no animals, no text, no logos.",
+  "estado": "error",
+  "error": "Higgsfield: la generación falló (no se cobra). Detalle: {\"status\": \"failed\", \"error\": \"Your credit balance is too low to complete this request. Please top up your balance and try again.\", \"request_id\": \"01a298e9-3400-7013-a785-efcd752985b8\", \"status_url\": \"https://api.higgsfield.ai/requests/01a298e9-3400-7013-a785-efcd752985b8/status\", \"cancel_url\": \"https://api.higgsfield.ai/requests/01a298e9-3400-7013-a785-efcd752985b8/cancel\", \"expires_at\": \"2026-12-28T14:02:30.216145+00:00\"}",
+  "fecha_error": "2026-12-21T14:02:32Z"
+}
