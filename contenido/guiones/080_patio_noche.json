@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Quién tiró tu basura anoche?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Quién tiró tu basura *anoche?*", "dur": 2.8},
+    {"type": "text", "kicker": "Noches de Florida", "text": "Spoiler: fue un *mapache.*", "dur": 2.8},
+    {"type": "list", "title": "*Tu patio, a la vista:*", "items": ["Luz que se prende sola", "Cámara que ve de noche", "Aviso con foto", "Háblale por la cámara"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Mira *quién anda afuera.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Quién tiró tu basura anoche? 🦝 Spoiler: un mapache. La luz se prende, la cámara lo ve de noche y te llega la foto. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #VidaEnFlorida",
+  "tiktok_title": "¿Quién tiró tu basura anoche? Tu cámara ya lo sabe 🦝"
+}

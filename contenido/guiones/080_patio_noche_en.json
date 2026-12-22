@@ -1,0 +1,13 @@
+{
+  "titulo": "Who knocked over your trash?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Who knocked over your *trash?*", "dur": 2.8},
+    {"type": "text", "kicker": "Florida nights", "text": "Spoiler: it was a *raccoon.*", "dur": 2.8},
+    {"type": "list", "title": "*Your yard, in view:*", "items": ["Lights that turn on", "Night vision camera", "Photo alert", "Talk through the camera"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "See *who's out there.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Who knocked over your trash? 🦝 Spoiler: a raccoon. The light kicks on, the camera sees it in the dark and the photo hits your phone. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #FloridaWildlife #HomeCameras",
+  "tiktok_title": "Who knocked over your trash? Your camera already knows 🦝"
+}
