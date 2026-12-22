@@ -240,6 +240,7 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 - ¿Un rato para leer en paz? Escena "Lectura" con un toque (usado: 077)
 - ¿Llegas con las manos llenas? Garaje, luz y puerta te abren paso (usado: 078)
 - ¿Quién abrió la puerta hoy? Historial de la cerradura: quién, a qué hora, con qué código, video (usado: 079)
+- ¿Quién tiró tu basura anoche? Mapache en el patio: luz, cámara de noche, aviso con foto, hablarle (usado: 080)
 
 ## Registro de videos
 
@@ -376,7 +377,9 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 | 079 | ¿Quién abrió la puerta hoy? (historial de la cerradura: quién abrió la puerta, a qué hora entró, con qué código, video de la entrada) | Texto ES/EN | Seguridad y tranquilidad | No | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-21 (EN 12:00, ES 18:00) | Sí (contenido/guiones/079_quien_entro.json y _en) |
 
-Siguiente número: 080.
+| 080 | ¿Quién tiró tu basura anoche? (patio de noche en Florida, mapache: luz que se prende sola, cámara que ve de noche, aviso con foto, hablar por la cámara) | Texto ES/EN | Florida y temporada | No | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-12-22 (EN 12:00, ES 18:00) | Sí (contenido/guiones/080_patio_noche.json y _en) |
+
+Siguiente número: 081.
 
 ## Series de familias (episodios con historia)
 
