@@ -1,0 +1,150 @@
+{
+  "id": "en_024_why_is_it_so_quiet_v2",
+  "familia": "familia_2",
+  "serie": "Home, Simplified",
+  "carpeta": "series/ingles/EN24_smoke-in-the-kitchen",
+  "archivo": "EN24.mp4",
+  "idioma": "en",
+  "sonido": "efectos",
+  "musica": {
+    "prompt": "Original warm Christmas Eve instrumental for a gentle family smart-home story: the first twelve seconds are light and curious with soft pizzicato strings, celesta and a hint of suspense, then it relaxes into a cozy, tender and slightly funny resolution with fingerpicked acoustic guitar, warm piano and soft sleigh bells, around 90 BPM, sunny Florida afternoon on Christmas Eve, original melody, clean mix, no vocals, soft gentle ending."
+  },
+  "escenas": [
+    {
+      "clip": "banco/tomas/f2/f2-coc-celular.mp4",
+      "clip_desde": 0,
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Dec 24 · Cookies for Santa in the oven",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma checks her phone in the kitchen on a sunny afternoon (screen hidden)."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-sal-videollamada.mp4",
+      "clip_desde": 0.3,
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Lily · Video call with Dad",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Lily on the living room sofa, on a video call with Dad (screen hidden)."
+    },
+    {
+      "clip": "planos/EN24/p3_humo.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "3:52 PM · Smoke from the oven",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.4,
+      "prompt": "Thin smoke drifts up from the oven side of the kitchen while Emma looks at her phone."
+    },
+    {
+      "clip": "planos/EN24/p4_detector.mp4",
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Smoke detector · \"Heads-up: smoke in the kitchen\"",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The kitchen smoke detector's ring glows amber: an early, quiet heads-up."
+    },
+    {
+      "clip": "planos/EN24/p5_emma.mp4",
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Mom's phone · One tap: Hush",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.4,
+      "prompt": "Emma reads the alert on her phone and taps once (screen hidden)."
+    },
+    {
+      "clip": "planos/EN24/p6_detector.mp4",
+      "duracion": 3,
+      "musica": "alta",
+      "texto": "Hushed · Oven off · All clear",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The detector's ring turns green: all clear."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-coc-juntas.mp4",
+      "clip_desde": 0.5,
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "Batch #2 · Santa approved",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma and Lily cook together at the kitchen counter, smiling."
+    }
+  ],
+  "narracion": {
+    "voice_id": "MFZUKuGQUsGJPQjTS4wC",
+    "partes": [
+      {
+        "escena": 1,
+        "texto": "Smoke in the kitchen. So why is it so quiet?",
+        "desde": 0.1
+      },
+      {
+        "escena": 2,
+        "texto": "Lily's on a call with Dad.",
+        "desde": 0.3
+      },
+      {
+        "escena": 3,
+        "texto": "And Santa's cookies? Forgotten in the oven.",
+        "desde": 0.3
+      },
+      {
+        "escena": 4,
+        "texto": "The detector catches it first, and speaks up softly.",
+        "desde": 0.2
+      },
+      {
+        "escena": 5,
+        "texto": "Mom gets it too. One tap. Hushed.",
+        "desde": 0.3
+      },
+      {
+        "escena": 6,
+        "texto": "No blaring alarm. Oven off.",
+        "desde": 0.3
+      },
+      {
+        "escena": 7,
+        "texto": "Lily never jumped. And batch two? Santa won't know.",
+        "desde": 0.3
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Home that keeps up.",
+        "desde": 0.4
+      }
+    ]
+  },
+  "cierre": {
+    "frase": "Home that keeps up.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Free visit & estimate · We make your home smart",
+      "Free estimate · Your current home, now smart",
+      "No-obligation quote · We make your home smart"
+    ],
+    "segundos": 3.5,
+    "musica": "media"
+  },
+  "subtitulos": false,
+  "portada": {
+    "imagen": "planos/EN24/portada_base.jpg",
+    "titulo": "Smoke in the kitchen. Why so quiet?",
+    "etiqueta": "Home, Simplified · Ep. 24"
+  },
+  "notas": "Detector de humo inteligente de la cocina (aparato nunca protagonista en los episodios; añadido a la biblia; en ES21 la historia era el monóxido en el garaje): aviso temprano suave (aro ámbar) antes de la alarma fuerte, aviso al celular de Emma y silencio con un toque. Nochebuena por la tarde: galletas para Santa olvidadas en el horno mientras Lily habla con papá. Tomas del banco + efectos locales (planos/EN24/efectos_en24.py: humo procedural sobre f2-coc-celular, aro ámbar sobre f2-ins-humo-co). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2026-12-23. Temas propuestos: 1) Smoke in the kitchen. So why is it so quiet? (detector de humo con aviso temprano) [elegido: aparato nuevo, misterio claro con final de Nochebuena]; 2) Christmas Eve, 2 a.m. Why is the floor glowing? (luces de noche para 'Santa') — muy cerca de EN06 y EN23; 3) Dad's away for Christmas. So who's at the door? (timbre) — el timbre ya salió en EN03, EN09 y EN15. v2: el letrero del plano 5 pasa de 'orden' (salía entre comillas, como si hablara) a aviso del celular."
+}
