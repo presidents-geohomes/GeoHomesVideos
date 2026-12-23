@@ -1,0 +1,13 @@
+{
+  "titulo": "What if the power goes out?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "What if the *power goes out?*", "dur": 2.8},
+    {"type": "text", "kicker": "Good question", "text": "Your smart lock *runs on batteries.*", "dur": 2.8},
+    {"type": "list", "title": "*During an outage:*", "items": ["Your door code still works", "Garage opens by hand", "Battery shades still move", "Power's back, devices reconnect"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "More questions? *Ask us.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Power's out. Are you locked out too? 🔦 Nope: the lock runs on batteries, so your code still works. We install it in your home anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #SmartLock #PowerOutage",
+  "tiktok_title": "Smart home and the power goes out? Here's what happens 🔦"
+}
