@@ -150,5 +150,20 @@
   "estado": "hecho",
   "video": "series/ingles/EN24_smoke-in-the-kitchen/EN24.mp4",
   "duracion": 25.0,
-  "fecha": "2026-12-23T14:22:52Z"
+  "fecha": "2026-12-23T14:22:52Z",
+  "publicacion": {
+    "metricool_id": 482486351,
+    "fecha": "2026-12-24T10:00:00",
+    "zona": "America/New_York",
+    "redes": [
+      "instagram",
+      "tiktok",
+      "facebook",
+      "youtube"
+    ],
+    "video": "series/ingles/EN24_smoke-in-the-kitchen/EN24_con_portada.mp4",
+    "portada": "series/ingles/EN24_smoke-in-the-kitchen/EN24_portada_v2.jpg",
+    "titulo": "Smoke in the kitchen. So why is it so quiet? 🍪",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7354229&openWithPostUuid=-1408047136710704912"
+  }
 }
