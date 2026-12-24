@@ -1,0 +1,13 @@
+{
+  "titulo": "Family game night tonight?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Family *game night* tonight?", "dur": 2.8},
+    {"type": "text", "kicker": "Game Night Scene", "text": "One tap and *the table's ready.*", "dur": 2.8},
+    {"type": "list", "title": "*With one tap:*", "items": ["Bright light on table", "Soft music in background", "TV turns off", "Cool air for everyone"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "You play, *your home handles it.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Game night with the family? 🎲 One tap brightens the table, turns the music down and shuts off the TV. We install it in your home anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #GameNight #SmartLiving",
+  "tiktok_title": "Family game night? One tap and the table's ready 🎲"
+}

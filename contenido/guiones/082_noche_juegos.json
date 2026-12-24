@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Noche de juegos en familia?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Noche de juegos *en familia?*", "dur": 2.8},
+    {"type": "text", "kicker": "Escena Juegos", "text": "Un toque y *la mesa está lista.*", "dur": 2.8},
+    {"type": "list", "title": "*Con un toque:*", "items": ["Luz clara en la mesa", "Música bajita de fondo", "La tele se apaga", "Aire fresco para todos"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Ustedes juegan, *tu casa se encarga.*", "sub": "Suroeste de Florida", "button": "Envíanos un texto", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "¿Noche de juegos en familia? 🎲 Un toque y se prende la luz de la mesa, baja la música y se apaga la tele. Lo instalamos en tu casa en el suroeste de Florida.\n📲 Envíanos un texto al (239) 204-6336\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #NocheDeJuegos",
+  "tiktok_title": "¿Noche de juegos en familia? Un toque y la mesa está lista 🎲"
+}
