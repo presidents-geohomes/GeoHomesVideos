@@ -87,14 +87,46 @@
   "narracion": {
     "voice_id": "dlGxemPxFMTY7iXagmOj",
     "partes": [
-      {"escena": 1, "texto": "¿Cerrar el agua sin salir de la cocina?", "desde": 0.2},
-      {"escena": 2, "texto": "Nochebuena, y la lavadora gotea.", "desde": 0.2},
-      {"escena": 3, "texto": "El sensor le avisa a Mariana al instante.", "desde": 0.2},
-      {"escena": 4, "texto": "Un toque en el celular…", "desde": 0.3},
-      {"escena": 5, "texto": "y la válvula del garaje cierra el agua.", "desde": 0.1},
-      {"escena": 6, "texto": "Daniel llega, y la casa sigue seca.", "desde": 0.3},
-      {"escena": 7, "texto": "¿El truco? Un sensor y una válvula inteligente.", "desde": 0.2},
-      {"escena": "cierre", "texto": "Geo Homes. Tu casa, a tu ritmo.", "desde": 0.4}
+      {
+        "escena": 1,
+        "texto": "¿Cerrar el agua sin salir de la cocina?",
+        "desde": 0.2
+      },
+      {
+        "escena": 2,
+        "texto": "Nochebuena, y la lavadora gotea.",
+        "desde": 0.2
+      },
+      {
+        "escena": 3,
+        "texto": "El sensor le avisa a Mariana al instante.",
+        "desde": 0.2
+      },
+      {
+        "escena": 4,
+        "texto": "Un toque en el celular…",
+        "desde": 0.3
+      },
+      {
+        "escena": 5,
+        "texto": "y la válvula del garaje cierra el agua.",
+        "desde": 0.1
+      },
+      {
+        "escena": 6,
+        "texto": "Daniel llega, y la casa sigue seca.",
+        "desde": 0.3
+      },
+      {
+        "escena": 7,
+        "texto": "¿El truco? Un sensor y una válvula inteligente.",
+        "desde": 0.2
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Tu casa, a tu ritmo.",
+        "desde": 0.4
+      }
     ]
   },
   "cierre": {
@@ -114,5 +146,9 @@
     "titulo": "¿Cerrar el agua sin salir de la cocina?",
     "etiqueta": "Casa que te entiende · Ep. 27"
   },
-  "notas": "Sensor de agua en la lavandería + válvula de cierre automática en la entrada de agua del garaje (aparatos nuevos en la biblia de la familia 1; en la familia 2 solo EN02, otra historia: fuga con la casa vacía). Nochebuena por la tarde: la lavadora gotea mientras Mariana cocina; el sensor le avisa, ella cierra el agua con un toque desde la isla y Daniel llega con todo seco. Tomas del banco + efectos locales (planos/ES27/efectos_es27.py: charco y luz roja del sensor, luz de la válvula verde→roja, f1-coc-celular partido en aviso y toque). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2026-12-24. Temas propuestos: 1) ¿Cerrar el agua sin salir de la cocina? (sensor + válvula, fuga en Nochebuena) [elegido: misterio claro, problema que todos reconocen, aparatos nuevos en la familia 1]; 2) Frituras de Nochebuena… ¿por qué la casa no huele a aceite? (purificador) — el purificador ya fue protagonista en EN10; 3) Nochebuena: ¿por qué las persianas bajaron solas? (persianas para privacidad) — las persianas ya fueron protagonistas en ES05."
+  "notas": "Sensor de agua en la lavandería + válvula de cierre automática en la entrada de agua del garaje (aparatos nuevos en la biblia de la familia 1; en la familia 2 solo EN02, otra historia: fuga con la casa vacía). Nochebuena por la tarde: la lavadora gotea mientras Mariana cocina; el sensor le avisa, ella cierra el agua con un toque desde la isla y Daniel llega con todo seco. Tomas del banco + efectos locales (planos/ES27/efectos_es27.py: charco y luz roja del sensor, luz de la válvula verde→roja, f1-coc-celular partido en aviso y toque). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2026-12-24. Temas propuestos: 1) ¿Cerrar el agua sin salir de la cocina? (sensor + válvula, fuga en Nochebuena) [elegido: misterio claro, problema que todos reconocen, aparatos nuevos en la familia 1]; 2) Frituras de Nochebuena… ¿por qué la casa no huele a aceite? (purificador) — el purificador ya fue protagonista en EN10; 3) Nochebuena: ¿por qué las persianas bajaron solas? (persianas para privacidad) — las persianas ya fueron protagonistas en ES05.",
+  "estado": "hecho",
+  "video": "series/espanol/ES27_cerrar-el-agua-sin-salir-de-la-cocina/ES27.mp4",
+  "duracion": 24.9,
+  "fecha": "2026-12-24T14:12:16Z"
 }
