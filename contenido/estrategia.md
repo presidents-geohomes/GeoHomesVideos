@@ -242,6 +242,7 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 - ¿Quién abrió la puerta hoy? Historial de la cerradura: quién, a qué hora, con qué código, video (usado: 079)
 - ¿Quién tiró tu basura anoche? Mapache en el patio: luz, cámara de noche, aviso con foto, hablarle (usado: 080)
 - ¿Y si se va la luz? Apagón: cerradura con pilas y código, garaje a mano, persianas a batería, se reconectan (usado: 081)
+- ¿Noche de juegos en familia? Escena "Juegos" con un toque (usado: 082)
 
 ## Registro de videos
 
@@ -382,7 +383,9 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 | 081 | ¿Y si se va la luz? (pregunta frecuente, apagón: la cerradura usa pilas y el código sigue abriendo, el garaje se abre a mano, las persianas a batería se mueven, los equipos se reconectan) | Texto ES/EN | Mito o pregunta frecuente | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-23 (EN 12:00, ES 18:00) | Sí (contenido/guiones/081_se_va_luz.json y _en) |
 
-Siguiente número: 082.
+| 082 | ¿Noche de juegos en familia? (escena "Juegos": luz clara en la mesa, música bajita de fondo, la tele se apaga, aire fresco para todos) | Texto ES/EN | Escenas y estilo de vida | Sí | es_salsa_ligera / en_funk_groove | Hecho y programado 2026-12-24 (EN 12:00, ES 18:00) | Sí (contenido/guiones/082_noche_juegos.json y _en) |
+
+Siguiente número: 083.
 
 ## Series de familias (episodios con historia)
 
