@@ -1,0 +1,118 @@
+{
+  "id": "es_027_cerrar_el_agua_sin_salir_de_la_cocina",
+  "familia": "familia_1",
+  "serie": "Casa que te entiende",
+  "carpeta": "series/espanol/ES27_cerrar-el-agua-sin-salir-de-la-cocina",
+  "archivo": "ES27.mp4",
+  "idioma": "es",
+  "musica": {
+    "prompt": "Warm Christmas Eve family music: fingerpicked acoustic guitar and light piano around 95 BPM, soft sleigh bells and a gentle celesta; a short curious, slightly tense pizzicato moment in the first ten seconds, then it relaxes into a cozy, happy holiday groove. Clean mix, instrumental, no vocals, gentle fading ending."
+  },
+  "sonido": "efectos",
+  "escenas": [
+    {
+      "clip": "banco/tomas/f1/f1-coc-mariana.mp4",
+      "clip_desde": 0,
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "24 dic · 5:00 p. m. · Cena de Nochebuena",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Mariana, from behind, cooks Christmas Eve dinner at the stove; steam rises, warm late-afternoon light."
+    },
+    {
+      "clip": "planos/ES27/p2_sensor.mp4",
+      "duracion": 3,
+      "musica": "baja",
+      "texto": "Lavandería · ¡Agua en el piso!",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Water dripping from the washing machine spreads across the laundry tile floor and reaches the white water sensor; its light blinks red."
+    },
+    {
+      "clip": "planos/ES27/p3_aviso.mp4",
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Celular de Mariana · Fuga en la lavandería",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Mariana sits at the kitchen island and checks a phone alert (screen hidden); phone notification chime."
+    },
+    {
+      "clip": "planos/ES27/p4_toque.mp4",
+      "duracion": 3.4,
+      "musica": "baja",
+      "texto": "Mariana · Cerrar el agua",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Closer: Mariana taps her phone once (screen hidden); soft tap sound."
+    },
+    {
+      "clip": "planos/ES27/p5_valvula.mp4",
+      "duracion": 3,
+      "musica": "media",
+      "texto": "Garaje · Válvula: agua cerrada",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "In the garage, the black smart valve on the main water pipe turns its lever a quarter turn; its light changes from green to red; small motor whir and click."
+    },
+    {
+      "clip": "banco/tomas/f1/f1-lav-daniel.mp4",
+      "clip_desde": 0,
+      "duracion": 4,
+      "musica": "media",
+      "texto": "5:30 p. m. · Daniel llega · Todo seco",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Daniel comes in from the garage and walks across the dry laundry room toward the kitchen."
+    },
+    {
+      "clip": "banco/tomas/f1/f1-coc-brindis.mp4",
+      "clip_desde": 0,
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "Nochebuena · Todo en orden",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Daniel and Mariana toast with wine glasses at the kitchen island, seen from afar; glasses clink."
+    }
+  ],
+  "narracion": {
+    "voice_id": "dlGxemPxFMTY7iXagmOj",
+    "partes": [
+      {"escena": 1, "texto": "¿Cerrar el agua sin salir de la cocina?", "desde": 0.2},
+      {"escena": 2, "texto": "Nochebuena, y la lavadora gotea.", "desde": 0.2},
+      {"escena": 3, "texto": "El sensor le avisa a Mariana al instante.", "desde": 0.2},
+      {"escena": 4, "texto": "Un toque en el celular…", "desde": 0.3},
+      {"escena": 5, "texto": "y la válvula del garaje cierra el agua.", "desde": 0.1},
+      {"escena": 6, "texto": "Daniel llega, y la casa sigue seca.", "desde": 0.3},
+      {"escena": 7, "texto": "¿El truco? Un sensor y una válvula inteligente.", "desde": 0.2},
+      {"escena": "cierre", "texto": "Geo Homes. Tu casa, a tu ritmo.", "desde": 0.4}
+    ]
+  },
+  "cierre": {
+    "frase": "Tu casa, a tu ritmo.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Visita y estimado sin costo · Convertimos tu casa en inteligente",
+      "Estimado gratis · Tu casa actual, ahora inteligente",
+      "Cotiza sin compromiso · Hacemos tu casa inteligente"
+    ],
+    "segundos": 3.5,
+    "musica": "baja"
+  },
+  "subtitulos": true,
+  "portada": {
+    "imagen": "planos/ES27/portada_base.jpg",
+    "titulo": "¿Cerrar el agua sin salir de la cocina?",
+    "etiqueta": "Casa que te entiende · Ep. 27"
+  },
+  "notas": "Sensor de agua en la lavandería + válvula de cierre automática en la entrada de agua del garaje (aparatos nuevos en la biblia de la familia 1; en la familia 2 solo EN02, otra historia: fuga con la casa vacía). Nochebuena por la tarde: la lavadora gotea mientras Mariana cocina; el sensor le avisa, ella cierra el agua con un toque desde la isla y Daniel llega con todo seco. Tomas del banco + efectos locales (planos/ES27/efectos_es27.py: charco y luz roja del sensor, luz de la válvula verde→roja, f1-coc-celular partido en aviso y toque). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2026-12-24. Temas propuestos: 1) ¿Cerrar el agua sin salir de la cocina? (sensor + válvula, fuga en Nochebuena) [elegido: misterio claro, problema que todos reconocen, aparatos nuevos en la familia 1]; 2) Frituras de Nochebuena… ¿por qué la casa no huele a aceite? (purificador) — el purificador ya fue protagonista en EN10; 3) Nochebuena: ¿por qué las persianas bajaron solas? (persianas para privacidad) — las persianas ya fueron protagonistas en ES05."
+}
