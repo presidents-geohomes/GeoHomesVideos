@@ -150,5 +150,9 @@
   "estado": "hecho",
   "video": "series/espanol/ES27_cerrar-el-agua-sin-salir-de-la-cocina/ES27.mp4",
   "duracion": 24.9,
-  "fecha": "2026-12-24T14:12:16Z"
+  "fecha": "2026-12-24T14:12:16Z",
+  "video_publicado": "series/espanol/ES27_cerrar-el-agua-sin-salir-de-la-cocina/ES27_con_portada.mp4",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7354229&openWithPostUuid=4677081165709003812",
+  "publicacion": "2026-12-25 10:00",
+  "notas_qa": "QA sin supervisión: fotogramas 1/s y 4/s en el plano del sensor OK (letreros arriba, nadie tapado, sin logos, charco y luz roja visibles, válvula verde→roja), audio presente (-17.2 dB media), 25.1 s (25.6 con portada). Programado en Metricool (IG Reel, TikTok, FB Reel, YouTube Short) sin etiqueta IA."
 }
