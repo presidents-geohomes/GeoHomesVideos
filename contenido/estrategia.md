@@ -243,6 +243,7 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 - ¿Quién tiró tu basura anoche? Mapache en el patio: luz, cámara de noche, aviso con foto, hablarle (usado: 080)
 - ¿Y si se va la luz? Apagón: cerradura con pilas y código, garaje a mano, persianas a batería, se reconectan (usado: 081)
 - ¿Noche de juegos en familia? Escena "Juegos" con un toque (usado: 082)
+- ¿El extractor del baño prendido todo el día? Interruptor inteligente que lo apaga solo (usado: 083)
 
 ## Registro de videos
 
@@ -385,7 +386,9 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 | 082 | ¿Noche de juegos en familia? (escena "Juegos": luz clara en la mesa, música bajita de fondo, la tele se apaga, aire fresco para todos) | Texto ES/EN | Escenas y estilo de vida | Sí | es_salsa_ligera / en_funk_groove | Hecho y programado 2026-12-24 (EN 12:00, ES 18:00) | Sí (contenido/guiones/082_noche_juegos.json y _en) |
 
-Siguiente número: 083.
+| 083 | ¿El extractor del baño prendido todo el día? (interruptor inteligente para el extractor del baño: se apaga solo al rato, lo ves desde el celular, lo apagas sin levantarte, o con tu voz) | Texto ES/EN | Molestia diaria | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-25 (EN 12:00, ES 18:00) | Sí (contenido/guiones/083_extractor_bano.json y _en) |
+
+Siguiente número: 084.
 
 ## Series de familias (episodios con historia)
 
