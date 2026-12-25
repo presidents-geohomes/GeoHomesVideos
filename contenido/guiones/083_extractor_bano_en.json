@@ -1,0 +1,13 @@
+{
+  "titulo": "Bathroom fan running all day?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Bathroom fan *running all day?*", "dur": 2.8},
+    {"type": "text", "kicker": "With one smart switch", "text": "It shuts *itself off.*", "dur": 2.8},
+    {"type": "list", "title": "*Your bath fan:*", "items": ["Turns off on its own", "Check it from your phone", "Off without getting up", "Or just ask out loud"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "One less thing *to remember.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Bathroom fan running all day again? 🚿 A smart switch shuts it off on its own, and you can check it from your phone. We install it in your home anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #SmartSwitch #BathroomFan",
+  "tiktok_title": "Bathroom fan running all day? Let it shut itself off 🚿"
+}
