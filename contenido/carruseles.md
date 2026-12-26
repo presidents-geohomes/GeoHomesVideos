@@ -72,6 +72,12 @@ nunca solo Naples. Caption: 2-3 frases cortas + EXACTAMENTE 5 hashtags.
 | 2026-12-23/24 | Niños de vacaciones (enchufe + bocina) | ¿la tele todo el día? la bocina avisa y el enchufe la apaga a su hora |
 | 2026-12-24/25 | Vives de alquiler (tipo de casa) | sin obras ni tocar cables: lámparas, enchufes, bocina y cámara que te llevas si te mudas |
 | 2026-12-25/26 | Regalo inteligente en la caja (temporada) | ¿te regalaron algo inteligente y sigue en la caja? súmalo a una casa que funciona junta |
+| 2026-12-27/28 | Calendario familiar (pantalla, año nuevo) | ¿quién tiene práctica el martes? agenda de la familia en la pantalla de la cocina, recordatorios y lista del súper con la voz |
+| 2026-12-28/29 | Riego en temporada seca | ¿riegas igual en invierno que en verano? horario por temporada y por zona desde el celular |
+| 2026-12-29/30 | Cerradura que se cierra sola | ¿saliste con prisa y no sabes si cerraste? cierre automático y confirmación en el celular |
+| 2026-12-30/31 | Perro y fuegos artificiales (temporada) | ¿tu perro le teme a los cohetes? persianas abajo, música suave y verlo/hablarle por la cámara |
+| 2026-12-31/01-01 | Casa en construcción (tipo de casa) | ¿estás construyendo? planea wifi, interruptores y cámaras antes de cerrar paredes |
+| 2027-01-01/02 | Pitido del detector a las 3 a. m. | ¿de cuál alarma viene el pitido? aviso de batería baja y en qué cuarto, alertas de humo/CO al celular |
 
 ## Temas sugeridos aún sin usar
 escenas (me voy / buenas noches: ya muy usadas en videos, buscar otro gancho) · casa de vacaciones / snowbirds (muy usado en videos) · ideas aún libres: inventar ángulos nuevos (escenas, rutinas, temporadas, tipos de casa, mitos)
