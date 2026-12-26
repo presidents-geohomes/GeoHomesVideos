@@ -90,14 +90,46 @@
   "narracion": {
     "voice_id": "MFZUKuGQUsGJPQjTS4wC",
     "partes": [
-      {"escena": 1, "texto": "This cat swears nobody fed him. Is he lying?", "desde": 0.1},
-      {"escena": 2, "texto": "Mom's on shift. Lily's not so sure.", "desde": 0.3},
-      {"escena": 3, "texto": "So she asks the kitchen.", "desde": 0.3},
-      {"escena": 4, "texto": "Breakfast at seven. Lunch at noon.", "desde": 0.3},
-      {"escena": 5, "texto": "Dinner? Five sharp. Exact portion.", "desde": 0.2},
-      {"escena": 6, "texto": "Mom sees it from work. One less worry.", "desde": 0.3},
-      {"escena": 7, "texto": "No double dinner. Case closed: he was bluffing.", "desde": 0.3},
-      {"escena": "cierre", "texto": "Geo Homes. Home that keeps up.", "desde": 0.4}
+      {
+        "escena": 1,
+        "texto": "This cat swears nobody fed him. Is he lying?",
+        "desde": 0.1
+      },
+      {
+        "escena": 2,
+        "texto": "Mom's on shift. Lily's not so sure.",
+        "desde": 0.3
+      },
+      {
+        "escena": 3,
+        "texto": "So she asks the kitchen.",
+        "desde": 0.3
+      },
+      {
+        "escena": 4,
+        "texto": "Breakfast at seven. Lunch at noon.",
+        "desde": 0.3
+      },
+      {
+        "escena": 5,
+        "texto": "Dinner? Five sharp. Exact portion.",
+        "desde": 0.2
+      },
+      {
+        "escena": 6,
+        "texto": "Mom sees it from work. One less worry.",
+        "desde": 0.3
+      },
+      {
+        "escena": 7,
+        "texto": "No double dinner. Case closed: he was bluffing.",
+        "desde": 0.3
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Home that keeps up.",
+        "desde": 0.4
+      }
     ]
   },
   "cierre": {
@@ -117,5 +149,9 @@
     "titulo": "He swears nobody fed him. Is he lying?",
     "etiqueta": "Home, Simplified · Ep. 25"
   },
-  "notas": "Comedero automático de Biscuit con horario y registro + altavoz de la cocina que responde (comedero nunca protagonista en la familia 2; en la familia 1 solo ES06, en octubre, con otra historia y otro gancho: comer a su hora con la casa vacía). 26 de diciembre, 4:52 p. m.: Biscuit finge que no ha comido, Lily (sola, Emma de turno) pregunta al altavoz, que responde que comió a las 7 y a mediodía; a las 5 en punto el comedero sirve la cena exacta y Emma lo ve en el celular. Tomas del banco + efecto local (planos/EN25/efectos_en25.py: acercamiento lento a Biscuit). Emma en la estación de enfermeras (el último sitio fue el mostrador en EN23). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2026-12-26. Temas propuestos: 1) Biscuit swears nobody fed him. Is he lying? (comedero con registro + altavoz) [elegido: misterio con humor, aparato nuevo en la familia 2, todo con tomas del banco]; 2) Who paused Lily's tablet at 8? (Wi-Fi con horario) — el Wi-Fi salió en el carrusel del 21-dic; 3) Dinner on the porch. Where are the mosquitoes? (ventilador del porche) — el ventilador salió en el video de texto 068 (10-dic)."
+  "notas": "Comedero automático de Biscuit con horario y registro + altavoz de la cocina que responde (comedero nunca protagonista en la familia 2; en la familia 1 solo ES06, en octubre, con otra historia y otro gancho: comer a su hora con la casa vacía). 26 de diciembre, 4:52 p. m.: Biscuit finge que no ha comido, Lily (sola, Emma de turno) pregunta al altavoz, que responde que comió a las 7 y a mediodía; a las 5 en punto el comedero sirve la cena exacta y Emma lo ve en el celular. Tomas del banco + efecto local (planos/EN25/efectos_en25.py: acercamiento lento a Biscuit). Emma en la estación de enfermeras (el último sitio fue el mostrador en EN23). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2026-12-26. Temas propuestos: 1) Biscuit swears nobody fed him. Is he lying? (comedero con registro + altavoz) [elegido: misterio con humor, aparato nuevo en la familia 2, todo con tomas del banco]; 2) Who paused Lily's tablet at 8? (Wi-Fi con horario) — el Wi-Fi salió en el carrusel del 21-dic; 3) Dinner on the porch. Where are the mosquitoes? (ventilador del porche) — el ventilador salió en el video de texto 068 (10-dic).",
+  "estado": "hecho",
+  "video": "series/ingles/EN25_is-biscuit-lying/EN25.mp4",
+  "duracion": 24.0,
+  "fecha": "2026-12-26T14:06:32Z"
 }
