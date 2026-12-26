@@ -244,6 +244,7 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 - ¿Y si se va la luz? Apagón: cerradura con pilas y código, garaje a mano, persianas a batería, se reconectan (usado: 081)
 - ¿Noche de juegos en familia? Escena "Juegos" con un toque (usado: 082)
 - ¿El extractor del baño prendido todo el día? Interruptor inteligente que lo apaga solo (usado: 083)
+- ¿Cajas de regalos en la acera? Entrada en vivo, aviso, luz y puerta desde el celular (usado: 084)
 
 ## Registro de videos
 
@@ -388,7 +389,9 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 | 083 | ¿El extractor del baño prendido todo el día? (interruptor inteligente para el extractor del baño: se apaga solo al rato, lo ves desde el celular, lo apagas sin levantarte, o con tu voz) | Texto ES/EN | Molestia diaria | Sí | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2026-12-25 (EN 12:00, ES 18:00) | Sí (contenido/guiones/083_extractor_bano.json y _en) |
 
-Siguiente número: 084.
+| 084 | ¿Cajas de regalos en la acera? (cajas de Navidad en la acera: ves tu entrada en vivo, aviso si alguien se acerca, luz que se prende sola, cierras desde el celular) | Texto ES/EN | Seguridad y tranquilidad | Sí | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-26 (EN 12:00, ES 18:00) | Sí (contenido/guiones/084_cajas_acera.json y _en) |
+
+Siguiente número: 085.
 
 ## Series de familias (episodios con historia)
 
