@@ -153,5 +153,21 @@
   "estado": "hecho",
   "video": "series/ingles/EN25_is-biscuit-lying/EN25.mp4",
   "duracion": 24.0,
-  "fecha": "2026-12-26T14:06:32Z"
+  "fecha": "2026-12-26T14:06:32Z",
+  "publicacion": {
+    "metricool_id": 486811868,
+    "fecha": "2026-12-27T10:00:00",
+    "zona": "America/New_York",
+    "redes": [
+      "instagram",
+      "tiktok",
+      "facebook",
+      "youtube"
+    ],
+    "video": "series/ingles/EN25_is-biscuit-lying/EN25_con_portada.mp4",
+    "portada": "series/ingles/EN25_is-biscuit-lying/EN25_portada.jpg",
+    "titulo": "Biscuit swears nobody fed him. Is he lying? 🐱",
+    "texto": "Biscuit swears nobody fed him 🐱 The house knows better: breakfast, lunch and dinner right on time, even with Mom at work. We install it in your home anywhere in Southwest Florida. Message us 🏠 #NaplesFL #SmartHome #GeoHomes #CatMom #FloridaLiving",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7354229&openWithPostUuid=8862326510467236609"
+  }
 }

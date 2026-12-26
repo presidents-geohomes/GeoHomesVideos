@@ -106,7 +106,7 @@
   "camaras": "Cámara exterior sobre el garaje; cámara en el porche trasero; cámara para mascotas en la sala. Solo se muestran si la toma incluye esa zona.",
   "termostato": "Termostato inteligente en el pasillo.",
   "persianas": "Persianas motorizadas en las ventanas de la sala.",
-  "comedero": "Comedero automático y fuente de agua de Biscuit en la cocina, junto a la puerta de la lavandería.",
+  "comedero": "Comedero automático y fuente de agua de Biscuit en la cocina, junto a la puerta de la lavandería. Sirve con horario (7 a. m., mediodía y 5 p. m.) y guarda el registro; el altavoz de la cocina responde si ya comió. Protagonista en EN25, 2026-12-26 (toma f2-bis-come + inserto f2-ins-comedero; el inserto lo muestra todo blanco y la toma con tapa oscura).",
   "sensor_fugas": "Sensor de fugas de agua en el garaje junto al calentador (y bajo el fregadero).",
   "garaje": "Puerta de garaje automática.",
   "riego": "Riego automático del patio y del huerto. Sensor de humedad de la tierra en el huerto (escondido entre las plantas): si la tierra está muy seca avisa al celular de Emma y ella riega desde el celular; aspersores emergentes en las esquinas del cajón del huerto (solo se ven los chorros). Efecto: planos/EN21/efectos_en21.py. Protagonista en EN21, 2026-12-12.",
