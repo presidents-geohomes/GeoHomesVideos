@@ -1,0 +1,121 @@
+{
+  "id": "en_025_is_biscuit_lying",
+  "familia": "familia_2",
+  "serie": "Home, Simplified",
+  "carpeta": "series/ingles/EN25_is-biscuit-lying",
+  "archivo": "EN25.mp4",
+  "idioma": "en",
+  "sonido": "efectos",
+  "musica": {
+    "prompt": "Original playful instrumental for a gentle family smart-home story with a cat: the first twelve seconds are light, curious and a little mischievous with soft pizzicato strings, celesta and brushed percussion, like a tiny mystery, then it relaxes into a warm, tender and slightly funny resolution with fingerpicked acoustic guitar and soft piano, around 90 BPM, golden late afternoon in Florida, original melody, clean mix, no vocals, soft gentle ending."
+  },
+  "escenas": [
+    {
+      "clip": "banco/tomas/f2/f2-bis-come.mp4",
+      "clip_desde": 0,
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "4:52 PM · Biscuit says he's starving",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Biscuit sits next to his empty automatic feeder in the kitchen, golden late-afternoon light."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-coc-tareas.mp4",
+      "clip_desde": 0.3,
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Lily's in charge · Mom's on shift",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Lily does homework at the kitchen island, the speaker in front of her."
+    },
+    {
+      "clip": "banco/insertos/f2/f2-ins-altavoz.mp4",
+      "clip_desde": 0,
+      "duracion": 3,
+      "musica": "baja",
+      "texto": "Did Biscuit eat today?",
+      "estilo_texto": "orden",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "Lily asks the kitchen speaker; its light ring glows."
+    },
+    {
+      "clip": "planos/EN25/p4_biscuit.mp4",
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Speaker · Fed at 7 AM and noon · Dinner at 5",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Slow push-in on Biscuit next to his feeder, looking innocent."
+    },
+    {
+      "clip": "banco/insertos/f2/f2-ins-comedero.mp4",
+      "clip_desde": 0,
+      "duracion": 3,
+      "musica": "media",
+      "texto": "5:00 PM · Dinner, right on time",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.2,
+      "prompt": "The automatic feeder serves Biscuit's exact portion."
+    },
+    {
+      "clip": "planos/EN15/p3_emma_estacion.mp4",
+      "clip_desde": 0.5,
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Mom's phone · Biscuit fed · 5:00 PM",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma, at the nurses' station, checks her phone from behind (screen hidden)."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-bis-sofa.mp4",
+      "clip_desde": 0.3,
+      "duracion": 4,
+      "musica": "alta",
+      "texto": "No second dinner · Case closed",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Biscuit, full, naps curled up on the gray sofa."
+    }
+  ],
+  "narracion": {
+    "voice_id": "MFZUKuGQUsGJPQjTS4wC",
+    "partes": [
+      {"escena": 1, "texto": "This cat swears nobody fed him. Is he lying?", "desde": 0.1},
+      {"escena": 2, "texto": "Mom's on shift. Lily's not so sure.", "desde": 0.3},
+      {"escena": 3, "texto": "So she asks the kitchen.", "desde": 0.3},
+      {"escena": 4, "texto": "Breakfast at seven. Lunch at noon.", "desde": 0.3},
+      {"escena": 5, "texto": "Dinner? Five sharp. Exact portion.", "desde": 0.2},
+      {"escena": 6, "texto": "Mom sees it from work. One less worry.", "desde": 0.3},
+      {"escena": 7, "texto": "No double dinner. Case closed: he was bluffing.", "desde": 0.3},
+      {"escena": "cierre", "texto": "Geo Homes. Home that keeps up.", "desde": 0.4}
+    ]
+  },
+  "cierre": {
+    "frase": "Home that keeps up.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Free visit & estimate · We make your home smart",
+      "Free estimate · Your current home, now smart",
+      "No-obligation quote · We make your home smart"
+    ],
+    "segundos": 3.5,
+    "musica": "media"
+  },
+  "subtitulos": false,
+  "portada": {
+    "imagen": "planos/EN25/portada_base.jpg",
+    "titulo": "He swears nobody fed him. Is he lying?",
+    "etiqueta": "Home, Simplified · Ep. 25"
+  },
+  "notas": "Comedero automático de Biscuit con horario y registro + altavoz de la cocina que responde (comedero nunca protagonista en la familia 2; en la familia 1 solo ES06, en octubre, con otra historia y otro gancho: comer a su hora con la casa vacía). 26 de diciembre, 4:52 p. m.: Biscuit finge que no ha comido, Lily (sola, Emma de turno) pregunta al altavoz, que responde que comió a las 7 y a mediodía; a las 5 en punto el comedero sirve la cena exacta y Emma lo ve en el celular. Tomas del banco + efecto local (planos/EN25/efectos_en25.py: acercamiento lento a Biscuit). Emma en la estación de enfermeras (el último sitio fue el mostrador en EN23). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2026-12-26. Temas propuestos: 1) Biscuit swears nobody fed him. Is he lying? (comedero con registro + altavoz) [elegido: misterio con humor, aparato nuevo en la familia 2, todo con tomas del banco]; 2) Who paused Lily's tablet at 8? (Wi-Fi con horario) — el Wi-Fi salió en el carrusel del 21-dic; 3) Dinner on the porch. Where are the mosquitoes? (ventilador del porche) — el ventilador salió en el video de texto 068 (10-dic)."
+}
