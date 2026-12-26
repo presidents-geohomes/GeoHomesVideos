@@ -1,0 +1,13 @@
+{
+  "titulo": "Gift boxes at the curb?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Gift boxes *at the curb?*", "dur": 2.8},
+    {"type": "text", "kicker": "That new TV box", "text": "It tells *the whole street.*", "dur": 2.8},
+    {"type": "list", "title": "*You stay in the know:*", "items": ["See your driveway live", "Alert if someone's near", "Light turns on by itself", "Lock up from your phone"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Your front door, *always in view.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Gift boxes out at the curb? 📦 Now the whole street knows what you got. Smart cameras and lights let you see who's coming by. We install anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #HomeSecurity #SecurityCameras",
+  "tiktok_title": "Gift boxes at the curb? The whole street knows what you got 📦"
+}

@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Cajas de regalos en la acera?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Cajas de regalos *en la acera?*", "dur": 2.8},
+    {"type": "text", "kicker": "La caja de la tele nueva", "text": "Se lo cuenta *a todo el barrio.*", "dur": 2.8},
+    {"type": "list", "title": "*Tú, al tanto:*", "items": ["Ves tu entrada en vivo", "Aviso si alguien se acerca", "Luz que se prende sola", "Cierras desde el celular"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Tu entrada, *siempre a la vista.*", "sub": "Suroeste de Florida", "button": "Envíanos un texto", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "¿Cajas de regalos en la acera? 📦 Todo el barrio ya sabe qué te trajeron. Con cámaras y luces inteligentes ves quién se acerca. Instalamos en el suroeste de Florida.\n📲 Envíanos un texto al (239) 204-6336\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #CamarasDeSeguridad",
+  "tiktok_title": "¿Cajas de regalos en la acera? Todo el barrio ya lo sabe 📦"
+}
