@@ -1,0 +1,50 @@
+{
+  "titulo": "Still watering like it's July?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion/controlador-riego_1.jpg",
+      "etiqueta": "DRY SEASON",
+      "titulo": "Still watering like it's July?",
+      "texto": "Your yard doesn't need the same thing all year."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "The summer schedule is still on",
+      "texto": "And nobody remembers to change it."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/controlador-riego.jpg",
+      "etiqueta": "SPRINKLER CONTROLLER",
+      "titulo": "Change the schedule from your phone",
+      "texto": "No more fiddling with buttons in the garage."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/controlador-riego_2.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "A schedule for each season",
+        "Each zone gets its own time",
+        "Pause watering when it rains",
+        "All from your phone"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us SPRINKLER",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Still watering like it's July? 🌱 Set your sprinklers by season and by zone, right from your phone. Free estimate. Text us SPRINKLER or call (239) 204-6336.\n\n#SmartHome #SmartIrrigation #SouthwestFlorida #CapeCoral #GeoHomes",
+  "tiktok_title": "Still watering like it's July? Change the schedule from your phone 🌱"
+}

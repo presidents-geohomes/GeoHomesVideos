@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Riegas igual en invierno que en verano?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion/controlador-riego_1.jpg",
+      "etiqueta": "TEMPORADA SECA",
+      "titulo": "¿Riegas igual en invierno que en verano?",
+      "texto": "El jardín no pide lo mismo todo el año."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "El horario de julio sigue puesto",
+      "texto": "Y nadie se acuerda de cambiarlo."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/controlador-riego.jpg",
+      "etiqueta": "CONTROLADOR DE RIEGO",
+      "titulo": "Cambias el horario desde el celular",
+      "texto": "Sin salir al garaje a pelear con botones."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/controlador-riego_2.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Horario distinto por temporada",
+        "Cada zona a su tiempo",
+        "Pausa el riego si llueve",
+        "Todo desde tu celular"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos RIEGO",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Riegas igual en invierno que en verano? 🌱 Ajusta el riego a la temporada y a cada zona desde tu celular. Estimado gratis. Escríbenos RIEGO o llama al (239) 204-6336.\n\n#CasaInteligente #RiegoInteligente #SuroesteDeFlorida #CapeCoral #GeoHomes",
+  "tiktok_title": "¿Riegas igual en invierno que en verano? Cambia el horario desde el celular 🌱"
+}

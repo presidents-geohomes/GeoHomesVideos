@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Estás construyendo tu casa?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion/interruptor_1.jpg",
+      "etiqueta": "CASA EN CONSTRUCCIÓN",
+      "titulo": "¿Estás construyendo tu casa?",
+      "texto": "Piensa en lo inteligente antes de cerrar paredes."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Después todo cuesta más trabajo",
+      "texto": "Mejor planearlo mientras la obra está abierta."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/wifi-mesh.jpg",
+      "etiqueta": "DESDE EL PLANO",
+      "titulo": "Wifi, cámaras y luces bien ubicados",
+      "texto": "Cada cosa donde de verdad la vas a usar."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/interruptor_2.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Revisamos el plano contigo",
+        "Puntos de wifi en toda la casa",
+        "Interruptores y cámaras listos",
+        "Lo dejamos funcionando al mudarte"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos OBRA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Estás construyendo tu casa? 🏗️ Planea wifi, luces y cámaras antes de cerrar paredes y múdate con todo funcionando. Estimado gratis. Escríbenos OBRA o llama al (239) 204-6336.\n\n#CasaInteligente #CasaNueva #SuroesteDeFlorida #Estero #GeoHomes",
+  "tiktok_title": "¿Construyendo tu casa? Planea lo inteligente antes de cerrar paredes 🏗️"
+}

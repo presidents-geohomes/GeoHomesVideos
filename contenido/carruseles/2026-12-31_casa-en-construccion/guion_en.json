@@ -1,0 +1,50 @@
+{
+  "titulo": "Building your home?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion/interruptor_1.jpg",
+      "etiqueta": "NEW CONSTRUCTION",
+      "titulo": "Building your home?",
+      "texto": "Plan the smart stuff before the walls close."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Later, everything takes more work",
+      "texto": "Better to plan it while the walls are open."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion-real/wifi-mesh.jpg",
+      "etiqueta": "FROM THE FLOOR PLAN",
+      "titulo": "Wifi, cameras and lights in the right spot",
+      "texto": "Each one where you'll really use it."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/interruptor_2.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "We go over the plan with you",
+        "Wifi points across the house",
+        "Switches and cameras ready",
+        "All working on move-in day"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us BUILD",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Building your home? 🏗️ Plan wifi, lights and cameras before the walls close, and move in with everything working. Free estimate. Text us BUILD or call (239) 204-6336.\n\n#SmartHome #NewConstruction #SouthwestFlorida #Estero #GeoHomes",
+  "tiktok_title": "Building a home? Plan the smart stuff before the walls close 🏗️"
+}

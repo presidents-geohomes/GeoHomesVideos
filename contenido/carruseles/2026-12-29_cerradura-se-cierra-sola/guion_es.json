@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Saliste con prisa y no sabes si cerraste?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/cerradura-inteligente.jpg",
+      "etiqueta": "CERRADURA INTELIGENTE",
+      "titulo": "¿Saliste con prisa y no sabes si cerraste?",
+      "texto": "Esa duda a mitad de camino."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "¿Doy la vuelta o sigo?",
+      "texto": "Llegas tarde por revisar una puerta."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/cerradura-inteligente_2.jpg",
+      "etiqueta": "SE CIERRA SOLA",
+      "titulo": "Unos minutos después, cerrada",
+      "texto": "Tú eliges cuánto espera."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/cerradura-inteligente_1.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Cierre automático",
+        "Ves si quedó cerrada",
+        "La cierras desde el celular",
+        "Entras con tu código"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos PUERTA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Saliste con prisa y no sabes si cerraste? 🔐 La cerradura se cierra sola y lo confirmas en tu celular. Estimado gratis. Escríbenos PUERTA o llama al (239) 204-6336.\n\n#CasaInteligente #CerraduraInteligente #SuroesteDeFlorida #Naples #GeoHomes",
+  "tiktok_title": "¿Saliste con prisa y no sabes si cerraste? La puerta se cierra sola 🔐"
+}

@@ -1,0 +1,50 @@
+{
+  "titulo": "Is your dog scared of fireworks?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/camara-interior.jpg",
+      "etiqueta": "NEW YEAR'S EVE",
+      "titulo": "Is your dog scared of fireworks?",
+      "texto": "And you're out celebrating."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Booms, flashes and a dog home alone",
+      "texto": "The longest night of the year for him."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/control-persianas_1.jpg",
+      "etiqueta": "\"CALM\" SCENE",
+      "titulo": "Shades down, soft music on",
+      "texto": "One tap, from wherever you are."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/camara-interior_1.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Watch him live on camera",
+        "Talk to him through it",
+        "Lower the shades",
+        "Soft music on the speaker"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us PET",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Is your dog scared of fireworks? 🐶 Tonight, lower the shades, play soft music and check on him live from your phone. Free estimate. Text us PET or call (239) 204-6336.\n\n#SmartHome #DogsOfInstagram #SouthwestFlorida #LehighAcres #GeoHomes",
+  "tiktok_title": "Dog scared of New Year's fireworks? Calm him from your phone 🐶"
+}

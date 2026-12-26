@@ -1,0 +1,50 @@
+{
+  "titulo": "That chirp at 3 a.m.?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/detector-humo-co.jpg",
+      "etiqueta": "SMOKE & CO DETECTOR",
+      "titulo": "That chirp at 3 a.m.?",
+      "texto": "And no idea which alarm it's coming from."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "A chair, a flashlight and guessing",
+      "texto": "Room by room, half asleep."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/detector-humo-co_1.jpg",
+      "etiqueta": "ALERTS ON YOUR PHONE",
+      "titulo": "Know which one and what it needs",
+      "texto": "Before it starts chirping at night."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/detector-humo-co.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Low battery alerts",
+        "Tells you which room",
+        "Smoke or CO alerts on your phone",
+        "Even when you're away"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us ALARM",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "That chirp at 3 a.m.? 🔋 Your detector tells your phone which one it is and what it needs, before it chirps. Free estimate. Text us ALARM or call (239) 204-6336.\n\n#SmartHome #SmokeDetector #SouthwestFlorida #MarcoIsland #GeoHomes",
+  "tiktok_title": "That 3 a.m. chirp? Your phone tells you which alarm it is 🔋"
+}

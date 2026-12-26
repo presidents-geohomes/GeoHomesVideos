@@ -1,0 +1,50 @@
+{
+  "titulo": "Who has practice on Tuesday?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/pantalla-inteligente.jpg",
+      "etiqueta": "NEW YEAR, ORGANIZED HOME",
+      "titulo": "Who has practice on Tuesday?",
+      "texto": "Keep the family schedule where everyone sees it."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Fridge notes and endless texts",
+      "texto": "And someone still misses the appointment."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/pantalla-inteligente_1.jpg",
+      "etiqueta": "RIGHT IN THE KITCHEN",
+      "titulo": "Everyone's calendar on one screen",
+      "texto": "Check it while you make breakfast."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/pantalla-inteligente_2.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Family calendar in plain sight",
+        "Reminders read out loud",
+        "Grocery list by voice",
+        "Lights and door on the same screen"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us CALENDAR",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Who has practice on Tuesday? 📅 Start the year with the family schedule on one screen in the kitchen. Free estimate. Text us CALENDAR or call (239) 204-6336.\n\n#SmartHome #NewYear #SouthwestFlorida #FortMyers #GeoHomes",
+  "tiktok_title": "Who has practice Tuesday? The family calendar, right in the kitchen 📅"
+}

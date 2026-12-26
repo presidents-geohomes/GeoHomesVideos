@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Tu perro le tiene miedo a los fuegos artificiales?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/camara-interior.jpg",
+      "etiqueta": "NOCHE DE AÑO NUEVO",
+      "titulo": "¿Tu perro le tiene miedo a los cohetes?",
+      "texto": "Y tú celebrando fuera de casa."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Truenos, luces y un perro solo",
+      "texto": "La noche más larga del año para él."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/control-persianas_1.jpg",
+      "etiqueta": "ESCENA \"TRANQUILO\"",
+      "titulo": "Persianas abajo y música suave",
+      "texto": "Con un toque, desde donde estés."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/camara-interior_1.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Lo ves en vivo por la cámara",
+        "Le hablas para calmarlo",
+        "Bajas las persianas",
+        "Música suave en la bocina"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos MASCOTA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Tu perro le tiene miedo a los cohetes? 🐶 Esta noche, persianas abajo, música suave y lo ves en vivo desde tu celular. Estimado gratis. Escríbenos MASCOTA o llama al (239) 204-6336.\n\n#CasaInteligente #Mascotas #SuroesteDeFlorida #LehighAcres #GeoHomes",
+  "tiktok_title": "¿Tu perro le teme a los cohetes de Año Nuevo? Cálmalo desde tu celular 🐶"
+}

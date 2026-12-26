@@ -1,0 +1,50 @@
+{
+  "titulo": "¿Ese pitido a las 3 de la mañana?",
+  "idioma": "es",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/detector-humo-co.jpg",
+      "etiqueta": "DETECTOR DE HUMO Y CO",
+      "titulo": "¿Ese pitido a las 3 de la mañana?",
+      "texto": "Y no sabes de cuál alarma viene."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Silla, linterna y a adivinar",
+      "texto": "Cuarto por cuarto, medio dormido."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/detector-humo-co_1.jpg",
+      "etiqueta": "TE AVISA AL CELULAR",
+      "titulo": "Sabes cuál es y qué le pasa",
+      "texto": "Antes de que empiece a pitar de noche."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion-real/detector-humo-co.jpg",
+      "titulo": "Cómo te ayuda",
+      "puntos": [
+        "Aviso de batería baja",
+        "Te dice en qué cuarto",
+        "Alerta de humo o CO al celular",
+        "Aunque no estés en casa"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "¿Es para tu casa?",
+      "puntos": [
+        "Estimado gratis",
+        "Revisamos tu casa",
+        "Lo instalamos por ti"
+      ],
+      "boton": "Escríbenos ALARMA",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Suroeste de Florida"
+    }
+  ],
+  "caption": "¿Ese pitido a las 3 de la mañana? 🔋 Tu detector te avisa al celular cuál es y qué necesita, antes de que pite. Estimado gratis. Escríbenos ALARMA o llama al (239) 204-6336.\n\n#CasaInteligente #DetectorDeHumo #SuroesteDeFlorida #MarcoIsland #GeoHomes",
+  "tiktok_title": "¿Ese pitido a las 3 a. m.? Tu celular te dice cuál alarma es 🔋"
+}

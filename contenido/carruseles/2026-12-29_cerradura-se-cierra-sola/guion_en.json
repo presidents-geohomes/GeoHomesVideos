@@ -1,0 +1,50 @@
+{
+  "titulo": "Rushed out and not sure you locked up?",
+  "idioma": "en",
+  "slides": [
+    {
+      "tipo": "portada",
+      "foto": "catalogo/seleccion-real/cerradura-inteligente.jpg",
+      "etiqueta": "SMART LOCK",
+      "titulo": "Rushed out and not sure you locked up?",
+      "texto": "That doubt halfway down the road."
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Turn around or keep going?",
+      "texto": "Running late to check a door."
+    },
+    {
+      "tipo": "foto",
+      "foto": "catalogo/seleccion/cerradura-inteligente_2.jpg",
+      "etiqueta": "AUTO-LOCK",
+      "titulo": "A few minutes later, it's locked",
+      "texto": "You choose how long it waits."
+    },
+    {
+      "tipo": "lista",
+      "foto": "catalogo/seleccion/cerradura-inteligente_1.jpg",
+      "titulo": "How it helps",
+      "puntos": [
+        "Locks on its own",
+        "See if it's locked",
+        "Lock it from your phone",
+        "Get in with your code"
+      ]
+    },
+    {
+      "tipo": "cta",
+      "titulo": "Is it right for your home?",
+      "puntos": [
+        "Free estimate",
+        "We check your home",
+        "We install it for you"
+      ],
+      "boton": "Text us DOOR",
+      "telefono": "(239) 204-6336",
+      "pie": "Geo Homes · Southwest Florida"
+    }
+  ],
+  "caption": "Rushed out and not sure you locked up? 🔐 The lock closes on its own and your phone confirms it. Free estimate. Text us DOOR or call (239) 204-6336.\n\n#SmartHome #SmartLock #SouthwestFlorida #Naples #GeoHomes",
+  "tiktok_title": "Rushed out, did you lock up? This door locks itself 🔐"
+}
