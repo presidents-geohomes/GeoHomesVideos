@@ -1,0 +1,13 @@
+{
+  "titulo": "Holiday guests gone home?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Holiday guests *gone home?*", "dur": 2.8},
+    {"type": "text", "kicker": "After the holidays", "text": "Get your house *back to normal.*", "dur": 2.8},
+    {"type": "list", "title": "*From the couch:*", "items": ["Delete their door code", "Reset the AC", "Guest room lights off", "Check the lanai door"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Guests out. *Feet up.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Holiday guests gone home? 👋 Delete their door code, turn off the guest room and reset the AC without leaving the couch. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #HolidayGuests #SmartLock",
+  "tiktok_title": "Holiday guests gone home? Get your house back to normal 👋"
+}

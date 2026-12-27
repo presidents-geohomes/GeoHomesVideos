@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Ya se fue la visita?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Ya se fue *la visita?*", "dur": 2.8},
+    {"type": "text", "kicker": "Después de las fiestas", "text": "Tu casa *vuelve a lo suyo.*", "dur": 2.8},
+    {"type": "list", "title": "*Desde el sofá:*", "items": ["Borras su código", "El aire a tu gusto", "Luces del cuarto apagadas", "Ves si el lanai cerró"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Se va la visita, *vuelve la calma.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Ya se fue la visita? 👋 Borras su código, apagas su cuarto y pones el aire a tu gusto, sin pararte del sofá. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #DespuesDeLasFiestas",
+  "tiktok_title": "¿Ya se fue la visita? Tu casa vuelve a lo suyo 👋"
+}
