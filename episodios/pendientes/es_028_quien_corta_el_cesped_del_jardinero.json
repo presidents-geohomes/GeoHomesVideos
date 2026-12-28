@@ -1,0 +1,136 @@
+{
+ "id": "es_028_quien_corta_el_cesped_del_jardinero",
+ "familia": "familia_1",
+ "serie": "Casa que te entiende",
+ "carpeta": "series/espanol/ES28_quien-corta-el-cesped-del-jardinero",
+ "archivo": "ES28.mp4",
+ "idioma": "es",
+ "musica": {
+  "prompt": "Relaxed sunny Saturday afternoon family music: fingerpicked acoustic guitar and light piano around 95 BPM, a playful curious plucked motif in the first seconds, then a warm, easygoing, happy groove with soft shaker. Clean mix, instrumental, no vocals, gentle fading ending."
+ },
+ "sonido": "efectos",
+ "escenas": [
+  {
+   "clip": "banco/tomas/f1/f1-ext-dia.mp4",
+   "clip_desde": 0,
+   "duracion": 4,
+   "musica": "baja",
+   "texto": "Sábado · 2:00 p. m. · El césped creció",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Front of the house on a sunny Saturday afternoon, the front lawn a bit long, palms swaying."
+  },
+  {
+   "clip": "banco/tomas/f1/f1-sal-siesta.mp4",
+   "clip_desde": 0,
+   "duracion": 4,
+   "musica": "baja",
+   "texto": "Sala · Daniel, de siesta con Floyd",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Daniel naps on the gray sofa, seen from behind; Floyd sleeps on the rug beside him; afternoon sun."
+  },
+  {
+   "clip": "banco/tomas/f1/f1-lan-nada.mp4",
+   "clip_desde": 0.5,
+   "duracion": 3.5,
+   "musica": "baja",
+   "texto": "Casa · Todos atrás o adentro · Jardín libre",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Mariana swims in the backyard pool, far away; the front yard is empty."
+  },
+  {
+   "clip": "planos/ES28/p4_podadora.mp4",
+   "duracion": 3.5,
+   "musica": "media",
+   "texto": "Podadora · Sale sola, a su hora",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "The dark gray robot mower glides by itself across the front lawn, quietly cutting the grass."
+  },
+  {
+   "clip": "banco/tomas/f1/f1-ext-aerea.mp4",
+   "clip_desde": 0,
+   "duracion": 4,
+   "musica": "media",
+   "texto": "2:45 p. m. · Césped cortado · Vuelve a su base",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "High camera slowly descends toward the house; the front lawn is neatly cut."
+  },
+  {
+   "clip": "planos/ES28/p6_siesta.mp4",
+   "duracion": 4,
+   "musica": "alta",
+   "texto": "Daniel · Ni se enteró",
+   "estilo_texto": "aviso",
+   "posicion_texto": "arriba",
+   "texto_desde": 0.3,
+   "prompt": "Slow push-in on Daniel and Floyd still asleep in the living room."
+  }
+ ],
+ "narracion": {
+  "voice_id": "dlGxemPxFMTY7iXagmOj",
+  "partes": [
+   {
+    "escena": 1,
+    "texto": "Daniel corta jardines… ¿y quién corta el suyo?",
+    "desde": 0.2
+   },
+   {
+    "escena": 2,
+    "texto": "Hoy es sábado, y él está de siesta.",
+    "desde": 0.3
+   },
+   {
+    "escena": 3,
+    "texto": "El jardín de enfrente queda libre…",
+    "desde": 0.2
+   },
+   {
+    "escena": 4,
+    "texto": "y la podadora sale sola, sin ruido.",
+    "desde": 0.1
+   },
+   {
+    "escena": 5,
+    "texto": "Corta todo y vuelve sola a su base.",
+    "desde": 0.3
+   },
+   {
+    "escena": 6,
+    "texto": "¿El truco? Una podadora robot con horario.",
+    "desde": 0.2
+   },
+   {
+    "escena": "cierre",
+    "texto": "Geo Homes. Tu casa, a tu ritmo.",
+    "desde": 0.4
+   }
+  ]
+ },
+ "cierre": {
+  "frase": "Tu casa, a tu ritmo.",
+  "lugar": "Geo Homes · Naples, FL",
+  "oferta": [
+   "Visita y estimado sin costo · Convertimos tu casa en inteligente",
+   "Estimado gratis · Tu casa actual, ahora inteligente",
+   "Cotiza sin compromiso · Hacemos tu casa inteligente"
+  ],
+  "segundos": 3.5,
+  "musica": "baja"
+ },
+ "subtitulos": true,
+ "portada": {
+  "imagen": "planos/ES28/portada_base.jpg",
+  "titulo": "¿Y quién corta el césped del jardinero?",
+  "etiqueta": "Casa que te entiende · Ep. 28"
+ },
+ "notas": "Podadora robot del jardín delantero con horario (aparato protagonista nuevo en la familia 1, añadido a la biblia; en la familia 2 solo EN08, en octubre, con otra historia y otro gancho: se pausa si Biscuit sale al patio). Sábado 2:00 p. m.: Daniel, que corta jardines toda la semana, duerme la siesta con Floyd; Mariana nada atrás; con el jardín de enfrente libre, la podadora sale sola a su hora, corta y vuelve a su base; Daniel ni se entera. Tomas del banco + efectos locales (planos/ES28/efectos_es28.py: podadora a cámara lenta suave y acercamiento a la siesta). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2026-12-28. Temas propuestos: 1) Daniel corta jardines toda la semana… ¿y quién corta el suyo? (podadora robot con horario) [elegido: ironía con el oficio de Daniel, misterio que se resuelve al final, aparato nuevo en la familia 1, todo con tomas del banco]; 2) ¿Parrillada y la sala no huele a humo? (purificador) — el humo ya fue la historia de ES16 y EN24 y el purificador de EN10; 3) Nadie tocó el control… ¿quién cerró el garaje? (cierre automático) — el garaje ya fue protagonista en ES03 y ES21 y salió en el video 078 (20-dic)."
+}
