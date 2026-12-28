@@ -2,8 +2,11 @@
 """ES28 · Daniel corta jardines toda la semana... ¿y quién corta el suyo?
 
 Efectos locales (sin Higgsfield), a partir del banco de la familia 1:
-  p4_podadora.mp4  f1-ins-podadora a cámara un poco más lenta (3.0 s -> 3.6 s) con
-                   acercamiento suave, para que dure el plano completo.
+  p2_siesta.mp4    f1-sal-siesta reencuadrado (1.15x -> 1.2x) para que Floyd quede por encima
+                   de los subtítulos.
+  p3_jardin.mp4    f1-ext-dia (desde 1.5 s) con acercamiento al jardín de enfrente vacío.
+  p4_podadora.mp4  f1-ins-podadora a cámara un poco más lenta (3.0 s -> 3.6 s), reencuadrada
+                   (1.5x) para que la podadora quede por encima de los subtítulos.
   p6_siesta.mp4    f1-sal-siesta con acercamiento lento a Daniel y Floyd dormidos (1.0x -> 1.25x).
   portada_base.jpg fotograma de f1-sal-siesta (Daniel y Floyd de siesta).
 Uso: python3 planos/ES28/efectos_es28.py   (desde la raíz del repo)
@@ -52,6 +55,20 @@ def suave(t):
     return t * t * (3 - 2 * t)
 
 
+def p2():
+    fs = leer("banco/tomas/f1/f1-sal-siesta.mp4")[:int(4.5 * FPS)]
+    n = len(fs)
+    escribir([zoom(f, 1.15 + 0.05 * suave(i / max(1, n - 1)), 520, 1180) for i, f in enumerate(fs)],
+             "p2_siesta.mp4")
+
+
+def p3():
+    fs = leer("banco/tomas/f1/f1-ext-dia.mp4")[int(1.5 * FPS):]
+    n = len(fs)
+    escribir([zoom(f, 1.0 + 0.3 * suave(i / max(1, n - 1)), 540, 1250) for i, f in enumerate(fs)],
+             "p3_jardin.mp4")
+
+
 def p4():
     fs = leer("banco/insertos/f1/f1-ins-podadora.mp4")
     n_out = int(3.6 * FPS)
@@ -63,8 +80,8 @@ def p4():
         b = min(a + 1, len(fs) - 1)
         w = pos - a
         f = cv2.addWeighted(fs[a], 1 - w, fs[b], w, 0)
-        z = 1.0 + 0.08 * suave(i / (n_out - 1))
-        out.append(zoom(f, z, 560, 1250))
+        z = 1.5 + 0.04 * suave(i / (n_out - 1))
+        out.append(zoom(f, z, 640, 1300))
     escribir(out, "p4_podadora.mp4")
 
 
@@ -81,5 +98,7 @@ def p6():
 
 
 if __name__ == "__main__":
+    p2()
+    p3()
     p4()
     p6()
