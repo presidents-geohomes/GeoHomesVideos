@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 4 (Mito o pregunta frecuente).
+El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 ## Banco de temas
 
@@ -246,6 +246,7 @@ El próximo video de texto toca el pilar 4 (Mito o pregunta frecuente).
 - ¿El extractor del baño prendido todo el día? Interruptor inteligente que lo apaga solo (usado: 083)
 - ¿Cajas de regalos en la acera? Entrada en vivo, aviso, luz y puerta desde el celular (usado: 084)
 - ¿Ya se fue la visita? Después de las fiestas: borrar su código, aire, luces del cuarto y lanai (usado: 085)
+- Mito: ¿tu casa solo entiende inglés? Control por voz en español o en los dos idiomas (usado: 086)
 
 ## Registro de videos
 
@@ -394,7 +395,9 @@ El próximo video de texto toca el pilar 4 (Mito o pregunta frecuente).
 
 | 085 | ¿Ya se fue la visita? (después de las fiestas, desde el sofá: borras su código, el aire a tu gusto, luces del cuarto apagadas, ves si el lanai cerró) | Texto ES/EN | Florida y temporada | No | es_bachata_moderna / en_acoustic_warm | Hecho y programado 2026-12-27 (EN 12:00, ES 18:00) | Sí (contenido/guiones/085_visita_fiestas.json y _en) |
 
-Siguiente número: 086.
+| 086 | ¿Tu casa solo entiende inglés? (mito, control por voz en español; en inglés, casa con dos idiomas: apaga las luces, baja las persianas, pon el aire en 74, buenas noches) | Texto ES/EN | Mito o pregunta frecuente | No | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-12-28 (EN 12:00, ES 18:00) | Sí (contenido/guiones/086_habla_espanol.json y _en) |
+
+Siguiente número: 087.
 
 ## Series de familias (episodios con historia)
 
