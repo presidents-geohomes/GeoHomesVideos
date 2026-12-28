@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Tu casa solo entiende inglés?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Tu casa solo entiende *inglés?*", "dur": 2.8},
+    {"type": "text", "kicker": "Mito vs. realidad", "text": "Puedes hablarle *en español.*", "dur": 2.8},
+    {"type": "list", "title": "*Dile, por ejemplo:*", "items": ["\"Apaga las luces\"", "\"Baja las persianas\"", "\"Pon el aire en 74\"", "\"Buenas noches\""], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Tu casa, *en tu idioma.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Tu casa solo entiende inglés? 🗣️ Para nada: le dices \"apaga las luces\" y te hace caso. La configuramos en español en todo el suroeste de Florida. Escríbenos 🏠\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #ControlPorVoz",
+  "tiktok_title": "¿Tu casa solo entiende inglés? Háblale en español 🗣️"
+}

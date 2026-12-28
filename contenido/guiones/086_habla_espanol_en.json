@@ -1,0 +1,13 @@
+{
+  "titulo": "Two languages at home?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Two languages *at home?*", "dur": 2.8},
+    {"type": "text", "kicker": "Good question", "text": "Your home can *follow both.*", "dur": 2.8},
+    {"type": "list", "title": "*Say it your way:*", "items": ["\"Turn off the lights\"", "\"Apaga las luces\"", "\"Lower the shades\"", "\"Baja las persianas\""], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Your home, *your language.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "You say \"lights off.\" Grandma says \"apaga las luces.\" 🗣️ Your home can follow both. We set it up anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #VoiceControl #BilingualHome",
+  "tiktok_title": "English or Spanish? Your smart home can follow both 🗣️"
+}
