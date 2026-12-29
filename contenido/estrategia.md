@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
+El próximo video de texto toca el pilar 1 (Molestia diaria).
 
 ## Banco de temas
 
@@ -247,6 +247,7 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 - ¿Cajas de regalos en la acera? Entrada en vivo, aviso, luz y puerta desde el celular (usado: 084)
 - ¿Ya se fue la visita? Después de las fiestas: borrar su código, aire, luces del cuarto y lanai (usado: 085)
 - Mito: ¿tu casa solo entiende inglés? Control por voz en español o en los dos idiomas (usado: 086)
+- ¿Hoy te toca cocinar? Escena "Cocina" con la voz, con las manos ocupadas (usado: 087)
 
 ## Registro de videos
 
@@ -397,7 +398,9 @@ El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 | 086 | ¿Tu casa solo entiende inglés? (mito, control por voz en español; en inglés, casa con dos idiomas: apaga las luces, baja las persianas, pon el aire en 74, buenas noches) | Texto ES/EN | Mito o pregunta frecuente | No | es_cumbia_pop / en_funk_groove | Hecho y programado 2026-12-28 (EN 12:00, ES 18:00) | Sí (contenido/guiones/086_habla_espanol.json y _en) |
 
-Siguiente número: 087.
+| 087 | ¿Hoy te toca cocinar? (escena "Cocina" con la voz: luz clara en la encimera, tu música en la cocina, aire un poco más fresco, el timbre en la bocina) | Texto ES/EN | Escenas y estilo de vida | Sí | es_salsa_ligera / en_upbeat_pop | Hecho y programado 2026-12-29 (EN 12:00, ES 18:00) | Sí (contenido/guiones/087_escena_cocina.json y _en) |
+
+Siguiente número: 088.
 
 ## Series de familias (episodios con historia)
 
