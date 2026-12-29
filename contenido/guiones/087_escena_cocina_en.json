@@ -1,0 +1,13 @@
+{
+  "titulo": "Your turn to cook tonight?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Your turn to *cook tonight?*", "dur": 2.8},
+    {"type": "text", "kicker": "Kitchen Scene", "text": "Hands full? *Use your voice.*", "dur": 2.8},
+    {"type": "list", "title": "*Say \"kitchen\" and:*", "items": ["Bright light on counters", "Your music while cooking", "AC a bit cooler", "Doorbell on the speaker"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "You cook, *your home helps.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Your turn to cook? 🍳 Hands covered in dough, just say \"kitchen\" and the lights come up, your music plays and the AC cools down. We install it in your home anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336\n#NaplesFL #SmartHome #GeoHomes #SmartKitchen #HomeCooking",
+  "tiktok_title": "Your turn to cook? Say \"kitchen\" and your home helps 🍳"
+}

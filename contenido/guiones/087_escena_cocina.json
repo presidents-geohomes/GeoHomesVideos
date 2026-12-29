@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Hoy te toca cocinar?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Hoy te toca *cocinar?*", "dur": 2.8},
+    {"type": "text", "kicker": "Escena Cocina", "text": "Manos ocupadas, *tu voz manda.*", "dur": 2.8},
+    {"type": "list", "title": "*Di \"cocina\" y:*", "items": ["Luz clara en la encimera", "Tu música en la cocina", "Aire un poco más fresco", "El timbre, en la bocina"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Tú cocinas, *tu casa ayuda.*", "sub": "Suroeste de Florida", "button": "Envíanos un texto", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "¿Hoy te toca cocinar? 🍳 Con las manos en la masa dices \"cocina\" y se prende la luz, suena tu música y baja el aire. Lo instalamos en tu casa en el suroeste de Florida.\n📲 Envíanos un texto al (239) 204-6336\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #CocinaInteligente",
+  "tiktok_title": "¿Hoy te toca cocinar? Di \"cocina\" y tu casa te ayuda 🍳"
+}
