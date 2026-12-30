@@ -46,8 +46,8 @@
       "clip_desde": 0.5,
       "duracion": 3.5,
       "musica": "media",
-      "texto": "Dry out the garage",
-      "estilo_texto": "orden",
+      "texto": "Mom's phone · Dehumidifier ON",
+      "estilo_texto": "aviso",
       "posicion_texto": "arriba",
       "texto_desde": 0.4,
       "prompt": "Emma, at the kitchen island, taps her phone (screen hidden)."
@@ -146,9 +146,9 @@
     "titulo": "Dad's tools sat for months. Why no rust?",
     "etiqueta": "Home, Simplified · Ep. 26"
   },
-  "notas": "Deshumidificador del garaje con sensor de humedad propio (aparato nunca protagonista en la familia 2; añadido a la biblia; en la familia 1 solo ES11, en octubre, con otra historia y otro gancho: aguacero y la casa que no huele a humedad). Miércoles 30 de diciembre, 4:00 p. m.: Emma en casa (día libre), Lily en videollamada con papá en el sofá; la humedad del garaje sube a 72 %, el deshumidificador (junto al calentador, ya visible en la toma del banco) avisa al celular de Emma, ella lo enciende con un toque y a las 4:40 el garaje está en 45 %: las herramientas del papá siguen sin óxido para cuando vuelva. Tomas del banco + efectos locales (planos/EN26/efectos_en26.py: acercamientos al banco de trabajo, luz del deshumidificador ámbar → blanca, letras de la bici de Lily borradas). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2026-12-30. Temas propuestos: 1) Dad's tools haven't moved in months. Why no rust? (deshumidificador del garaje) [elegido: misterio con la ausencia del papá, aparato nuevo en la familia 2, todo con tomas del banco]; 2) Why won't this house go to bed? (la alarma no se activa: ventana de Lily abierta) — los sensores de ventana al dormir salieron en el video 070 (12-dic) y el sensor de puerta en EN18; 3) Midnight on New Year's Eve. Who turned the house gold? (escena de fiesta) — salió en el carrusel del 18-dic (Fin de año en casa).",
+  "notas": "Deshumidificador del garaje con sensor de humedad propio (aparato nunca protagonista en la familia 2; añadido a la biblia; en la familia 1 solo ES11, en octubre, con otra historia y otro gancho: aguacero y la casa que no huele a humedad). Miércoles 30 de diciembre, 4:00 p. m.: Emma en casa (día libre), Lily en videollamada con papá en el sofá; la humedad del garaje sube a 72 %, el deshumidificador (junto al calentador, ya visible en la toma del banco) avisa al celular de Emma, ella lo enciende con un toque y a las 4:40 el garaje está en 45 %: las herramientas del papá siguen sin óxido para cuando vuelva. Tomas del banco + efectos locales (planos/EN26/efectos_en26.py: acercamientos al banco de trabajo, luz del deshumidificador ámbar → blanca, letras de la bici de Lily borradas). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2026-12-30. Temas propuestos: 1) Dad's tools haven't moved in months. Why no rust? (deshumidificador del garaje) [elegido: misterio con la ausencia del papá, aparato nuevo en la familia 2, todo con tomas del banco]; 2) Why won't this house go to bed? (la alarma no se activa: ventana de Lily abierta) — los sensores de ventana al dormir salieron en el video 070 (12-dic) y el sensor de puerta en EN18; 3) Midnight on New Year's Eve. Who turned the house gold? (escena de fiesta) — salió en el carrusel del 18-dic (Fin de año en casa). v2: el letrero del celular de Emma va como aviso sin comillas (era una orden de voz con micrófono, pero ella lo hace con un toque).",
   "estado": "hecho",
   "video": "series/ingles/EN26_why-no-rust/EN26.mp4",
   "duracion": 25.3,
-  "fecha": "2026-12-30T14:11:29Z"
+  "fecha": "2026-12-30T14:23:07Z"
 }
