@@ -150,5 +150,21 @@
   "estado": "hecho",
   "video": "series/ingles/EN26_why-no-rust/EN26.mp4",
   "duracion": 25.3,
-  "fecha": "2026-12-30T14:23:07Z"
+  "fecha": "2026-12-30T14:23:07Z",
+  "publicacion": {
+    "metricool_id": 494220032,
+    "fecha": "2026-12-31T10:00:00",
+    "zona": "America/New_York",
+    "redes": [
+      "instagram",
+      "tiktok",
+      "facebook",
+      "youtube"
+    ],
+    "video": "series/ingles/EN26_why-no-rust/EN26_con_portada.mp4",
+    "portada": "series/ingles/EN26_why-no-rust/EN26_portada.jpg",
+    "titulo": "Dad's tools sat for months in a Florida garage. Why no rust? 🔧",
+    "texto": "Dad's been away for months, yet his tools look brand new 🔧 The garage checks its own humidity and dries itself out. We install it in your home anywhere in Southwest Florida. Message us 🏠 #NaplesFL #SmartHome #GeoHomes #FloridaLiving #GarageGoals",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7354229&openWithPostUuid=-3868437427928612652"
+  }
 }
