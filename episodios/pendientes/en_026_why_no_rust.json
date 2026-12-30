@@ -1,0 +1,150 @@
+{
+  "id": "en_026_why_no_rust",
+  "familia": "familia_2",
+  "serie": "Home, Simplified",
+  "carpeta": "series/ingles/EN26_why-no-rust",
+  "archivo": "EN26.mp4",
+  "idioma": "en",
+  "sonido": "efectos",
+  "musica": {
+    "prompt": "Original warm instrumental for a gentle family smart-home story: the first ten seconds are curious and a little mysterious with soft plucked acoustic guitar, light celesta and a quiet brushed shaker, like a small puzzle, then it opens into a tender, hopeful resolution with fingerpicked guitar and soft piano, around 90 BPM, sunny Florida afternoon, a family missing a dad who works away, original melody, clean mix, no vocals, soft gentle ending."
+  },
+  "escenas": [
+    {
+      "clip": "planos/EN26/p1_banco.mp4",
+      "duracion": 3.8,
+      "musica": "baja",
+      "texto": "Dad's workbench · Untouched since fall",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Slow push-in on Dad's workbench and tools in the garage, next to the white SUV and Lily's bike."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-sal-videollamada.mp4",
+      "clip_desde": 0,
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "4:00 PM · Video call with Dad",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Lily, home from school, video-calls Dad from the gray sofa; the tablet screen is not visible."
+    },
+    {
+      "clip": "planos/EN26/p3_sensor.mp4",
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Garage humidity · 72% · Alert to Mom",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Close shot of the garage corner: water heater, the white dehumidifier and Dad's workbench; the dehumidifier's light blinks amber."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-coc-celular.mp4",
+      "clip_desde": 0.5,
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Mom's phone · Dehumidifier ON",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.4,
+      "prompt": "Emma, at the kitchen island, taps her phone (screen hidden)."
+    },
+    {
+      "clip": "planos/EN26/p5_enciende.mp4",
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Dehumidifier · On",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.8,
+      "prompt": "The garage dehumidifier next to the water heater switches on; its light turns white."
+    },
+    {
+      "clip": "planos/EN26/p6_seco.mp4",
+      "duracion": 4,
+      "musica": "media",
+      "texto": "4:40 PM · Garage 45% · Tools stay dry",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Pull back from the corner to the whole garage, the dehumidifier running quietly."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-sal-videollamada.mp4",
+      "clip_desde": 1.5,
+      "duracion": 3.5,
+      "musica": "alta",
+      "texto": "Dad's bench · Ready when he's home",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Lily keeps chatting with Dad on the sofa, smiling."
+    }
+  ],
+  "narracion": {
+    "voice_id": "MFZUKuGQUsGJPQjTS4wC",
+    "partes": [
+      {
+        "escena": 1,
+        "texto": "Dad's tools haven't moved in months. Why no rust?",
+        "desde": 0.1
+      },
+      {
+        "escena": 2,
+        "texto": "He works away this season. Lily keeps him posted.",
+        "desde": 0.2
+      },
+      {
+        "escena": 3,
+        "texto": "Florida air sneaks in. The garage notices.",
+        "desde": 0.2
+      },
+      {
+        "escena": 4,
+        "texto": "Mom gets the heads-up. One tap.",
+        "desde": 0.3
+      },
+      {
+        "escena": 5,
+        "texto": "The dehumidifier kicks on, right by his bench.",
+        "desde": 0.3
+      },
+      {
+        "escena": 6,
+        "texto": "Humidity down. No rust, no musty boxes.",
+        "desde": 0.3
+      },
+      {
+        "escena": 7,
+        "texto": "His bench stays ready for the day he's home.",
+        "desde": 0.2
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Home that keeps up.",
+        "desde": 0.4
+      }
+    ]
+  },
+  "cierre": {
+    "frase": "Home that keeps up.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Free visit & estimate · We make your home smart",
+      "Free estimate · Your current home, now smart",
+      "No-obligation quote · We make your home smart"
+    ],
+    "segundos": 3.5,
+    "musica": "media"
+  },
+  "subtitulos": false,
+  "portada": {
+    "imagen": "planos/EN26/portada_base.jpg",
+    "titulo": "Dad's tools sat for months. Why no rust?",
+    "etiqueta": "Home, Simplified · Ep. 26"
+  },
+  "notas": "Deshumidificador del garaje con sensor de humedad propio (aparato nunca protagonista en la familia 2; añadido a la biblia; en la familia 1 solo ES11, en octubre, con otra historia y otro gancho: aguacero y la casa que no huele a humedad). Miércoles 30 de diciembre, 4:00 p. m.: Emma en casa (día libre), Lily en videollamada con papá en el sofá; la humedad del garaje sube a 72 %, el deshumidificador (junto al calentador, ya visible en la toma del banco) avisa al celular de Emma, ella lo enciende con un toque y a las 4:40 el garaje está en 45 %: las herramientas del papá siguen sin óxido para cuando vuelva. Tomas del banco + efectos locales (planos/EN26/efectos_en26.py: acercamientos al banco de trabajo, luz del deshumidificador ámbar → blanca, letras de la bici de Lily borradas). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2026-12-30. Temas propuestos: 1) Dad's tools haven't moved in months. Why no rust? (deshumidificador del garaje) [elegido: misterio con la ausencia del papá, aparato nuevo en la familia 2, todo con tomas del banco]; 2) Why won't this house go to bed? (la alarma no se activa: ventana de Lily abierta) — los sensores de ventana al dormir salieron en el video 070 (12-dic) y el sensor de puerta en EN18; 3) Midnight on New Year's Eve. Who turned the house gold? (escena de fiesta) — salió en el carrusel del 18-dic (Fin de año en casa). v2: el letrero del celular de Emma va como aviso sin comillas (era una orden de voz con micrófono, pero ella lo hace con un toque)."
+}
