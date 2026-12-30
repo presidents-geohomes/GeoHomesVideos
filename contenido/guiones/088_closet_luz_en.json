@@ -1,0 +1,13 @@
+{
+  "titulo": "Getting dressed in the dark?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Getting dressed *in the dark?*", "dur": 2.8},
+    {"type": "text", "kicker": "Smart closet", "text": "Open the door, *light's on.*", "dur": 2.8},
+    {"type": "list", "title": "*Your closet light:*", "items": ["On when you open it", "Off when you close it", "Softer late at night", "Check it from your phone"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "No more *mismatched socks.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "One black sock, one navy? 🧦 Open the closet and the light comes on. Close it and it's off. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #SmartLighting #ClosetGoals",
+  "tiktok_title": "Getting dressed in the dark? Open the closet, light's on 🧦"
+}

@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Buscas la ropa a oscuras?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Buscas la ropa *a oscuras?*", "dur": 2.8},
+    {"type": "text", "kicker": "Clóset inteligente", "text": "Abres la puerta *y hay luz.*", "dur": 2.8},
+    {"type": "list", "title": "*La luz de tu clóset:*", "items": ["Se prende al abrir", "Se apaga al cerrar", "Más suave de madrugada", "La ves en tu celular"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Adiós a las medias *de dos colores.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Una media negra y otra azul? 🧦 Abres el clóset y la luz se prende sola. Lo cierras y se apaga. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #ClosetInteligente",
+  "tiktok_title": "¿Buscas la ropa a oscuras? Abre el clóset y se prende la luz 🧦"
+}
