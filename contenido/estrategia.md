@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 1 (Molestia diaria).
+El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 
 ## Banco de temas
 
@@ -248,6 +248,7 @@ El próximo video de texto toca el pilar 1 (Molestia diaria).
 - ¿Ya se fue la visita? Después de las fiestas: borrar su código, aire, luces del cuarto y lanai (usado: 085)
 - Mito: ¿tu casa solo entiende inglés? Control por voz en español o en los dos idiomas (usado: 086)
 - ¿Hoy te toca cocinar? Escena "Cocina" con la voz, con las manos ocupadas (usado: 087)
+- ¿Buscas la ropa a oscuras? Luz del clóset que se prende al abrir la puerta (usado: 088)
 
 ## Registro de videos
 
@@ -400,7 +401,9 @@ El próximo video de texto toca el pilar 1 (Molestia diaria).
 
 | 087 | ¿Hoy te toca cocinar? (escena "Cocina" con la voz: luz clara en la encimera, tu música en la cocina, aire un poco más fresco, el timbre en la bocina) | Texto ES/EN | Escenas y estilo de vida | Sí | es_salsa_ligera / en_upbeat_pop | Hecho y programado 2026-12-29 (EN 12:00, ES 18:00) | Sí (contenido/guiones/087_escena_cocina.json y _en) |
 
-Siguiente número: 088.
+| 088 | ¿Buscas la ropa a oscuras? (luz del clóset: se prende al abrir, se apaga al cerrar, más suave de madrugada, la ves en tu celular) | Texto ES/EN | Molestia diaria | No | es_tropical_alegre / en_acoustic_warm | Hecho y programado 2026-12-30 (EN 12:00, ES 18:00) | Sí (contenido/guiones/088_closet_luz.json y _en) |
+
+Siguiente número: 089.
 
 ## Series de familias (episodios con historia)
 
