@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
+El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 ## Banco de temas
 
@@ -249,6 +249,7 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 - Mito: ¿tu casa solo entiende inglés? Control por voz en español o en los dos idiomas (usado: 086)
 - ¿Hoy te toca cocinar? Escena "Cocina" con la voz, con las manos ocupadas (usado: 087)
 - ¿Buscas la ropa a oscuras? Luz del clóset que se prende al abrir la puerta (usado: 088)
+- ¿Los nietos abren todos los cajones? Sensor en el gabinete de las medicinas que avisa si lo abren (usado: 089)
 
 ## Registro de videos
 
@@ -403,7 +404,9 @@ El próximo video de texto toca el pilar 2 (Seguridad y tranquilidad).
 
 | 088 | ¿Buscas la ropa a oscuras? (luz del clóset: se prende al abrir, se apaga al cerrar, más suave de madrugada, la ves en tu celular) | Texto ES/EN | Molestia diaria | No | es_tropical_alegre / en_acoustic_warm | Hecho y programado 2026-12-30 (EN 12:00, ES 18:00) | Sí (contenido/guiones/088_closet_luz.json y _en) |
 
-Siguiente número: 089.
+| 089 | ¿Los nietos abren todos los cajones? (sensor en el gabinete de las medicinas: aviso si lo abren, solo en tus horarios, la bocina te avisa, ves cuándo se abrió) | Texto ES/EN | Seguridad y tranquilidad | No | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-31 (EN 12:00, ES 18:00) | Sí (contenido/guiones/089_gabinete_aviso.json y _en) |
+
+Siguiente número: 090.
 
 ## Series de familias (episodios con historia)
 
