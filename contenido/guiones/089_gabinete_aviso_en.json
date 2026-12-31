@@ -1,0 +1,13 @@
+{
+  "titulo": "Grandkids opening every cabinet?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Grandkids opening *every cabinet?*", "dur": 2.8},
+    {"type": "text", "kicker": "Cabinet sensor", "text": "If it opens, *you'll know.*", "dur": 2.8},
+    {"type": "list", "title": "*Your medicine cabinet:*", "items": ["Alert when it opens", "Only on your schedule", "Speaker gives a heads-up", "See when it opened"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Easy visits, *cabinet in check.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Little hands find every cabinet 💊 A tiny sensor on the medicine cabinet pings your phone if it opens. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #SmartSensors #Grandparents",
+  "tiktok_title": "Grandkids opening every cabinet? Let the cabinet tell you 💊"
+}

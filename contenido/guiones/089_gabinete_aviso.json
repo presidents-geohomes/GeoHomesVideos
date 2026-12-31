@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Los nietos abren todos los cajones?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Los nietos abren *todos los cajones?*", "dur": 2.8},
+    {"type": "text", "kicker": "Sensor de gabinete", "text": "Si lo abren, *tú te enteras.*", "dur": 2.8},
+    {"type": "list", "title": "*Gabinete de medicinas:*", "items": ["Aviso si lo abren", "Solo en tus horarios", "La bocina te avisa", "Ves cuándo se abrió"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Visitas tranquilas, *gabinete a la vista.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Los nietos lo abren todo? 💊 Un sensor chiquito en el gabinete de las medicinas te avisa al celular si lo abren. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #SensorInteligente",
+  "tiktok_title": "¿Los nietos abren todos los cajones? Que el gabinete te avise 💊"
+}
