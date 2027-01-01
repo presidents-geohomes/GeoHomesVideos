@@ -1,0 +1,13 @@
+{
+  "titulo": "Stuck in season traffic?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Stuck in *season traffic?*", "dur": 2.8},
+    {"type": "text", "kicker": "Peak season", "text": "Your home gets ready *on your way.*", "dur": 2.8},
+    {"type": "list", "title": "*From your phone:*", "items": ["Porch light on", "Let the kids in", "AC ready when you're home", "Check your cameras"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "You're in traffic, *home's ready.*", "sub": "Southwest Florida", "button": "Message us today", "dur": 3.8}
+  ],
+  "caption": "Stuck in season traffic? 🚗 From your phone, turn on the porch light, let the kids in and cool the house down. We install it in your home anywhere in Southwest Florida. Message us 🏠\n\n#NaplesFL #SmartHome #GeoHomes #SWFLTraffic #SmartLiving",
+  "tiktok_title": "Stuck in season traffic? Your home gets ready without you 🚗"
+}

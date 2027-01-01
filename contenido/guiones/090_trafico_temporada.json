@@ -1,0 +1,13 @@
+{
+  "titulo": "¿Atrapado en el tráfico de temporada?",
+  "idioma": "es",
+  "scenes": [
+    {"type": "hook", "text": "¿Atrapado en el *tráfico de temporada?*", "dur": 2.8},
+    {"type": "text", "kicker": "Temporada alta", "text": "Tu casa se encarga *mientras llegas.*", "dur": 2.8},
+    {"type": "list", "title": "*Desde tu celular:*", "items": ["Prendes la luz afuera", "Les abres a los niños", "Aire listo al llegar", "Miras tus cámaras"], "dur": 5.0},
+    {"type": "text", "text": "Tu casa actual. *Sin construcción nueva.*", "dur": 2.6},
+    {"type": "cta", "text": "Tú en el tráfico, *tu casa lista.*", "sub": "Suroeste de Florida", "button": "Escríbenos hoy", "dur": 3.8}
+  ],
+  "caption": "¿Atrapado en el tráfico de temporada? 🚗 Desde tu celular prendes la luz, les abres a los niños y el aire queda listo. Lo instalamos en tu casa en el suroeste de Florida. Escríbenos 🏠\n\n#NaplesFL #SmartHome #CasaInteligente #GeoHomes #TemporadaAlta",
+  "tiktok_title": "¿Atrapado en el tráfico de temporada? Tu casa te espera lista 🚗"
+}
