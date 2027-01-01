@@ -250,6 +250,7 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 - ¿Hoy te toca cocinar? Escena "Cocina" con la voz, con las manos ocupadas (usado: 087)
 - ¿Buscas la ropa a oscuras? Luz del clóset que se prende al abrir la puerta (usado: 088)
 - ¿Los nietos abren todos los cajones? Sensor en el gabinete de las medicinas que avisa si lo abren (usado: 089)
+- ¿Atrapado en el tráfico de temporada? Desde el celular: luz afuera, abrir a los niños, aire listo, cámaras (usado: 090)
 
 ## Registro de videos
 
@@ -406,7 +407,9 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 | 089 | ¿Los nietos abren todos los cajones? (sensor en el gabinete de las medicinas: aviso si lo abren, solo en tus horarios, la bocina te avisa, ves cuándo se abrió) | Texto ES/EN | Seguridad y tranquilidad | No | es_bossa_latina / en_chill_lofi | Hecho y programado 2026-12-31 (EN 12:00, ES 18:00) | Sí (contenido/guiones/089_gabinete_aviso.json y _en) |
 
-Siguiente número: 090.
+| 090 | ¿Atrapado en el tráfico de temporada? (temporada alta en Florida, desde tu celular: prendes la luz afuera, les abres a los niños, aire listo al llegar, miras tus cámaras) | Texto ES/EN | Florida y temporada | No | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2027-01-01 (EN 12:00, ES 18:00) | Sí (contenido/guiones/090_trafico_temporada.json y _en) |
+
+Siguiente número: 091.
 
 ## Series de familias (episodios con historia)
 
