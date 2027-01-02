@@ -1,0 +1,13 @@
+{
+  "titulo": "Replace every light bulb?",
+  "idioma": "en",
+  "scenes": [
+    {"type": "hook", "text": "Replace *every light bulb?*", "dur": 2.8},
+    {"type": "text", "kicker": "Myth vs. fact", "text": "Nope. Just *the switch.*", "dur": 2.8},
+    {"type": "list", "title": "*One simple swap:*", "items": ["Keep the lights you love", "Control them by phone", "Or with your voice", "The wall switch still works"], "dur": 5.0},
+    {"type": "text", "text": "Your current home. *No new build.*", "dur": 2.6},
+    {"type": "cta", "text": "Same lights, *way smarter.*", "sub": "Southwest Florida", "button": "Text us today", "phone": "(239) 204-6336", "dur": 4.0}
+  ],
+  "caption": "Replace every bulb in the house? No need 💡 We swap the switch and you keep your lights. We install it anywhere in Southwest Florida.\n📲 Text us at (239) 204-6336\n\n#NaplesFL #SmartHome #GeoHomes #SmartSwitch #SmartLighting",
+  "tiktok_title": "Smart home = replacing every bulb? Nope 💡"
+}
