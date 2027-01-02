@@ -1,0 +1,135 @@
+{
+  "id": "en_027_why_lock_the_cat_door",
+  "familia": "familia_2",
+  "serie": "Home, Simplified",
+  "carpeta": "series/ingles/EN27_why-lock-the-cat-door",
+  "archivo": "EN27.mp4",
+  "idioma": "en",
+  "sonido": "efectos",
+  "musica": {
+    "prompt": "Original warm instrumental for a gentle family smart-home story at sunset: the first eight seconds are curious and a little mysterious with soft plucked acoustic guitar, light celesta and a quiet brushed shaker, like a small puzzle, then it opens into a tender, cozy resolution with fingerpicked guitar and soft piano, around 90 BPM, golden Florida evening, a cat and a little girl on the sofa, original melody, clean mix, no vocals, soft gentle ending."
+  },
+  "escenas": [
+    {
+      "clip": "planos/EN27/p1_biscuit.mp4",
+      "duracion": 4,
+      "musica": "baja",
+      "texto": "5:40 PM · Biscuit's eyeing the yard",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Slow push-in on Biscuit perched on the back of the gray sofa, watching the backyard through the living-room window in warm late-afternoon light."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-pat-porche.mp4",
+      "clip_desde": 0.3,
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Dusk · Owls and coyotes come out",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "The fenced backyard and the screened back porch in golden evening light, empty and quiet."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-coc-celular.mp4",
+      "clip_desde": 0.3,
+      "duracion": 3.5,
+      "musica": "baja",
+      "texto": "Mom's phone · Sunset soon · Pet door open",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma, at the kitchen island on her day off, checks her phone (screen hidden)."
+    },
+    {
+      "clip": "banco/tomas/f2/f2-coc-celular.mp4",
+      "clip_desde": 1.8,
+      "duracion": 3.5,
+      "musica": "media",
+      "texto": "Mom's phone · Night lock ON · Every sunset",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Emma taps her phone once and smiles (screen hidden)."
+    },
+    {
+      "clip": "planos/EN27/p5_cerrada.mp4",
+      "duracion": 4,
+      "musica": "media",
+      "texto": "Pet door · Locked till sunrise",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 1.0,
+      "prompt": "Close shot of Biscuit's smart pet door in the back-porch screen door; a red lock light turns on along the top of the flap."
+    },
+    {
+      "clip": "planos/EN27/p6_regazo.mp4",
+      "duracion": 4.3,
+      "musica": "alta",
+      "texto": "6:00 PM · Biscuit's staying in tonight",
+      "estilo_texto": "aviso",
+      "posicion_texto": "arriba",
+      "texto_desde": 0.3,
+      "prompt": "Lily reads on the gray sofa with Biscuit curled in her lap, warm evening light."
+    }
+  ],
+  "narracion": {
+    "voice_id": "MFZUKuGQUsGJPQjTS4wC",
+    "partes": [
+      {
+        "escena": 1,
+        "texto": "Why is Mom locking the cat door at sunset?",
+        "desde": 0.1
+      },
+      {
+        "escena": 2,
+        "texto": "Here, dusk is when owls and coyotes come out.",
+        "desde": 0.2
+      },
+      {
+        "escena": 3,
+        "texto": "The house gives Mom a heads-up.",
+        "desde": 0.3
+      },
+      {
+        "escena": 4,
+        "texto": "One tap. Now it locks every evening, on its own.",
+        "desde": 0.2
+      },
+      {
+        "escena": 5,
+        "texto": "Biscuit can still look. He just can't wander.",
+        "desde": 0.4
+      },
+      {
+        "escena": 6,
+        "texto": "Tonight he's on lap duty instead.",
+        "desde": 0.4
+      },
+      {
+        "escena": "cierre",
+        "texto": "Geo Homes. Home that keeps up.",
+        "desde": 0.4
+      }
+    ]
+  },
+  "cierre": {
+    "frase": "Home that keeps up.",
+    "lugar": "Geo Homes · Naples, FL",
+    "oferta": [
+      "Free visit & estimate · We make your home smart",
+      "Free estimate · Your current home, now smart",
+      "No-obligation quote · We make your home smart"
+    ],
+    "segundos": 3.5,
+    "musica": "media"
+  },
+  "subtitulos": false,
+  "portada": {
+    "imagen": "planos/EN27/portada_base.jpg",
+    "titulo": "Why lock the cat door at sunset?",
+    "etiqueta": "Home, Simplified · Ep. 27"
+  },
+  "notas": "Puerta inteligente para mascotas con cierre nocturno (atardecer → amanecer) activado desde el celular de Emma. La puerta solo fue protagonista en EN07 (octubre), con otra historia y otro gancho: se abre a distancia para que Biscuit entre; aquí se bloquea para que no salga de noche (búhos y coyotes salen al anochecer). Nada parecido en Metricool en los últimos 30 días ni en los próximos 7. Sábado 2 de enero, 5:40–6:00 p. m., Emma en casa (día libre): todo en la sala, la cocina (abierta a la sala) y el patio; Biscuit no cambia de habitación (del respaldo del sofá al regazo de Lily en el mismo sofá). Tomas del banco + efectos locales (planos/EN27/efectos_en27.py: acercamiento a Biscuit, puerta de mascotas congelada con la franja roja de bloqueo, acercamiento a Lily y Biscuit). Higgsfield sin créditos desde 2026-12-16 (no se reintentó). Producido sin supervisión 2027-01-02 para el domingo 3 de enero. Temas propuestos: 1) Why is Mom locking the cat door at sunset? (cierre nocturno de la puerta de mascotas) [elegido: pregunta que intriga, se resuelve al final, dato real de Florida, aparato sin usar desde octubre y con otro ángulo]; 2) Thunder at midnight. Why is Lily still asleep? (altavoz del cuarto con ruido blanco) — el altavoz fue protagonista en EN25 y el video 066, y el carrusel del 30-dic (perro y fuegos artificiales) usa el mismo recurso; 3) Nobody's home. Who armed the house? (alarma que se activa sola) — el cierre automático salió en el carrusel del 29-dic y la casa sola en el video 074."
+}
