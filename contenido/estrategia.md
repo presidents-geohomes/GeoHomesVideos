@@ -161,7 +161,7 @@ Además de los videos de texto, a veces se hace un video generado con IA (Higgsf
 4. Mito o pregunta frecuente ("¿necesito casa nueva?", "¿es complicado?", "¿funciona sin wifi?")
 5. Escenas y estilo de vida (modo película, modo vacaciones, despertar con persianas)
 
-El próximo video de texto toca el pilar 3 (Florida y temporada).
+El próximo video de texto toca el pilar 5 (Escenas y estilo de vida).
 
 ## Banco de temas
 
@@ -251,6 +251,7 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 - ¿Buscas la ropa a oscuras? Luz del clóset que se prende al abrir la puerta (usado: 088)
 - ¿Los nietos abren todos los cajones? Sensor en el gabinete de las medicinas que avisa si lo abren (usado: 089)
 - ¿Atrapado en el tráfico de temporada? Desde el celular: luz afuera, abrir a los niños, aire listo, cámaras (usado: 090)
+- Mito: ¿hay que cambiar todos los bombillos? Se cambia el interruptor y tus lámparas se quedan (usado: 091)
 
 ## Registro de videos
 
@@ -409,7 +410,9 @@ El próximo video de texto toca el pilar 3 (Florida y temporada).
 
 | 090 | ¿Atrapado en el tráfico de temporada? (temporada alta en Florida, desde tu celular: prendes la luz afuera, les abres a los niños, aire listo al llegar, miras tus cámaras) | Texto ES/EN | Florida y temporada | No | es_tropical_alegre / en_upbeat_pop | Hecho y programado 2027-01-01 (EN 12:00, ES 18:00) | Sí (contenido/guiones/090_trafico_temporada.json y _en) |
 
-Siguiente número: 091.
+| 091 | ¿Hay que cambiar todos los bombillos? (mito: se cambia el interruptor, no los bombillos: tus lámparas se quedan, prendes desde el celular, con tu voz, la pared sigue funcionando) | Texto ES/EN | Mito o pregunta frecuente | Sí | es_cumbia_pop / en_funk_groove | Hecho y programado 2027-01-02 (EN 12:00, ES 18:00) | Sí (contenido/guiones/091_cambiar_bombillos.json y _en) |
+
+Siguiente número: 092.
 
 ## Series de familias (episodios con historia)
 
