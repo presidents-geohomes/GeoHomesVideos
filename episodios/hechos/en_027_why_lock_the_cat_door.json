@@ -135,5 +135,21 @@
   "estado": "hecho",
   "video": "series/ingles/EN27_why-lock-the-cat-door/EN27.mp4",
   "duracion": 23.3,
-  "fecha": "2027-01-02T14:11:53Z"
+  "fecha": "2027-01-02T14:11:53Z",
+  "publicacion": {
+    "metricool_id": 499528032,
+    "fecha": "2027-01-03T10:00:00",
+    "zona": "America/New_York",
+    "redes": [
+      "instagram",
+      "tiktok",
+      "facebook",
+      "youtube"
+    ],
+    "video": "series/ingles/EN27_why-lock-the-cat-door/EN27_con_portada.mp4",
+    "portada": "series/ingles/EN27_why-lock-the-cat-door/EN27_portada.jpg",
+    "titulo": "Why is Mom locking the cat door at sunset? Florida cats, here's why 🐾",
+    "texto": "Why is Mom locking the cat door at sunset? 🐾 Dusk is when owls and coyotes come out, so Biscuit's door locks itself till morning. We install it in your home anywhere in Southwest Florida. Message us 🏠 #NaplesFL #SmartHome #GeoHomes #CatsOfFlorida #FloridaLiving",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7354229&openWithPostUuid=-3685319869485397589"
+  }
 }
